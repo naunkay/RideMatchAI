@@ -21,7 +21,7 @@ export const dict = {
   "shell.demoMode": { en: "Demo mode", th: "โหมดสาธิต" },
   "shell.demoNote": { en: "All records are synthetic starter-kit data. No real customers.", th: "ข้อมูลทั้งหมดเป็นข้อมูลสังเคราะห์จากชุดเริ่มต้น ไม่ใช่ลูกค้าจริง" },
   "shell.messagingOff": { en: "Live messaging OFF", th: "ปิดการส่งข้อความจริง" },
-  "shell.version": { en: "V3 prototype · local only", th: "ต้นแบบ V3 · ใช้งานในเครื่องเท่านั้น" },
+  "shell.version": { en: "Prototype · synthetic data only", th: "ต้นแบบ · ข้อมูลสมมติเท่านั้น" },
   "lang.label": { en: "Language", th: "ภาษา" },
 
   // Landing

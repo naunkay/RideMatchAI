@@ -5,7 +5,7 @@ Graduate individual project, MKTG 6258 (Path A), George Washington University. *
 
 ## Links
 
-- **Live demo:** LIVE_DEMO_URL (Render free tier: the first visit after idle can take about a minute to wake; data resets to the synthetic seed on each restart)
+- **Live demo:** https://ridematch-ai.onrender.com (Render free tier: the first visit after idle can take about a minute to wake; data resets to the synthetic seed on each restart)
 - **Recorded app walkthrough (1:53):** https://drive.google.com/file/d/1BMEbhWUyY7W-oeH43STvtqywiwGCaQhw/view?usp=sharing
 - **Source code:** this repository
 
