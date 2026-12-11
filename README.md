@@ -6,7 +6,7 @@ Graduate individual project, MKTG 6258 (Path A), George Washington University. *
 ## Links
 
 - **Live demo:** https://ridematch-ai.onrender.com (Render free tier: the first visit after idle can take about a minute to wake; data resets to the synthetic seed on each restart)
-- **Recorded app walkthrough (1:53):** https://drive.google.com/file/d/1BMEbhWUyY7W-oeH43STvtqywiwGCaQhw/view?usp=sharing
+- **Recorded demo and defense (6:43, captions, no audio):** https://drive.google.com/file/d/1bmrF-Jl2OBt1DDFVRrGBfpiii1OxmW2K/view?usp=sharing
 - **Source code:** this repository
 
 > Famai Motor Group is a *potential* pilot, not a confirmed client. No affiliation with any motorcycle manufacturer.
