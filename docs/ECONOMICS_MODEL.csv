@@ -1,0 +1,4 @@
+﻿scenario,campaigns_month,hours_saved_each,hourly_thb,subscription_thb,capacity_value_thb,net_value_thb,status
+downside,4,0.5,150,1490,300,-1190,assumption
+base,12,1,150,1490,1800,310,assumption
+upside,20,1.5,150,1490,4500,3010,assumption

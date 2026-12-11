@@ -1,0 +1,13 @@
+﻿event_id,title,model,interest,date,capacity,status,source
+E01,XMAX Touring Trip,XMAX,touring,,50,draft,synthetic
+E02,PG-1 Outdoor Day,PG-1,outdoor,,50,draft,synthetic
+E03,XMAX Community Event 0,XMAX,community,,50,draft,synthetic
+E04,PG-1 Community Event 1,PG-1,community,,50,draft,synthetic
+E05,NMAX Community Event 2,NMAX,community,,50,draft,synthetic
+E06,AEROX Community Event 3,AEROX,community,,50,draft,synthetic
+E07,FINN Community Event 4,FINN,community,,50,draft,synthetic
+E08,FAZZIO Community Event 5,FAZZIO,community,,50,draft,synthetic
+E09,GRAND FILANO Community Event 6,GRAND FILANO,community,,50,draft,synthetic
+E10,YZF-R15 Community Event 7,YZF-R15,community,,50,draft,synthetic
+E11,XMAX Community Event 8,XMAX,community,,50,draft,synthetic
+E12,PG-1 Community Event 9,PG-1,community,,50,draft,synthetic

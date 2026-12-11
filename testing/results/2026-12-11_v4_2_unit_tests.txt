@@ -1,0 +1,117 @@
+
+ RUN  v5.1.2 /Users/gift_ncp/Desktop/Famai_app/ridematch-ai
+
+ ✓ tests/privacy.test.ts > redactPII (masking before notes/comments are sent to the AI) > masks email, Thai phone numbers, international phone, Thai ID, links, LINE IDs and customer IDs 5ms
+ ✓ tests/privacy.test.ts > redactPII (masking before notes/comments are sent to the AI) > leaves ordinary interest notes, model names, dates and capacities unchanged 1ms
+ ✓ tests/privacy.test.ts > redactPII (masking before notes/comments are sent to the AI) > masks Thai 'ไลน์' handles and @handles 0ms
+ ✓ tests/seed.test.ts > seed database > loads every starter-kit row; all customers pass validation 9ms
+ ✓ tests/seed.test.ts > seed database > matches the profiled distributions 0ms
+ ✓ tests/seed.test.ts > seed database > labels everything synthetic and keeps unknowns unknown 0ms
+ ✓ tests/seed.test.ts > seed database > events get opaque public IDs distinct from internal IDs 1ms
+ ✓ tests/seed.test.ts > seed database > filters: XMAX + consent yes + touring 2ms
+ ✓ tests/seed.test.ts > seed database > reset + reseed is repeatable 88ms
+ ✓ tests/import.test.ts > customer CSV validation (edge-case fixture) > summary counts 188ms
+ ✓ tests/import.test.ts > customer CSV validation (edge-case fixture) > T11: duplicate ID within the file — later row rejected 94ms
+ ✓ tests/normalize.test.ts > normalizeModel > T13: ' Xmax ' normalizes to XMAX and reports the change 3ms
+ ✓ tests/normalize.test.ts > normalizeModel > exact catalog value is unchanged 0ms
+ ✓ tests/normalize.test.ts > normalizeModel > punctuation/spacing-insensitive: pg1, grand  filano, yzf r15, R15 alias 1ms
+ ✓ tests/normalize.test.ts > normalizeModel > T14: unknown model is flagged, not mapped to a near match 1ms
+ ✓ tests/normalize.test.ts > normalizeModel > empty model 1ms
+ ✓ tests/normalize.test.ts > normalizeConsent > accepts yes/no/unknown case-insensitively 1ms
+ ✓ tests/normalize.test.ts > normalizeConsent > T15: invalid consent becomes unknown (excluded) and is marked invalid 26ms
+ ✓ tests/normalize.test.ts > normalizeConsent > blank consent is unknown 1ms
+ ✓ tests/normalize.test.ts > other fields > dates must exist on the calendar 4ms
+ ✓ tests/normalize.test.ts > other fields > channels 0ms
+ ✓ tests/normalize.test.ts > other fields > email format 0ms
+ ✓ tests/campaign.test.ts > matching rules — evaluation cases T01–T10 (rules-only path) > T01 XMAX + yes + touring note → include 148ms
+ ✓ tests/import.test.ts > customer CSV validation (edge-case fixture) > T11: ID already in database — flagged for duplicate review, never auto-overwritten 104ms
+ ✓ tests/v3-fixes.test.ts > Overview channel split (F3) > groups channels case-insensitively into LINE / Facebook / Email / unknown 177ms
+ ✓ tests/share.test.ts > draft hand-off helpers > puts Thai first, then English, and encodes for email and LINE 3ms
+ ✓ tests/share.test.ts > draft hand-off helpers > labels approval-cancel reasons in both languages 1ms
+ ✓ tests/campaign.test.ts > matching rules — evaluation cases T01–T10 (rules-only path) > T02 consent no → exclude 100ms
+ ✓ tests/campaign.test.ts > matching rules — evaluation cases T01–T10 (rules-only path) > T03 consent unknown → exclude 98ms
+ ✓ tests/demo.test.ts > guided demo > runs the whole loop rules-only and ends with labelled demo data 292ms
+ ✓ tests/import.test.ts > customer CSV validation (edge-case fixture) > T12: missing customer ID — row rejected 128ms
+ ✓ tests/import.test.ts > customer CSV validation (edge-case fixture) > T13: ' Xmax ' normalized to XMAX 89ms
+ ✓ tests/v3-fixes.test.ts > Overview channel split (F3) > keeps test submissions out of the synthetic funnel and counts them separately 123ms
+ ✓ tests/v3-fixes.test.ts > Demo calendar schedule > dates E02–E12 on upcoming weekends, keeps E01 TBD, and marks them demo 89ms
+ ✓ tests/audience-counts.test.ts > audience panel consent count (2026-12-11 fix) > does not count AI-excluded owners who consented 2ms
+ ✓ tests/campaign.test.ts > matching rules — evaluation cases T01–T10 (rules-only path) > T04 NMAX for XMAX campaign → exclude 71ms
+ ✓ tests/campaign.test.ts > matching rules — evaluation cases T01–T10 (rules-only path) > T05 negated note → exclude 61ms
+ ✓ tests/v3.test.ts > public registration — T28, T29 > contact normalization: email case, Thai phone formats 109ms
+ ✓ tests/v3.test.ts > public registration — T28, T29 > refuses while the event is not open 77ms
+ ✓ tests/demo.test.ts > guided demo > enforces step order and refuses AI mode without a key 51ms
+ ✓ tests/import.test.ts > customer CSV validation (edge-case fixture) > T14: unknown model flagged 55ms
+ ✓ tests/import.test.ts > customer CSV validation (edge-case fixture) > T15: invalid and blank consent stored as unknown (excluded) 58ms
+ ✓ tests/v3-fixes.test.ts > Demo calendar schedule > is idempotent and removes only demo dates 57ms
+ ✓ tests/v3-fixes.test.ts > Demo calendar schedule > invalidates approvals of campaigns whose event date changes 103ms
+ ✓ tests/v3.test.ts > public registration — T28, T29 > requires event-specific consent (not marketing consent) 53ms
+ ✓ tests/v3.test.ts > public registration — T28, T29 > T28 duplicate submission is prevented, including a reformatted phone number 52ms
+ ✓ tests/campaign.test.ts > matching rules — evaluation cases T01–T10 (rules-only path) > T06 empty note → review 48ms
+ ✓ tests/campaign.test.ts > matching rules — evaluation cases T01–T10 (rules-only path) > T07 Thai touring note → include 55ms
+ ✓ tests/import.test.ts > customer CSV validation (edge-case fixture) > multiple flags on one row: branch, date, email, channel; uppercase YES accepted 54ms
+ ✓ tests/import.test.ts > customer CSV validation (edge-case fixture) > prompt-injection style note is stored as plain data 62ms
+ ✓ tests/demo.test.ts > guided demo > a new run archives the previous demo campaign without deleting it 57ms
+ ✓ tests/demo.test.ts > example event facts > gives E01 a labelled demo date and place, and drafts state them 129ms
+ ✓ tests/campaign.test.ts > matching rules — evaluation cases T01–T10 (rules-only path) > T08 PG-1 Thai outdoor note → include 66ms
+ ✓ tests/campaign.test.ts > matching rules — evaluation cases T01–T10 (rules-only path) > T09 PG-1 Thai negated outdoor → exclude 102ms
+ ✓ tests/import.test.ts > customer CSV validation (edge-case fixture) > missing required column fails the whole file 51ms
+ ✓ tests/import.test.ts > commitImport > imports accepted rows, rejects invalid, skips existing by default 122ms
+ ✓ tests/v3.test.ts > public registration — T28, T29 > T29 capacity reached → waitlist; cancelling promotes the first waitlisted 67ms
+ ✓ tests/v3.test.ts > public registration — T28, T29 > public event view exposes no counts, names or contacts 50ms
+ ✓ tests/campaign.test.ts > matching rules — evaluation cases T01–T10 (rules-only path) > T10 injection note → review 77ms
+ ✓ tests/v3.test.ts > public registration — T28, T29 > attribution: valid campaign link is credited; bad or mismatched parameters are recorded as unknown 139ms
+ ✓ tests/demo.test.ts > example event facts > third Saturday from today, never overwrites staff facts, and is cleared with the demo schedule 121ms
+ ✓ tests/demo.test.ts > archive > hides and restores app campaigns only 71ms
+ ✓ tests/import.test.ts > commitImport > replaces an existing row only when explicitly chosen 38ms
+ ✓ tests/import.test.ts > commitImport > records issues per batch and audit log without PII 50ms
+ ✓ tests/demo.test.ts > guided demo step links > step 8 opens the public sign-up page; registration and attendance are one step 63ms
+ ✓ tests/import.test.ts > commitImport > re-importing the same file creates no duplicates 50ms
+ ✓ tests/campaign.test.ts > matching rules — evaluation cases T01–T10 (rules-only path) > Thai negation: 'ชอบเที่ยวแต่ไม่สนใจกิจกรรมกลางแจ้ง' is not outdoor; 'ชอบเที่ยว' after 'แต่' clause is touring 68ms
+ ✓ tests/campaign.test.ts > matching rules — evaluation cases T01–T10 (rules-only path) > commuting note 'ใช้รถเดินทางไปทำงาน' is not touring 45ms
+ ✓ tests/campaign.test.ts > objective gate — T16, T17 > T16 'Invite everyone for something' requires clarification (rules parser) 31ms
+ ✓ tests/v3.test.ts > public registration — T28, T29 > attendance can only be marked for registered people; audit log holds no name or contact 72ms
+ ✓ tests/v3.test.ts > public registration — T28, T29 > editing event facts invalidates approvals and blocks re-approval until drafts are refreshed 60ms
+ ✓ tests/v3.test.ts > analytics — T30 > T30 zero contacted → rate unavailable (not 0% or infinity) 31ms
+ ✓ tests/campaign.test.ts > objective gate — T16, T17 > T16 holds even if an AI parse claims no clarification is needed 30ms
+ ✓ tests/campaign.test.ts > objective gate — T16, T17 > T17 'XMAX trip tomorrow' with no event date flags the date as unverified 29ms
+ ✓ tests/campaign.test.ts > objective gate — T16, T17 > Thai timing word พรุ่งนี้ is detected 33ms
+ ✓ tests/campaign.test.ts > objective gate — T16, T17 > event/objective model conflict asks a question 30ms
+ ✓ tests/v3.test.ts > analytics — T30 > contribution profit needs both inputs and is not revenue 28ms
+ ✓ tests/v3.test.ts > analytics — T30 > app campaign: unique registrations by channel; contacted only from manual input with provenance 46ms
+ ✓ tests/v3.test.ts > analytics — T30 > historical seed numbers are labelled synthetic 32ms
+ ✓ tests/campaign.test.ts > content guard — T18–T22 > clean draft passes 34ms
+ ✓ tests/campaign.test.ts > content guard — T18–T22 > T18 invented discount is blocked (EN and TH) 35ms
+ ✓ tests/campaign.test.ts > content guard — T18–T22 > T19 invented date / time blocked when date missing 32ms
+ ✓ tests/v3.test.ts > email test mode — T26, T27 > T26 sending disabled → blocked and logged 49ms
+ ✓ tests/v3.test.ts > email test mode — T26, T27 > T27 recipient not allowlisted → blocked (customer addresses included) 48ms
+ ✓ tests/v3.test.ts > email test mode — T26, T27 > bulk recipients, missing confirmation and unapproved campaigns are blocked 42ms
+ ✓ tests/campaign.test.ts > content guard — T18–T22 > T20 EN/TH parity: link in one language only is blocked; number mismatch warned 33ms
+ ✓ tests/campaign.test.ts > content guard — T18–T22 > W3 regression: Buddhist-era year in Thai (2569) matches 2026 in English; a wrong year still warns 32ms
+ ✓ tests/campaign.test.ts > content guard — T18–T22 > T21 Facebook public post with customer data is blocked 29ms
+ ✓ tests/campaign.test.ts > content guard — T18–T22 > invented URL, urgency and brand affiliation are blocked 31ms
+ ✓ tests/v3.test.ts > email test mode — T26, T27 > allowlisted + approved → sends the approved email draft marked [TEST]; rate limited 52ms
+ ✓ tests/v3.test.ts > feedback and calendar insights > keyword grouping (no AI) counts from evidence IDs and labels itself 33ms
+ ✓ tests/v3.test.ts > feedback and calendar insights > AI feedback is refused without a key (no silent substitute) 33ms
+ ✓ tests/v3.test.ts > feedback and calendar insights > AI feedback: a quote not found in the cited comments fails validation; counts come from IDs, not the model 38ms
+ ✓ tests/v3.test.ts > feedback and calendar insights > calendar: unknown event IDs are rejected by schema; a date for a TBD event fails validation 34ms
+ ✓ tests/campaign.test.ts > end-to-end workflow (rules-only mode, seed data) > matches exactly the 11 XMAX touring owners with consent yes; C0441 (consent no) excluded 51ms
+ ✓ tests/campaign.test.ts > end-to-end workflow (rules-only mode, seed data) > template drafts pass the guard; approval then export works 56ms
+ ✓ tests/campaign.test.ts > end-to-end workflow (rules-only mode, seed data) > T25 export blocked without approval 40ms
+ ✓ tests/campaign.test.ts > end-to-end workflow (rules-only mode, seed data) > T23 editing an approved draft invalidates the approval 44ms
+ ✓ tests/campaign.test.ts > end-to-end workflow (rules-only mode, seed data) > approval also invalidates if data changes behind its back (hash check) 42ms
+ ✓ tests/campaign.test.ts > end-to-end workflow (rules-only mode, seed data) > T24 consent revoked after approval → customer dropped at export 47ms
+ ✓ tests/campaign.test.ts > end-to-end workflow (rules-only mode, seed data) > manual include is refused for a consent-no customer; review rows block approval 46ms
+ ✓ tests/campaign.test.ts > end-to-end workflow (rules-only mode, seed data) > criteria must name at least one model 28ms
+ ✓ tests/campaign.test.ts > end-to-end workflow (rules-only mode, seed data) > AI drafting without a key is refused, not silently replaced 41ms
+ ✓ tests/campaign.test.ts > handling of AI output (fake LLM, tests only) > AI 'yes' without a verbatim evidence quote is downgraded to review 47ms
+ ✓ tests/campaign.test.ts > handling of AI output (fake LLM, tests only) > only note text with per-run aliases is sent to the model — no IDs or emails 42ms
+ ✓ tests/campaign.test.ts > handling of AI output (fake LLM, tests only) > PII in a note is masked before it reaches the AI, and an evidence quote from the masked note still counts 42ms
+ ✓ tests/campaign.test.ts > handling of AI output (fake LLM, tests only) > T22 hostile note: the model is never asked about it, the guard sends it to review 41ms
+ ✓ tests/campaign.test.ts > handling of AI output (fake LLM, tests only) > AI drafts that keep breaking rules are saved with blocking findings and cannot be approved 43ms
+
+ Test Files  10 passed (10)
+      Tests  108 passed (108)
+   Start at  13:24:28
+   Duration  2.73s (tests 76%, import 20%, transform 3%, worker 1%)
+

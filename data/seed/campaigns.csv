@@ -1,0 +1,21 @@
+﻿campaign_id,event_id,title,status,contacted,cost_thb,source
+M01,E01,Demo campaign 1,historical_demo,100,500,synthetic
+M02,E02,Demo campaign 2,historical_demo,100,500,synthetic
+M03,E03,Demo campaign 3,historical_demo,100,500,synthetic
+M04,E04,Demo campaign 4,historical_demo,100,500,synthetic
+M05,E05,Demo campaign 5,historical_demo,100,500,synthetic
+M06,E06,Demo campaign 6,historical_demo,100,500,synthetic
+M07,E07,Demo campaign 7,historical_demo,100,500,synthetic
+M08,E08,Demo campaign 8,historical_demo,100,500,synthetic
+M09,E09,Demo campaign 9,historical_demo,100,500,synthetic
+M10,E10,Demo campaign 10,historical_demo,100,500,synthetic
+M11,E11,Demo campaign 11,historical_demo,100,500,synthetic
+M12,E12,Demo campaign 12,historical_demo,100,500,synthetic
+M13,E01,Demo campaign 13,historical_demo,100,500,synthetic
+M14,E02,Demo campaign 14,historical_demo,100,500,synthetic
+M15,E03,Demo campaign 15,historical_demo,100,500,synthetic
+M16,E04,Demo campaign 16,historical_demo,100,500,synthetic
+M17,E05,Demo campaign 17,historical_demo,100,500,synthetic
+M18,E06,Demo campaign 18,historical_demo,100,500,synthetic
+M19,E07,Demo campaign 19,historical_demo,100,500,synthetic
+M20,E08,Demo campaign 20,historical_demo,100,500,synthetic

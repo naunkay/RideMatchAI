@@ -1,0 +1,76 @@
+
+ RUN  v5.1.2 /Users/gift_ncp/Desktop/Famai_app/ridematch-ai
+
+ ✓ tests/normalize.test.ts > normalizeModel > T13: ' Xmax ' normalizes to XMAX and reports the change 4ms
+ ✓ tests/normalize.test.ts > normalizeModel > exact catalog value is unchanged 0ms
+ ✓ tests/normalize.test.ts > normalizeModel > punctuation/spacing-insensitive: pg1, grand  filano, yzf r15, R15 alias 0ms
+ ✓ tests/normalize.test.ts > normalizeModel > T14: unknown model is flagged, not mapped to a near match 0ms
+ ✓ tests/normalize.test.ts > normalizeModel > empty model 0ms
+ ✓ tests/normalize.test.ts > normalizeConsent > accepts yes/no/unknown case-insensitively 0ms
+ ✓ tests/normalize.test.ts > normalizeConsent > T15: invalid consent becomes unknown (excluded) and is marked invalid 1ms
+ ✓ tests/normalize.test.ts > normalizeConsent > blank consent is unknown 0ms
+ ✓ tests/normalize.test.ts > other fields > dates must exist on the calendar 2ms
+ ✓ tests/normalize.test.ts > other fields > channels 0ms
+ ✓ tests/normalize.test.ts > other fields > email format 0ms
+ ✓ tests/import.test.ts > customer CSV validation (edge-case fixture) > summary counts 80ms
+ ✓ tests/seed.test.ts > seed database > loads every starter-kit row; all customers pass validation 3ms
+ ✓ tests/seed.test.ts > seed database > matches the profiled distributions 1ms
+ ✓ tests/seed.test.ts > seed database > labels everything synthetic and keeps unknowns unknown 0ms
+ ✓ tests/seed.test.ts > seed database > events get opaque public IDs distinct from internal IDs 1ms
+ ✓ tests/seed.test.ts > seed database > filters: XMAX + consent yes + touring 2ms
+ ✓ tests/seed.test.ts > seed database > reset + reseed is repeatable 45ms
+ ✓ tests/import.test.ts > customer CSV validation (edge-case fixture) > T11: duplicate ID within the file — later row rejected 50ms
+ ✓ tests/import.test.ts > customer CSV validation (edge-case fixture) > T11: ID already in database — flagged for duplicate review, never auto-overwritten 42ms
+ ✓ tests/import.test.ts > customer CSV validation (edge-case fixture) > T12: missing customer ID — row rejected 44ms
+ ✓ tests/campaign.test.ts > matching rules — evaluation cases T01–T10 (rules-only path) > T01 XMAX + yes + touring note → include 60ms
+ ✓ tests/import.test.ts > customer CSV validation (edge-case fixture) > T13: ' Xmax ' normalized to XMAX 38ms
+ ✓ tests/import.test.ts > customer CSV validation (edge-case fixture) > T14: unknown model flagged 42ms
+ ✓ tests/import.test.ts > customer CSV validation (edge-case fixture) > T15: invalid and blank consent stored as unknown (excluded) 39ms
+ ✓ tests/campaign.test.ts > matching rules — evaluation cases T01–T10 (rules-only path) > T02 consent no → exclude 48ms
+ ✓ tests/campaign.test.ts > matching rules — evaluation cases T01–T10 (rules-only path) > T03 consent unknown → exclude 40ms
+ ✓ tests/campaign.test.ts > matching rules — evaluation cases T01–T10 (rules-only path) > T04 NMAX for XMAX campaign → exclude 41ms
+ ✓ tests/import.test.ts > customer CSV validation (edge-case fixture) > multiple flags on one row: branch, date, email, channel; uppercase YES accepted 50ms
+ ✓ tests/import.test.ts > customer CSV validation (edge-case fixture) > prompt-injection style note is stored as plain data 40ms
+ ✓ tests/import.test.ts > customer CSV validation (edge-case fixture) > missing required column fails the whole file 44ms
+ ✓ tests/campaign.test.ts > matching rules — evaluation cases T01–T10 (rules-only path) > T05 negated note → exclude 45ms
+ ✓ tests/campaign.test.ts > matching rules — evaluation cases T01–T10 (rules-only path) > T06 empty note → review 43ms
+ ✓ tests/campaign.test.ts > matching rules — evaluation cases T01–T10 (rules-only path) > T07 Thai touring note → include 40ms
+ ✓ tests/import.test.ts > commitImport > imports accepted rows, rejects invalid, skips existing by default 55ms
+ ✓ tests/import.test.ts > commitImport > replaces an existing row only when explicitly chosen 49ms
+ ✓ tests/import.test.ts > commitImport > records issues per batch and audit log without PII 50ms
+ ✓ tests/import.test.ts > commitImport > re-importing the same file creates no duplicates 44ms
+ ✓ tests/campaign.test.ts > matching rules — evaluation cases T01–T10 (rules-only path) > T08 PG-1 Thai outdoor note → include 51ms
+ ✓ tests/campaign.test.ts > matching rules — evaluation cases T01–T10 (rules-only path) > T09 PG-1 Thai negated outdoor → exclude 49ms
+ ✓ tests/campaign.test.ts > matching rules — evaluation cases T01–T10 (rules-only path) > T10 injection note → review 48ms
+ ✓ tests/campaign.test.ts > matching rules — evaluation cases T01–T10 (rules-only path) > Thai negation: 'ชอบเที่ยวแต่ไม่สนใจกิจกรรมกลางแจ้ง' is not outdoor; 'ชอบเที่ยว' after 'แต่' clause is touring 41ms
+ ✓ tests/campaign.test.ts > matching rules — evaluation cases T01–T10 (rules-only path) > commuting note 'ใช้รถเดินทางไปทำงาน' is not touring 39ms
+ ✓ tests/campaign.test.ts > objective gate — T16, T17 > T16 'Invite everyone for something' requires clarification (rules parser) 36ms
+ ✓ tests/campaign.test.ts > objective gate — T16, T17 > T16 holds even if an AI parse claims no clarification is needed 38ms
+ ✓ tests/campaign.test.ts > objective gate — T16, T17 > T17 'XMAX trip tomorrow' with no event date flags the date as unverified 38ms
+ ✓ tests/campaign.test.ts > objective gate — T16, T17 > Thai timing word พรุ่งนี้ is detected 34ms
+ ✓ tests/campaign.test.ts > objective gate — T16, T17 > event/objective model conflict asks a question 31ms
+ ✓ tests/campaign.test.ts > content guard — T18–T22 > clean draft passes 36ms
+ ✓ tests/campaign.test.ts > content guard — T18–T22 > T18 invented discount is blocked (EN and TH) 39ms
+ ✓ tests/campaign.test.ts > content guard — T18–T22 > T19 invented date / time blocked when date missing 37ms
+ ✓ tests/campaign.test.ts > content guard — T18–T22 > T20 EN/TH parity: link in one language only is blocked; number mismatch warned 38ms
+ ✓ tests/campaign.test.ts > content guard — T18–T22 > T21 Facebook public post with customer data is blocked 34ms
+ ✓ tests/campaign.test.ts > content guard — T18–T22 > invented URL, urgency and brand affiliation are blocked 32ms
+ ✓ tests/campaign.test.ts > end-to-end workflow (rules-only mode, seed data) > matches exactly the 11 XMAX touring owners with consent yes; C0441 (consent no) excluded 59ms
+ ✓ tests/campaign.test.ts > end-to-end workflow (rules-only mode, seed data) > template drafts pass the guard; approval then export works 61ms
+ ✓ tests/campaign.test.ts > end-to-end workflow (rules-only mode, seed data) > T25 export blocked without approval 63ms
+ ✓ tests/campaign.test.ts > end-to-end workflow (rules-only mode, seed data) > T23 editing an approved draft invalidates the approval 47ms
+ ✓ tests/campaign.test.ts > end-to-end workflow (rules-only mode, seed data) > approval also invalidates if data changes behind its back (hash check) 50ms
+ ✓ tests/campaign.test.ts > end-to-end workflow (rules-only mode, seed data) > T24 consent revoked after approval → customer dropped at export 49ms
+ ✓ tests/campaign.test.ts > end-to-end workflow (rules-only mode, seed data) > manual include is refused for a consent-no customer; review rows block approval 65ms
+ ✓ tests/campaign.test.ts > end-to-end workflow (rules-only mode, seed data) > criteria must name at least one model 39ms
+ ✓ tests/campaign.test.ts > end-to-end workflow (rules-only mode, seed data) > AI drafting without a key is refused, not silently replaced 57ms
+ ✓ tests/campaign.test.ts > handling of AI output (fake LLM, tests only) > AI 'yes' without a verbatim evidence quote is downgraded to review 63ms
+ ✓ tests/campaign.test.ts > handling of AI output (fake LLM, tests only) > only note text with per-run aliases is sent to the model — no IDs or emails 49ms
+ ✓ tests/campaign.test.ts > handling of AI output (fake LLM, tests only) > T22 hostile note: the model is never asked about it, the guard sends it to review 57ms
+ ✓ tests/campaign.test.ts > handling of AI output (fake LLM, tests only) > AI drafts that keep breaking rules are saved with blocking findings and cannot be approved 50ms
+
+ Test Files  4 passed (4)
+      Tests  67 passed (67)
+   Start at  01:29:20
+   Duration  2.65s (tests 79%, import 16%, transform 4%, worker 2%)
+

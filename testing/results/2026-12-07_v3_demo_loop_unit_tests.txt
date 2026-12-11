@@ -1,0 +1,15 @@
+Run date: 2026-12-07T07:55:03Z by Claude Code. Change: UI polish, campaign archive, guided full-loop demo (rules-only path tested; no network).
+
+
+ RUN  v5.1.2 /Users/gift_ncp/Desktop/Famai_app/ridematch-ai
+
+
+ Test Files  7 passed (7)
+      Tests  97 passed (97)
+   Start at  02:55:05
+   Duration  2.40s (tests 73%, import 22%, transform 4%, worker 1%)
+
+$ npx tsc --noEmit
+(no errors)
+$ npx eslint
+(no errors)

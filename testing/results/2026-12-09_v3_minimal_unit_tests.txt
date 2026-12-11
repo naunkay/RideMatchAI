@@ -1,0 +1,15 @@
+RideMatch AI — V3.3 minimal-UI pass — unit tests
+Date: 2026-12-09 (run by Claude in the dev environment)
+Command: npx vitest run
+
+
+ RUN  v5.1.2 /Users/gift_ncp/Desktop/Famai_app/ridematch-ai
+
+
+ Test Files  7 passed (7)
+      Tests  99 passed (99)
+   Start at  20:47:05
+   Duration  4.43s (tests 78%, import 17%, transform 2%, worker 2%)
+
+
+Also run: npx tsc --noEmit (clean), npx eslint . --quiet (clean).

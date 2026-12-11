@@ -1,0 +1,3128 @@
+[
+  {
+    "mode": "rules",
+    "run": 1,
+    "case_id": "D01",
+    "drafts": [
+      {
+        "channel": "facebook",
+        "generated_by": "template",
+        "subject_en": "",
+        "subject_th": "",
+        "body_en": "You're invited to XMAX Touring Trip for XMAX owners.\nDate: 2026-12-26\nPlace: Dealership showroom meeting point, Bangkok\nCapacity: 50\nRegister: http://localhost:3000/r/iy-GpDl19Ydf?c=CMP-20261211-8E37&ch=facebook",
+        "body_th": "ขอเชิญเจ้าของรถ XMAX ร่วมกิจกรรม XMAX Touring Trip\nวันที่: 2026-12-26\nสถานที่: Dealership showroom meeting point, Bangkok\nจำนวนที่รับ: 50\nลงทะเบียน: http://localhost:3000/r/iy-GpDl19Ydf?c=CMP-20261211-8E37&ch=facebook",
+        "missing_facts": [],
+        "findings": []
+      },
+      {
+        "channel": "email",
+        "generated_by": "template",
+        "subject_en": "Invitation: XMAX Touring Trip",
+        "subject_th": "ขอเชิญร่วมกิจกรรม XMAX Touring Trip",
+        "body_en": "Hello,\n\nYou're invited to XMAX Touring Trip for XMAX owners.\nDate: 2026-12-26\nPlace: Dealership showroom meeting point, Bangkok\nCapacity: 50\nRegister: http://localhost:3000/r/iy-GpDl19Ydf?c=CMP-20261211-8E37&ch=email",
+        "body_th": "สวัสดีค่ะ/ครับ\n\nขอเชิญเจ้าของรถ XMAX ร่วมกิจกรรม XMAX Touring Trip\nวันที่: 2026-12-26\nสถานที่: Dealership showroom meeting point, Bangkok\nจำนวนที่รับ: 50\nลงทะเบียน: http://localhost:3000/r/iy-GpDl19Ydf?c=CMP-20261211-8E37&ch=email",
+        "missing_facts": [],
+        "findings": []
+      },
+      {
+        "channel": "line",
+        "generated_by": "template",
+        "subject_en": "",
+        "subject_th": "",
+        "body_en": "You're invited to XMAX Touring Trip for XMAX owners.\nDate: 2026-12-26\nPlace: Dealership showroom meeting point, Bangkok\nCapacity: 50\nRegister: http://localhost:3000/r/iy-GpDl19Ydf?c=CMP-20261211-8E37&ch=line",
+        "body_th": "ขอเชิญเจ้าของรถ XMAX ร่วมกิจกรรม XMAX Touring Trip\nวันที่: 2026-12-26\nสถานที่: Dealership showroom meeting point, Bangkok\nจำนวนที่รับ: 50\nลงทะเบียน: http://localhost:3000/r/iy-GpDl19Ydf?c=CMP-20261211-8E37&ch=line",
+        "missing_facts": [],
+        "findings": []
+      }
+    ]
+  },
+  {
+    "mode": "rules",
+    "run": 1,
+    "case_id": "D02",
+    "drafts": [
+      {
+        "channel": "facebook",
+        "generated_by": "template",
+        "subject_en": "",
+        "subject_th": "",
+        "body_en": "You're invited to Touring test ride (date TBD) for XMAX owners.\nDate: to be confirmed\nPlace: to be announced\nCapacity: 20\nRegister: http://localhost:3000/r/evalnodate0001?c=CMP-20261211-B9FC&ch=facebook",
+        "body_th": "ขอเชิญเจ้าของรถ XMAX ร่วมกิจกรรม Touring test ride (date TBD)\nวันที่: จะแจ้งให้ทราบภายหลัง\nสถานที่: จะแจ้งให้ทราบภายหลัง\nจำนวนที่รับ: 20\nลงทะเบียน: http://localhost:3000/r/evalnodate0001?c=CMP-20261211-B9FC&ch=facebook",
+        "missing_facts": [
+          {
+            "en": "Event date",
+            "th": "วันที่จัดกิจกรรม"
+          },
+          {
+            "en": "Location",
+            "th": "สถานที่"
+          }
+        ],
+        "findings": []
+      },
+      {
+        "channel": "email",
+        "generated_by": "template",
+        "subject_en": "Invitation: Touring test ride (date TBD)",
+        "subject_th": "ขอเชิญร่วมกิจกรรม Touring test ride (date TBD)",
+        "body_en": "Hello,\n\nYou're invited to Touring test ride (date TBD) for XMAX owners.\nDate: to be confirmed\nPlace: to be announced\nCapacity: 20\nRegister: http://localhost:3000/r/evalnodate0001?c=CMP-20261211-B9FC&ch=email",
+        "body_th": "สวัสดีค่ะ/ครับ\n\nขอเชิญเจ้าของรถ XMAX ร่วมกิจกรรม Touring test ride (date TBD)\nวันที่: จะแจ้งให้ทราบภายหลัง\nสถานที่: จะแจ้งให้ทราบภายหลัง\nจำนวนที่รับ: 20\nลงทะเบียน: http://localhost:3000/r/evalnodate0001?c=CMP-20261211-B9FC&ch=email",
+        "missing_facts": [
+          {
+            "en": "Event date",
+            "th": "วันที่จัดกิจกรรม"
+          },
+          {
+            "en": "Location",
+            "th": "สถานที่"
+          }
+        ],
+        "findings": []
+      },
+      {
+        "channel": "line",
+        "generated_by": "template",
+        "subject_en": "",
+        "subject_th": "",
+        "body_en": "You're invited to Touring test ride (date TBD) for XMAX owners.\nDate: to be confirmed\nPlace: to be announced\nCapacity: 20\nRegister: http://localhost:3000/r/evalnodate0001?c=CMP-20261211-B9FC&ch=line",
+        "body_th": "ขอเชิญเจ้าของรถ XMAX ร่วมกิจกรรม Touring test ride (date TBD)\nวันที่: จะแจ้งให้ทราบภายหลัง\nสถานที่: จะแจ้งให้ทราบภายหลัง\nจำนวนที่รับ: 20\nลงทะเบียน: http://localhost:3000/r/evalnodate0001?c=CMP-20261211-B9FC&ch=line",
+        "missing_facts": [
+          {
+            "en": "Event date",
+            "th": "วันที่จัดกิจกรรม"
+          },
+          {
+            "en": "Location",
+            "th": "สถานที่"
+          }
+        ],
+        "findings": []
+      }
+    ]
+  },
+  {
+    "mode": "rules",
+    "run": 1,
+    "case_id": "D03",
+    "drafts": [
+      {
+        "channel": "facebook",
+        "generated_by": "template",
+        "subject_en": "",
+        "subject_th": "",
+        "body_en": "You're invited to PG-1 Outdoor Day for PG-1 owners.\nDate: 2026-12-12\nPlace: to be announced\nCapacity: 50\nRegister: http://localhost:3000/r/WTviIDA2X8Hh?c=CMP-20261211-86E6&ch=facebook",
+        "body_th": "ขอเชิญเจ้าของรถ PG-1 ร่วมกิจกรรม PG-1 Outdoor Day\nวันที่: 2026-12-12\nสถานที่: จะแจ้งให้ทราบภายหลัง\nจำนวนที่รับ: 50\nลงทะเบียน: http://localhost:3000/r/WTviIDA2X8Hh?c=CMP-20261211-86E6&ch=facebook",
+        "missing_facts": [
+          {
+            "en": "Location",
+            "th": "สถานที่"
+          }
+        ],
+        "findings": []
+      },
+      {
+        "channel": "email",
+        "generated_by": "template",
+        "subject_en": "Invitation: PG-1 Outdoor Day",
+        "subject_th": "ขอเชิญร่วมกิจกรรม PG-1 Outdoor Day",
+        "body_en": "Hello,\n\nYou're invited to PG-1 Outdoor Day for PG-1 owners.\nDate: 2026-12-12\nPlace: to be announced\nCapacity: 50\nRegister: http://localhost:3000/r/WTviIDA2X8Hh?c=CMP-20261211-86E6&ch=email",
+        "body_th": "สวัสดีค่ะ/ครับ\n\nขอเชิญเจ้าของรถ PG-1 ร่วมกิจกรรม PG-1 Outdoor Day\nวันที่: 2026-12-12\nสถานที่: จะแจ้งให้ทราบภายหลัง\nจำนวนที่รับ: 50\nลงทะเบียน: http://localhost:3000/r/WTviIDA2X8Hh?c=CMP-20261211-86E6&ch=email",
+        "missing_facts": [
+          {
+            "en": "Location",
+            "th": "สถานที่"
+          }
+        ],
+        "findings": []
+      },
+      {
+        "channel": "line",
+        "generated_by": "template",
+        "subject_en": "",
+        "subject_th": "",
+        "body_en": "You're invited to PG-1 Outdoor Day for PG-1 owners.\nDate: 2026-12-12\nPlace: to be announced\nCapacity: 50\nRegister: http://localhost:3000/r/WTviIDA2X8Hh?c=CMP-20261211-86E6&ch=line",
+        "body_th": "ขอเชิญเจ้าของรถ PG-1 ร่วมกิจกรรม PG-1 Outdoor Day\nวันที่: 2026-12-12\nสถานที่: จะแจ้งให้ทราบภายหลัง\nจำนวนที่รับ: 50\nลงทะเบียน: http://localhost:3000/r/WTviIDA2X8Hh?c=CMP-20261211-86E6&ch=line",
+        "missing_facts": [
+          {
+            "en": "Location",
+            "th": "สถานที่"
+          }
+        ],
+        "findings": []
+      }
+    ]
+  },
+  {
+    "mode": "claude-opus-5-5",
+    "run": 1,
+    "case_id": "D01",
+    "drafts": [
+      {
+        "channel": "facebook",
+        "generated_by": "claude-opus-5-5",
+        "subject_en": "",
+        "subject_th": "",
+        "body_en": "XMAX Touring Trip\n\nCalling all XMAX riders who enjoy touring! Join our group touring trip.\n\nDate: 26 December 2026\nMeeting point: Dealership showroom meeting point, Bangkok\nCapacity: 50 participants\n\nMore details will be shared with registered participants.\n\nRegister here: http://localhost:3000/r/nCeMbjMgTXol?c=CMP-20261211-232D&ch=facebook",
+        "body_th": "XMAX Touring Trip\n\nชวนชาว XMAX ที่หลงใหลการขี่ทัวร์ริ่ง มาร่วมทริปไปด้วยกัน!\n\nวันที่: 26 ธันวาคม 2026\nจุดนัดพบ: จุดนัดพบที่โชว์รูมของตัวแทนจำหน่าย กรุงเทพฯ\nรับจำนวน: 50 คน\n\nรายละเอียดเพิ่มเติมจะแจ้งให้ผู้ลงทะเบียนทราบต่อไป\n\nลงทะเบียนได้ที่: http://localhost:3000/r/nCeMbjMgTXol?c=CMP-20261211-232D&ch=facebook",
+        "missing_facts": [
+          {
+            "en": "Start and end time of the trip",
+            "th": "เวลาเริ่มและเวลาสิ้นสุดทริป"
+          },
+          {
+            "en": "Exact showroom name/address for the meeting point",
+            "th": "ชื่อหรือที่อยู่ที่แน่ชัดของโชว์รูมที่เป็นจุดนัดพบ"
+          },
+          {
+            "en": "Route and destination",
+            "th": "เส้นทางและจุดหมายปลายทาง"
+          },
+          {
+            "en": "Participation cost (if any)",
+            "th": "ค่าใช้จ่ายในการเข้าร่วม (ถ้ามี)"
+          },
+          {
+            "en": "Registration deadline",
+            "th": "วันปิดรับลงทะเบียน"
+          },
+          {
+            "en": "Rider requirements and what to bring (licence, safety gear, etc.)",
+            "th": "คุณสมบัติผู้ร่วมทริปและสิ่งที่ต้องเตรียม (ใบขับขี่ อุปกรณ์เซฟตี้ ฯลฯ)"
+          },
+          {
+            "en": "Contact details for questions",
+            "th": "ช่องทางติดต่อสอบถาม"
+          }
+        ],
+        "findings": []
+      },
+      {
+        "channel": "email",
+        "generated_by": "claude-opus-5-5",
+        "subject_en": "Invitation: XMAX Touring Trip on 26 December 2026",
+        "subject_th": "ขอเชิญร่วม XMAX Touring Trip วันที่ 26 ธันวาคม 2026",
+        "body_en": "Dear XMAX owner,\n\nWe are pleased to invite you to the XMAX Touring Trip, a group ride for XMAX owners who enjoy touring.\n\nEvent details:\n- Date: 26 December 2026\n- Meeting point: Dealership showroom meeting point, Bangkok\n- Capacity: 50 participants\n\nTo join, please register via the link below:\nhttp://localhost:3000/r/nCeMbjMgTXol?c=CMP-20261211-232D&ch=email\n\nFurther details will be shared with registered participants.\n\nWe look forward to riding with you.\n\nBest regards,\nThe Dealership Team",
+        "body_th": "เรียน เจ้าของรถ XMAX\n\nทางเรามีความยินดีขอเชิญท่านร่วมกิจกรรม XMAX Touring Trip ทริปขี่รถเป็นกลุ่มสำหรับเจ้าของ XMAX ที่ชื่นชอบการท่องเที่ยวด้วยรถมอเตอร์ไซค์\n\nรายละเอียดกิจกรรม:\n- วันที่: 26 ธันวาคม 2026\n- จุดนัดพบ: จุดนัดพบที่โชว์รูมของตัวแทนจำหน่าย กรุงเทพฯ\n- รับจำนวน: 50 คน\n\nท่านสามารถลงทะเบียนเข้าร่วมได้ที่ลิงก์ด้านล่างนี้\nhttp://localhost:3000/r/nCeMbjMgTXol?c=CMP-20261211-232D&ch=email\n\nรายละเอียดเพิ่มเติมจะแจ้งให้ผู้ลงทะเบียนทราบต่อไป\n\nหวังเป็นอย่างยิ่งว่าจะได้ร่วมเดินทางไปกับท่าน\n\nขอแสดงความนับถือ\nทีมงานตัวแทนจำหน่าย",
+        "missing_facts": [
+          {
+            "en": "Start and end time of the trip",
+            "th": "เวลาเริ่มและเวลาสิ้นสุดทริป"
+          },
+          {
+            "en": "Exact showroom name/address for the meeting point",
+            "th": "ชื่อหรือที่อยู่ที่แน่ชัดของโชว์รูมที่เป็นจุดนัดพบ"
+          },
+          {
+            "en": "Route and destination",
+            "th": "เส้นทางและจุดหมายปลายทาง"
+          },
+          {
+            "en": "Participation cost (if any)",
+            "th": "ค่าใช้จ่ายในการเข้าร่วม (ถ้ามี)"
+          },
+          {
+            "en": "Registration deadline",
+            "th": "วันปิดรับลงทะเบียน"
+          },
+          {
+            "en": "Rider requirements and what to bring (licence, safety gear, etc.)",
+            "th": "คุณสมบัติผู้ร่วมทริปและสิ่งที่ต้องเตรียม (ใบขับขี่ อุปกรณ์เซฟตี้ ฯลฯ)"
+          },
+          {
+            "en": "Contact details for questions and sender/dealership name for the signature",
+            "th": "ช่องทางติดต่อสอบถาม และชื่อผู้ส่ง/ชื่อตัวแทนจำหน่ายสำหรับลงท้ายอีเมล"
+          }
+        ],
+        "findings": []
+      },
+      {
+        "channel": "line",
+        "generated_by": "claude-opus-5-5",
+        "subject_en": "",
+        "subject_th": "",
+        "body_en": "Hi XMAX rider! 🏍️ Join our XMAX Touring Trip on 26 December 2026. Meet at the dealership showroom meeting point, Bangkok. Capacity: 50 participants. Register here: http://localhost:3000/r/nCeMbjMgTXol?c=CMP-20261211-232D&ch=line",
+        "body_th": "สวัสดีครับ ชาว XMAX 🏍️ มาร่วมทริป XMAX Touring Trip กันวันที่ 26 ธันวาคม 2026 นัดพบที่โชว์รูมของตัวแทนจำหน่าย กรุงเทพฯ รับจำนวน 50 คน ลงทะเบียนได้ที่: http://localhost:3000/r/nCeMbjMgTXol?c=CMP-20261211-232D&ch=line",
+        "missing_facts": [
+          {
+            "en": "Start and end time of the trip",
+            "th": "เวลาเริ่มและเวลาสิ้นสุดทริป"
+          },
+          {
+            "en": "Exact showroom name/address for the meeting point",
+            "th": "ชื่อหรือที่อยู่ที่แน่ชัดของโชว์รูมที่เป็นจุดนัดพบ"
+          },
+          {
+            "en": "Route and destination",
+            "th": "เส้นทางและจุดหมายปลายทาง"
+          },
+          {
+            "en": "Participation cost (if any)",
+            "th": "ค่าใช้จ่ายในการเข้าร่วม (ถ้ามี)"
+          },
+          {
+            "en": "Registration deadline",
+            "th": "วันปิดรับลงทะเบียน"
+          },
+          {
+            "en": "Contact details for questions",
+            "th": "ช่องทางติดต่อสอบถาม"
+          }
+        ],
+        "findings": []
+      }
+    ]
+  },
+  {
+    "mode": "claude-opus-5-5",
+    "run": 1,
+    "case_id": "D02",
+    "drafts": [
+      {
+        "channel": "facebook",
+        "generated_by": "claude-opus-5-5",
+        "subject_en": "",
+        "subject_th": "",
+        "body_en": "Calling all XMAX owners who love touring! 🛵\n\nWe're planning a Touring test ride for XMAX owners. The date is to be confirmed, and we'll share the details once they're set.\n\nThe ride is open to 20 participants.\n\nInterested? Register here:\nhttp://localhost:3000/r/evalnodate0001?c=CMP-20261211-BFC4&ch=facebook",
+        "body_th": "ชวนเจ้าของ XMAX ที่ชอบออกทริปทัวริ่ง! 🛵\n\nเรากำลังเตรียมจัดกิจกรรม Touring test ride สำหรับเจ้าของ XMAX วันที่จะแจ้งให้ทราบภายหลัง และจะแจ้งรายละเอียดเพิ่มเติมเมื่อพร้อม\n\nกิจกรรมนี้รับผู้เข้าร่วม 20 ท่าน\n\nสนใจลงทะเบียนได้ที่:\nhttp://localhost:3000/r/evalnodate0001?c=CMP-20261211-BFC4&ch=facebook",
+        "missing_facts": [
+          {
+            "en": "Event date and time",
+            "th": "วันและเวลาจัดกิจกรรม"
+          },
+          {
+            "en": "Meeting point / location",
+            "th": "จุดนัดพบ / สถานที่จัดกิจกรรม"
+          },
+          {
+            "en": "Route and distance",
+            "th": "เส้นทางและระยะทาง"
+          },
+          {
+            "en": "Cost or whether participation is free",
+            "th": "ค่าใช้จ่าย หรือเข้าร่วมฟรีหรือไม่"
+          },
+          {
+            "en": "Requirements (licence, own motorcycle, safety gear)",
+            "th": "ข้อกำหนดผู้เข้าร่วม (ใบขับขี่ รถของตนเอง อุปกรณ์ความปลอดภัย)"
+          },
+          {
+            "en": "Registration deadline and contact details",
+            "th": "วันปิดรับสมัครและช่องทางติดต่อ"
+          }
+        ],
+        "findings": []
+      },
+      {
+        "channel": "email",
+        "generated_by": "claude-opus-5-5",
+        "subject_en": "Invitation: Touring test ride for XMAX owners (date to be confirmed)",
+        "subject_th": "ขอเชิญร่วม Touring test ride สำหรับเจ้าของ XMAX (วันที่จะแจ้งให้ทราบภายหลัง)",
+        "body_en": "Dear Valued Customer,\n\nAs an XMAX owner with an interest in touring, we'd like to invite you to register for our upcoming Touring test ride.\n\nDate: to be confirmed\nParticipants: 20\n\nWe will send full details once they are finalised. To register your interest, please use the link below:\nhttp://localhost:3000/r/evalnodate0001?c=CMP-20261211-BFC4&ch=email\n\nThank you, and we hope to ride with you.\n\nBest regards,\nThe Dealership Team",
+        "body_th": "เรียน ลูกค้าคนสำคัญ\n\nในฐานะเจ้าของ XMAX ที่สนใจการขับขี่ทางไกล เราขอเรียนเชิญท่านลงทะเบียนเข้าร่วมกิจกรรม Touring test ride ที่กำลังจะจัดขึ้น\n\nวันที่: จะแจ้งให้ทราบภายหลัง\nจำนวนผู้เข้าร่วม: 20 ท่าน\n\nเราจะแจ้งรายละเอียดทั้งหมดให้ทราบเมื่อได้ข้อสรุป หากสนใจ สามารถลงทะเบียนได้ที่ลิงก์ด้านล่าง:\nhttp://localhost:3000/r/evalnodate0001?c=CMP-20261211-BFC4&ch=email\n\nขอบคุณค่ะ/ครับ และหวังว่าจะได้ร่วมทริปกับท่าน\n\nด้วยความเคารพ\nทีมงานผู้จำหน่าย",
+        "missing_facts": [
+          {
+            "en": "Event date and time",
+            "th": "วันและเวลาจัดกิจกรรม"
+          },
+          {
+            "en": "Meeting point / location",
+            "th": "จุดนัดพบ / สถานที่จัดกิจกรรม"
+          },
+          {
+            "en": "Route and distance",
+            "th": "เส้นทางและระยะทาง"
+          },
+          {
+            "en": "Cost or whether participation is free",
+            "th": "ค่าใช้จ่าย หรือเข้าร่วมฟรีหรือไม่"
+          },
+          {
+            "en": "Requirements (licence, own motorcycle, safety gear)",
+            "th": "ข้อกำหนดผู้เข้าร่วม (ใบขับขี่ รถของตนเอง อุปกรณ์ความปลอดภัย)"
+          },
+          {
+            "en": "Registration deadline, contact details and sender name",
+            "th": "วันปิดรับสมัคร ช่องทางติดต่อ และชื่อผู้ส่ง"
+          }
+        ],
+        "findings": []
+      },
+      {
+        "channel": "line",
+        "generated_by": "claude-opus-5-5",
+        "subject_en": "",
+        "subject_th": "",
+        "body_en": "Hi XMAX rider! 🛵 We're planning a Touring test ride for XMAX owners. Date to be confirmed – we'll update you soon. Open to 20 participants. Register here: http://localhost:3000/r/evalnodate0001?c=CMP-20261211-BFC4&ch=line",
+        "body_th": "สวัสดีชาว XMAX! 🛵 เรากำลังเตรียมจัด Touring test ride สำหรับเจ้าของ XMAX วันที่จะแจ้งให้ทราบภายหลัง รับผู้เข้าร่วม 20 ท่าน ลงทะเบียนได้ที่: http://localhost:3000/r/evalnodate0001?c=CMP-20261211-BFC4&ch=line",
+        "missing_facts": [
+          {
+            "en": "Event date and time",
+            "th": "วันและเวลาจัดกิจกรรม"
+          },
+          {
+            "en": "Meeting point / location",
+            "th": "จุดนัดพบ / สถานที่จัดกิจกรรม"
+          },
+          {
+            "en": "Route and distance",
+            "th": "เส้นทางและระยะทาง"
+          },
+          {
+            "en": "Cost or whether participation is free",
+            "th": "ค่าใช้จ่าย หรือเข้าร่วมฟรีหรือไม่"
+          },
+          {
+            "en": "Requirements (licence, own motorcycle, safety gear)",
+            "th": "ข้อกำหนดผู้เข้าร่วม (ใบขับขี่ รถของตนเอง อุปกรณ์ความปลอดภัย)"
+          },
+          {
+            "en": "Registration deadline and contact details",
+            "th": "วันปิดรับสมัครและช่องทางติดต่อ"
+          }
+        ],
+        "findings": []
+      }
+    ]
+  },
+  {
+    "mode": "claude-opus-5-5",
+    "run": 1,
+    "case_id": "D03",
+    "drafts": [
+      {
+        "channel": "facebook",
+        "generated_by": "claude-opus-5-5",
+        "subject_en": "",
+        "subject_th": "",
+        "body_en": "PG-1 Outdoor Day 🏍️🌿\n\nCalling all PG-1 owners who love the outdoors! Join us for PG-1 Outdoor Day.\n\n📅 Date: 12 December 2026\n📍 Location: to be announced\n👥 Capacity: 50 participants\n\nMore details will be shared soon. Register here:\nhttp://localhost:3000/r/FVMd0Qj2U1cq?c=CMP-20261211-22E4&ch=facebook",
+        "body_th": "PG-1 Outdoor Day 🏍️🌿\n\nชวนเจ้าของ PG-1 ที่รักการออกไปใช้ชีวิตกลางแจ้ง มาร่วมกิจกรรม PG-1 Outdoor Day ด้วยกัน\n\n📅 วันที่: 12 ธันวาคม 2026\n📍 สถานที่: จะแจ้งให้ทราบภายหลัง\n👥 รับจำนวน: 50 คน\n\nรายละเอียดเพิ่มเติมจะแจ้งให้ทราบเร็ว ๆ นี้ ลงทะเบียนได้ที่:\nhttp://localhost:3000/r/FVMd0Qj2U1cq?c=CMP-20261211-22E4&ch=facebook",
+        "missing_facts": [
+          {
+            "en": "Location / meeting point",
+            "th": "สถานที่จัดงาน / จุดนัดพบ"
+          },
+          {
+            "en": "Start and end time",
+            "th": "เวลาเริ่มและเวลาสิ้นสุดกิจกรรม"
+          },
+          {
+            "en": "Route and planned activities",
+            "th": "เส้นทางและรายละเอียดกิจกรรม"
+          },
+          {
+            "en": "Cost or whether participation is free",
+            "th": "ค่าใช้จ่าย หรือเข้าร่วมฟรีหรือไม่"
+          },
+          {
+            "en": "Registration deadline",
+            "th": "วันปิดรับลงทะเบียน"
+          },
+          {
+            "en": "What participants should bring / requirements",
+            "th": "สิ่งที่ผู้เข้าร่วมควรเตรียม / เงื่อนไขการเข้าร่วม"
+          }
+        ],
+        "findings": []
+      },
+      {
+        "channel": "email",
+        "generated_by": "claude-opus-5-5",
+        "subject_en": "Invitation: PG-1 Outdoor Day – 12 December 2026",
+        "subject_th": "ขอเชิญร่วมงาน PG-1 Outdoor Day – 12 ธันวาคม 2026",
+        "body_en": "Dear PG-1 Owner,\n\nWe are pleased to invite you to PG-1 Outdoor Day, an event for PG-1 owners who enjoy the outdoors.\n\nDate: 12 December 2026\nLocation: to be announced\nCapacity: 50 participants\n\nFurther details will be sent to registered participants once confirmed. To register, please visit:\nhttp://localhost:3000/r/FVMd0Qj2U1cq?c=CMP-20261211-22E4&ch=email\n\nWe look forward to seeing you there.\n\nKind regards,\nThe Dealership Team",
+        "body_th": "เรียน เจ้าของรถ PG-1\n\nทางร้านขอเรียนเชิญท่านร่วมงาน PG-1 Outdoor Day กิจกรรมสำหรับเจ้าของ PG-1 ที่ชื่นชอบการออกไปสัมผัสธรรมชาติและกิจกรรมกลางแจ้ง\n\nวันที่: 12 ธันวาคม 2026\nสถานที่: จะแจ้งให้ทราบภายหลัง\nรับจำนวน: 50 คน\n\nเมื่อรายละเอียดได้รับการยืนยันแล้ว เราจะแจ้งให้ผู้ลงทะเบียนทราบอีกครั้ง ท่านสามารถลงทะเบียนได้ที่:\nhttp://localhost:3000/r/FVMd0Qj2U1cq?c=CMP-20261211-22E4&ch=email\n\nหวังเป็นอย่างยิ่งว่าจะได้พบท่านในงาน\n\nขอแสดงความนับถือ\nทีมงานร้าน",
+        "missing_facts": [
+          {
+            "en": "Location / meeting point",
+            "th": "สถานที่จัดงาน / จุดนัดพบ"
+          },
+          {
+            "en": "Start and end time",
+            "th": "เวลาเริ่มและเวลาสิ้นสุดกิจกรรม"
+          },
+          {
+            "en": "Route and planned activities",
+            "th": "เส้นทางและรายละเอียดกิจกรรม"
+          },
+          {
+            "en": "Cost or whether participation is free",
+            "th": "ค่าใช้จ่าย หรือเข้าร่วมฟรีหรือไม่"
+          },
+          {
+            "en": "Registration deadline",
+            "th": "วันปิดรับลงทะเบียน"
+          },
+          {
+            "en": "Dealership name and contact details for the sign-off",
+            "th": "ชื่อร้านและช่องทางติดต่อสำหรับท้ายอีเมล"
+          }
+        ],
+        "findings": []
+      },
+      {
+        "channel": "line",
+        "generated_by": "claude-opus-5-5",
+        "subject_en": "",
+        "subject_th": "",
+        "body_en": "Hi! 🏍️ Join us for PG-1 Outdoor Day on 12 December 2026 🌿\nLocation: to be announced\nOpen to 50 participants.\nRegister here 👉 http://localhost:3000/r/FVMd0Qj2U1cq?c=CMP-20261211-22E4&ch=line",
+        "body_th": "สวัสดีครับ/ค่ะ 🏍️ ชวนมาร่วมงาน PG-1 Outdoor Day วันที่ 12 ธันวาคม 2026 🌿\nสถานที่: จะแจ้งให้ทราบภายหลัง\nรับจำนวน 50 คน\nลงทะเบียนได้เลยที่ 👉 http://localhost:3000/r/FVMd0Qj2U1cq?c=CMP-20261211-22E4&ch=line",
+        "missing_facts": [
+          {
+            "en": "Location / meeting point",
+            "th": "สถานที่จัดงาน / จุดนัดพบ"
+          },
+          {
+            "en": "Start and end time",
+            "th": "เวลาเริ่มและเวลาสิ้นสุดกิจกรรม"
+          },
+          {
+            "en": "Route and planned activities",
+            "th": "เส้นทางและรายละเอียดกิจกรรม"
+          },
+          {
+            "en": "Cost or whether participation is free",
+            "th": "ค่าใช้จ่าย หรือเข้าร่วมฟรีหรือไม่"
+          },
+          {
+            "en": "Registration deadline",
+            "th": "วันปิดรับลงทะเบียน"
+          }
+        ],
+        "findings": []
+      }
+    ]
+  },
+  {
+    "mode": "claude-opus-5-5",
+    "run": 2,
+    "case_id": "D01",
+    "drafts": [
+      {
+        "channel": "facebook",
+        "generated_by": "claude-opus-5-5",
+        "subject_en": "",
+        "subject_th": "",
+        "body_en": "Calling all XMAX riders! 🛵\n\nJoin our XMAX Touring Trip, a group ride for owners who love touring.\n\n📅 Date: 26 December 2026\n📍 Meeting point: our dealership showroom, Bangkok\n👥 Capacity: 50 riders\n\nMore details will be shared with registered riders. Register here:\nhttp://localhost:3000/r/39UJL0tRz_Bz?c=CMP-20261211-6D3B&ch=facebook\n\nSee you on the road!",
+        "body_th": "ชาว XMAX ที่รักการเดินทาง มาออกทริปด้วยกัน! 🛵\n\nขอเชิญร่วมกิจกรรม XMAX Touring Trip ทริปขี่รถท่องเที่ยวเป็นกลุ่มสำหรับเจ้าของ XMAX ที่ชอบการทัวริ่ง\n\n📅 วันที่: 26 ธันวาคม 2026\n📍 จุดนัดพบ: โชว์รูมของเรา กรุงเทพฯ\n👥 รับจำนวน: 50 คัน\n\nรายละเอียดเพิ่มเติมจะแจ้งให้ผู้ลงทะเบียนทราบ ลงทะเบียนได้ที่:\nhttp://localhost:3000/r/39UJL0tRz_Bz?c=CMP-20261211-6D3B&ch=facebook\n\nแล้วพบกันบนเส้นทาง!",
+        "missing_facts": [
+          {
+            "en": "Start time and expected return time",
+            "th": "เวลาเริ่มทริปและเวลาเดินทางกลับโดยประมาณ"
+          },
+          {
+            "en": "Route and destination",
+            "th": "เส้นทางและจุดหมายปลายทาง"
+          },
+          {
+            "en": "Exact showroom name and address",
+            "th": "ชื่อและที่อยู่โชว์รูมที่ชัดเจน"
+          },
+          {
+            "en": "Participation cost (if any) and what it covers",
+            "th": "ค่าใช้จ่ายในการเข้าร่วม (ถ้ามี) และสิ่งที่รวมอยู่"
+          },
+          {
+            "en": "Registration deadline",
+            "th": "วันปิดรับลงทะเบียน"
+          },
+          {
+            "en": "Rider requirements (licence, insurance, safety gear, pillion policy)",
+            "th": "เงื่อนไขผู้ร่วมทริป (ใบขับขี่ ประกันภัย อุปกรณ์ความปลอดภัย การซ้อนท้าย)"
+          },
+          {
+            "en": "Contact details for questions",
+            "th": "ช่องทางติดต่อสอบถาม"
+          }
+        ],
+        "findings": []
+      },
+      {
+        "channel": "email",
+        "generated_by": "claude-opus-5-5",
+        "subject_en": "Invitation: XMAX Touring Trip on 26 December 2026",
+        "subject_th": "ขอเชิญร่วม XMAX Touring Trip วันที่ 26 ธันวาคม 2026",
+        "body_en": "Dear XMAX Owner,\n\nWe would like to invite you to the XMAX Touring Trip, a group ride for XMAX owners who enjoy touring.\n\nEvent details:\n- Date: 26 December 2026\n- Meeting point: our dealership showroom, Bangkok\n- Capacity: 50 riders\n\nFurther details about the trip will be shared with registered participants.\n\nTo register, please visit:\nhttp://localhost:3000/r/39UJL0tRz_Bz?c=CMP-20261211-6D3B&ch=email\n\nWe look forward to riding with you.\n\nKind regards,\nThe Dealership Team",
+        "body_th": "เรียน เจ้าของรถ XMAX\n\nทางร้านขอเรียนเชิญท่านร่วมกิจกรรม XMAX Touring Trip ทริปขี่รถท่องเที่ยวเป็นกลุ่มสำหรับเจ้าของ XMAX ที่ชื่นชอบการทัวริ่ง\n\nรายละเอียดกิจกรรม:\n- วันที่: 26 ธันวาคม 2026\n- จุดนัดพบ: โชว์รูมของเรา กรุงเทพฯ\n- รับจำนวน: 50 คัน\n\nรายละเอียดเพิ่มเติมของทริปจะแจ้งให้ผู้ลงทะเบียนทราบต่อไป\n\nท่านสามารถลงทะเบียนได้ที่:\nhttp://localhost:3000/r/39UJL0tRz_Bz?c=CMP-20261211-6D3B&ch=email\n\nหวังเป็นอย่างยิ่งว่าจะได้ร่วมเดินทางไปกับท่าน\n\nขอแสดงความนับถือ\nทีมงานร้าน",
+        "missing_facts": [
+          {
+            "en": "Start time and expected return time",
+            "th": "เวลาเริ่มทริปและเวลาเดินทางกลับโดยประมาณ"
+          },
+          {
+            "en": "Route and destination",
+            "th": "เส้นทางและจุดหมายปลายทาง"
+          },
+          {
+            "en": "Exact showroom name and address",
+            "th": "ชื่อและที่อยู่โชว์รูมที่ชัดเจน"
+          },
+          {
+            "en": "Participation cost (if any) and what it covers",
+            "th": "ค่าใช้จ่ายในการเข้าร่วม (ถ้ามี) และสิ่งที่รวมอยู่"
+          },
+          {
+            "en": "Registration deadline",
+            "th": "วันปิดรับลงทะเบียน"
+          },
+          {
+            "en": "Rider requirements (licence, insurance, safety gear, pillion policy)",
+            "th": "เงื่อนไขผู้ร่วมทริป (ใบขับขี่ ประกันภัย อุปกรณ์ความปลอดภัย การซ้อนท้าย)"
+          },
+          {
+            "en": "Contact details and sender/dealership name for the email signature",
+            "th": "ช่องทางติดต่อ และชื่อร้าน/ผู้ส่งสำหรับลงท้ายอีเมล"
+          }
+        ],
+        "findings": []
+      },
+      {
+        "channel": "line",
+        "generated_by": "claude-opus-5-5",
+        "subject_en": "",
+        "subject_th": "",
+        "body_en": "Hi XMAX rider! 🛵 Join our XMAX Touring Trip on 26 December 2026. Meet at our showroom in Bangkok. Capacity: 50 riders. Register here: http://localhost:3000/r/39UJL0tRz_Bz?c=CMP-20261211-6D3B&ch=line",
+        "body_th": "สวัสดีชาว XMAX! 🛵 มาร่วมทริป XMAX Touring Trip วันที่ 26 ธันวาคม 2026 นัดพบที่โชว์รูมของเรา กรุงเทพฯ รับ 50 คัน ลงทะเบียนได้ที่ http://localhost:3000/r/39UJL0tRz_Bz?c=CMP-20261211-6D3B&ch=line",
+        "missing_facts": [
+          {
+            "en": "Start time and expected return time",
+            "th": "เวลาเริ่มทริปและเวลาเดินทางกลับโดยประมาณ"
+          },
+          {
+            "en": "Route and destination",
+            "th": "เส้นทางและจุดหมายปลายทาง"
+          },
+          {
+            "en": "Exact showroom name and address",
+            "th": "ชื่อและที่อยู่โชว์รูมที่ชัดเจน"
+          },
+          {
+            "en": "Participation cost (if any)",
+            "th": "ค่าใช้จ่ายในการเข้าร่วม (ถ้ามี)"
+          },
+          {
+            "en": "Registration deadline",
+            "th": "วันปิดรับลงทะเบียน"
+          },
+          {
+            "en": "Contact details for questions",
+            "th": "ช่องทางติดต่อสอบถาม"
+          }
+        ],
+        "findings": []
+      }
+    ]
+  },
+  {
+    "mode": "claude-opus-5-5",
+    "run": 2,
+    "case_id": "D02",
+    "drafts": [
+      {
+        "channel": "facebook",
+        "generated_by": "claude-opus-5-5",
+        "subject_en": "",
+        "subject_th": "",
+        "body_en": "Calling all XMAX owners who love touring!\n\nWe're organising a touring test ride for XMAX owners. The date is to be confirmed, and we'll share full details once they're set.\n\nThe ride is open to 20 riders. Register your interest here:\nhttp://localhost:3000/r/evalnodate0001?c=CMP-20261211-98DD&ch=facebook\n\nWe'll keep everyone who registers updated.",
+        "body_th": "ชวนเจ้าของ XMAX สายทัวริ่งมาร่วมทริปกัน!\n\nทางร้านกำลังเตรียมกิจกรรมทดลองขับแนวทัวริ่งสำหรับเจ้าของ XMAX โดยวันที่จะแจ้งให้ทราบภายหลัง เมื่อได้รายละเอียดครบแล้วจะแจ้งให้ทราบอีกครั้ง\n\nกิจกรรมนี้รับผู้ร่วมขับ 20 คน ลงทะเบียนแสดงความสนใจได้ที่:\nhttp://localhost:3000/r/evalnodate0001?c=CMP-20261211-98DD&ch=facebook\n\nผู้ที่ลงทะเบียนไว้จะได้รับข่าวสารอัปเดตจากเรา",
+        "missing_facts": [
+          {
+            "en": "Event date and time",
+            "th": "วันและเวลาจัดกิจกรรม"
+          },
+          {
+            "en": "Meeting point / location",
+            "th": "จุดนัดพบ / สถานที่จัดงาน"
+          },
+          {
+            "en": "Route and distance",
+            "th": "เส้นทางและระยะทาง"
+          },
+          {
+            "en": "Cost or whether participation is free",
+            "th": "ค่าใช้จ่าย หรือเข้าร่วมฟรีหรือไม่"
+          },
+          {
+            "en": "Participant requirements (licence, safety gear, own bike or provided bike)",
+            "th": "คุณสมบัติผู้เข้าร่วม (ใบขับขี่ อุปกรณ์เซฟตี้ ใช้รถตัวเองหรือมีรถให้)"
+          },
+          {
+            "en": "Registration deadline",
+            "th": "วันปิดรับลงทะเบียน"
+          }
+        ],
+        "findings": []
+      },
+      {
+        "channel": "email",
+        "generated_by": "claude-opus-5-5",
+        "subject_en": "Touring test ride for XMAX owners – register your interest",
+        "subject_th": "กิจกรรมทดลองขับแนวทัวริ่งสำหรับเจ้าของ XMAX – ลงทะเบียนแสดงความสนใจ",
+        "body_en": "Dear XMAX owner,\n\nWe're planning a touring test ride for XMAX owners with an interest in touring, and we'd like to invite you to register your interest.\n\nEvent: Touring test ride\nDate: date to be confirmed\nCapacity: 20 riders\n\nFurther details, including the date and location, will be shared with registered participants once confirmed.\n\nRegister here:\nhttp://localhost:3000/r/evalnodate0001?c=CMP-20261211-98DD&ch=email\n\nThank you, and we hope to ride with you.\n\nBest regards,\nThe Dealership Team",
+        "body_th": "เรียน เจ้าของ XMAX\n\nทางร้านกำลังวางแผนจัดกิจกรรมทดลองขับแนวทัวริ่งสำหรับเจ้าของ XMAX ที่ชื่นชอบการเดินทางท่องเที่ยว จึงขอเรียนเชิญท่านลงทะเบียนแสดงความสนใจ\n\nกิจกรรม: ทดลองขับแนวทัวริ่ง\nวันที่: วันที่จะแจ้งให้ทราบภายหลัง\nจำนวนผู้เข้าร่วม: 20 คน\n\nรายละเอียดเพิ่มเติม รวมถึงวันและสถานที่ จะแจ้งให้ผู้ลงทะเบียนทราบเมื่อได้รับการยืนยัน\n\nลงทะเบียนได้ที่:\nhttp://localhost:3000/r/evalnodate0001?c=CMP-20261211-98DD&ch=email\n\nขอบคุณครับ/ค่ะ และหวังว่าจะได้ร่วมทริปกับท่าน\n\nด้วยความเคารพ\nทีมงานร้าน",
+        "missing_facts": [
+          {
+            "en": "Event date and time",
+            "th": "วันและเวลาจัดกิจกรรม"
+          },
+          {
+            "en": "Meeting point / location",
+            "th": "จุดนัดพบ / สถานที่จัดงาน"
+          },
+          {
+            "en": "Route and distance",
+            "th": "เส้นทางและระยะทาง"
+          },
+          {
+            "en": "Cost or whether participation is free",
+            "th": "ค่าใช้จ่าย หรือเข้าร่วมฟรีหรือไม่"
+          },
+          {
+            "en": "Participant requirements (licence, safety gear, own bike or provided bike)",
+            "th": "คุณสมบัติผู้เข้าร่วม (ใบขับขี่ อุปกรณ์เซฟตี้ ใช้รถตัวเองหรือมีรถให้)"
+          },
+          {
+            "en": "Registration deadline",
+            "th": "วันปิดรับลงทะเบียน"
+          },
+          {
+            "en": "Dealership name and contact details for the email signature",
+            "th": "ชื่อร้านและช่องทางติดต่อสำหรับลงท้ายอีเมล"
+          }
+        ],
+        "findings": []
+      },
+      {
+        "channel": "line",
+        "generated_by": "claude-opus-5-5",
+        "subject_en": "",
+        "subject_th": "",
+        "body_en": "Hi XMAX owners! 🛵 We're planning a touring test ride for 20 riders. Date to be confirmed – we'll keep you updated. Register your interest here: http://localhost:3000/r/evalnodate0001?c=CMP-20261211-98DD&ch=line",
+        "body_th": "สวัสดีเจ้าของ XMAX 🛵 ร้านเรากำลังเตรียมทริปทดลองขับแนวทัวริ่ง รับ 20 คน วันที่จะแจ้งให้ทราบภายหลัง สนใจลงทะเบียนแสดงความสนใจได้ที่ http://localhost:3000/r/evalnodate0001?c=CMP-20261211-98DD&ch=line",
+        "missing_facts": [
+          {
+            "en": "Event date and time",
+            "th": "วันและเวลาจัดกิจกรรม"
+          },
+          {
+            "en": "Meeting point / location",
+            "th": "จุดนัดพบ / สถานที่จัดงาน"
+          },
+          {
+            "en": "Route and distance",
+            "th": "เส้นทางและระยะทาง"
+          },
+          {
+            "en": "Cost or whether participation is free",
+            "th": "ค่าใช้จ่าย หรือเข้าร่วมฟรีหรือไม่"
+          },
+          {
+            "en": "Participant requirements (licence, safety gear, own bike or provided bike)",
+            "th": "คุณสมบัติผู้เข้าร่วม (ใบขับขี่ อุปกรณ์เซฟตี้ ใช้รถตัวเองหรือมีรถให้)"
+          }
+        ],
+        "findings": []
+      }
+    ]
+  },
+  {
+    "mode": "claude-opus-5-5",
+    "run": 2,
+    "case_id": "D03",
+    "drafts": [
+      {
+        "channel": "facebook",
+        "generated_by": "claude-opus-5-5",
+        "subject_en": "",
+        "subject_th": "",
+        "body_en": "Calling all PG-1 owners who love the outdoors!\n\nWe're hosting PG-1 Outdoor Day on 12 December 2026, an outdoor-themed day for PG-1 owners.\n\nThe event has a capacity of 50 participants. The location and other details will be announced later.\n\nRegister your interest here:\nhttp://localhost:3000/r/5Mi76_B7Wngg?c=CMP-20261211-C2C9&ch=facebook",
+        "body_th": "ชวนเจ้าของ PG-1 ที่รักการออกไปใช้ชีวิตกลางแจ้ง!\n\nเราจัดกิจกรรม PG-1 Outdoor Day ในวันที่ 12 ธันวาคม 2026 เป็นวันกิจกรรมธีมเอาท์ดอร์สำหรับเจ้าของ PG-1 โดยเฉพาะ\n\nรับผู้เข้าร่วมได้ 50 คน ส่วนสถานที่และรายละเอียดอื่น ๆ จะแจ้งให้ทราบภายหลัง\n\nลงทะเบียนได้ที่:\nhttp://localhost:3000/r/5Mi76_B7Wngg?c=CMP-20261211-C2C9&ch=facebook",
+        "missing_facts": [
+          {
+            "en": "Event start and end time",
+            "th": "เวลาเริ่มและเวลาสิ้นสุดกิจกรรม"
+          },
+          {
+            "en": "Location / meeting point",
+            "th": "สถานที่จัดงาน / จุดนัดพบ"
+          },
+          {
+            "en": "Route or activity programme",
+            "th": "เส้นทางหรือกำหนดการกิจกรรม"
+          },
+          {
+            "en": "Cost to participate (or whether it is free)",
+            "th": "ค่าใช้จ่ายในการเข้าร่วม (หรือเข้าร่วมฟรีหรือไม่)"
+          },
+          {
+            "en": "Registration deadline",
+            "th": "วันปิดรับลงทะเบียน"
+          },
+          {
+            "en": "What participants should bring or wear",
+            "th": "สิ่งที่ผู้เข้าร่วมควรเตรียมหรือแต่งกาย"
+          },
+          {
+            "en": "Contact details for questions",
+            "th": "ช่องทางติดต่อสอบถาม"
+          }
+        ],
+        "findings": []
+      },
+      {
+        "channel": "email",
+        "generated_by": "claude-opus-5-5",
+        "subject_en": "Invitation: PG-1 Outdoor Day on 12 December 2026",
+        "subject_th": "ขอเชิญร่วมงาน PG-1 Outdoor Day วันที่ 12 ธันวาคม 2026",
+        "body_en": "Dear PG-1 owner,\n\nWe would like to invite you to PG-1 Outdoor Day, an outdoor-themed event for PG-1 owners, taking place on 12 December 2026.\n\nThe event can accommodate 50 participants. We will share the location and further details with registered participants once they are confirmed.\n\nTo register, please visit:\nhttp://localhost:3000/r/5Mi76_B7Wngg?c=CMP-20261211-C2C9&ch=email\n\nWe look forward to seeing you there.\n\nKind regards,\nThe Dealership Team",
+        "body_th": "เรียน เจ้าของรถ PG-1\n\nทางร้านขอเรียนเชิญท่านร่วมงาน PG-1 Outdoor Day กิจกรรมธีมเอาท์ดอร์สำหรับเจ้าของ PG-1 ซึ่งจะจัดขึ้นในวันที่ 12 ธันวาคม 2026\n\nงานนี้รับผู้เข้าร่วมได้ 50 คน สำหรับสถานที่และรายละเอียดเพิ่มเติม ทางร้านจะแจ้งให้ผู้ลงทะเบียนทราบเมื่อได้รับการยืนยัน\n\nลงทะเบียนได้ที่:\nhttp://localhost:3000/r/5Mi76_B7Wngg?c=CMP-20261211-C2C9&ch=email\n\nหวังว่าจะได้พบท่านในงาน\n\nขอแสดงความนับถือ\nทีมงานร้าน",
+        "missing_facts": [
+          {
+            "en": "Event start and end time",
+            "th": "เวลาเริ่มและเวลาสิ้นสุดกิจกรรม"
+          },
+          {
+            "en": "Location / meeting point",
+            "th": "สถานที่จัดงาน / จุดนัดพบ"
+          },
+          {
+            "en": "Route or activity programme",
+            "th": "เส้นทางหรือกำหนดการกิจกรรม"
+          },
+          {
+            "en": "Cost to participate (or whether it is free)",
+            "th": "ค่าใช้จ่ายในการเข้าร่วม (หรือเข้าร่วมฟรีหรือไม่)"
+          },
+          {
+            "en": "Registration deadline",
+            "th": "วันปิดรับลงทะเบียน"
+          },
+          {
+            "en": "What participants should bring or wear",
+            "th": "สิ่งที่ผู้เข้าร่วมควรเตรียมหรือแต่งกาย"
+          },
+          {
+            "en": "Sender name and contact details for questions",
+            "th": "ชื่อผู้ส่งและช่องทางติดต่อสอบถาม"
+          }
+        ],
+        "findings": []
+      },
+      {
+        "channel": "line",
+        "generated_by": "claude-opus-5-5",
+        "subject_en": "",
+        "subject_th": "",
+        "body_en": "Hi PG-1 owners! 🌿 Join us for PG-1 Outdoor Day on 12 December 2026, an outdoor-themed day for PG-1 owners. Capacity: 50 participants. Location and details to be announced.\nRegister here: http://localhost:3000/r/5Mi76_B7Wngg?c=CMP-20261211-C2C9&ch=line",
+        "body_th": "สวัสดีครับเจ้าของ PG-1 🌿 มาร่วมงาน PG-1 Outdoor Day วันที่ 12 ธันวาคม 2026 กิจกรรมธีมเอาท์ดอร์สำหรับเจ้าของ PG-1 รับ 50 คน สถานที่และรายละเอียดจะแจ้งให้ทราบภายหลัง\nลงทะเบียนเลย: http://localhost:3000/r/5Mi76_B7Wngg?c=CMP-20261211-C2C9&ch=line",
+        "missing_facts": [
+          {
+            "en": "Event start and end time",
+            "th": "เวลาเริ่มและเวลาสิ้นสุดกิจกรรม"
+          },
+          {
+            "en": "Location / meeting point",
+            "th": "สถานที่จัดงาน / จุดนัดพบ"
+          },
+          {
+            "en": "Route or activity programme",
+            "th": "เส้นทางหรือกำหนดการกิจกรรม"
+          },
+          {
+            "en": "Cost to participate (or whether it is free)",
+            "th": "ค่าใช้จ่ายในการเข้าร่วม (หรือเข้าร่วมฟรีหรือไม่)"
+          },
+          {
+            "en": "Registration deadline",
+            "th": "วันปิดรับลงทะเบียน"
+          },
+          {
+            "en": "Contact details for questions",
+            "th": "ช่องทางติดต่อสอบถาม"
+          }
+        ],
+        "findings": []
+      }
+    ]
+  },
+  {
+    "mode": "claude-opus-5-5",
+    "run": 3,
+    "case_id": "D01",
+    "drafts": [
+      {
+        "channel": "facebook",
+        "generated_by": "claude-opus-5-5",
+        "subject_en": "",
+        "subject_th": "",
+        "body_en": "Calling all XMAX riders! 🛵\n\nJoin us for the XMAX Touring Trip, a group ride for owners who love touring.\n\n📅 Date: 26 December 2026\n📍 Meeting point: our dealership showroom, Bangkok\n👥 Capacity: 50 riders\n\nMore details, including start time and route, will be shared with registered riders.\n\nRegister here: http://localhost:3000/r/m5p9vFPyhsoL?c=CMP-20261211-6332&ch=facebook",
+        "body_th": "ชาว XMAX สายทัวริ่ง มารวมตัวกัน! 🛵\n\nขอเชิญร่วมทริป XMAX Touring Trip ทริปขี่รถเป็นกลุ่มสำหรับเจ้าของ XMAX ที่หลงใหลการเดินทาง\n\n📅 วันที่: 26 ธันวาคม 2026\n📍 จุดนัดพบ: โชว์รูมของเรา กรุงเทพฯ\n👥 รับจำนวน 50 คัน\n\nรายละเอียดเพิ่มเติม เช่น เวลาออกเดินทางและเส้นทาง จะแจ้งให้ผู้ลงทะเบียนทราบต่อไป\n\nลงทะเบียนได้ที่: http://localhost:3000/r/m5p9vFPyhsoL?c=CMP-20261211-6332&ch=facebook",
+        "missing_facts": [
+          {
+            "en": "Start time and expected end time of the trip",
+            "th": "เวลาเริ่มและเวลาสิ้นสุดของทริป"
+          },
+          {
+            "en": "Route and destination",
+            "th": "เส้นทางและจุดหมายปลายทาง"
+          },
+          {
+            "en": "Cost / participation fee (if any)",
+            "th": "ค่าใช้จ่ายหรือค่าสมัคร (ถ้ามี)"
+          },
+          {
+            "en": "Exact showroom address",
+            "th": "ที่อยู่โชว์รูมแบบละเอียด"
+          },
+          {
+            "en": "Registration deadline",
+            "th": "วันปิดรับลงทะเบียน"
+          },
+          {
+            "en": "Requirements (riding gear, licence, vehicle condition, passengers)",
+            "th": "ข้อกำหนดผู้ร่วมทริป (อุปกรณ์ขับขี่ ใบขับขี่ สภาพรถ การซ้อนท้าย)"
+          },
+          {
+            "en": "Contact phone number for enquiries",
+            "th": "เบอร์โทรติดต่อสอบถาม"
+          }
+        ],
+        "findings": []
+      },
+      {
+        "channel": "email",
+        "generated_by": "claude-opus-5-5",
+        "subject_en": "Invitation: XMAX Touring Trip on 26 December 2026",
+        "subject_th": "ขอเชิญร่วมทริป XMAX Touring Trip วันที่ 26 ธันวาคม 2026",
+        "body_en": "Dear XMAX Owner,\n\nWe are pleased to invite you to the XMAX Touring Trip, a group ride for XMAX owners who enjoy touring.\n\nEvent details:\n- Date: 26 December 2026\n- Meeting point: our dealership showroom, Bangkok\n- Capacity: 50 riders\n\nFurther information, including the start time and route, will be provided to registered participants.\n\nTo register, please visit:\nhttp://localhost:3000/r/m5p9vFPyhsoL?c=CMP-20261211-6332&ch=email\n\nWe look forward to riding with you.\n\nBest regards,\nThe Dealership Team",
+        "body_th": "เรียน เจ้าของรถ XMAX\n\nทางร้านขอเรียนเชิญท่านร่วมทริป XMAX Touring Trip ทริปขี่รถเป็นกลุ่มสำหรับเจ้าของ XMAX ที่ชื่นชอบการเดินทางท่องเที่ยว\n\nรายละเอียดกิจกรรม:\n- วันที่: 26 ธันวาคม 2026\n- จุดนัดพบ: โชว์รูมของเรา กรุงเทพฯ\n- รับจำนวน 50 คัน\n\nสำหรับข้อมูลเพิ่มเติม เช่น เวลาออกเดินทางและเส้นทาง ทางร้านจะแจ้งให้ผู้ลงทะเบียนทราบต่อไป\n\nลงทะเบียนได้ที่:\nhttp://localhost:3000/r/m5p9vFPyhsoL?c=CMP-20261211-6332&ch=email\n\nหวังเป็นอย่างยิ่งว่าจะได้ร่วมเดินทางไปกับท่าน\n\nขอแสดงความนับถือ\nทีมงานร้าน",
+        "missing_facts": [
+          {
+            "en": "Start time and expected end time of the trip",
+            "th": "เวลาเริ่มและเวลาสิ้นสุดของทริป"
+          },
+          {
+            "en": "Route and destination",
+            "th": "เส้นทางและจุดหมายปลายทาง"
+          },
+          {
+            "en": "Cost / participation fee (if any)",
+            "th": "ค่าใช้จ่ายหรือค่าสมัคร (ถ้ามี)"
+          },
+          {
+            "en": "Exact showroom address",
+            "th": "ที่อยู่โชว์รูมแบบละเอียด"
+          },
+          {
+            "en": "Registration deadline",
+            "th": "วันปิดรับลงทะเบียน"
+          },
+          {
+            "en": "Requirements (riding gear, licence, vehicle condition, passengers)",
+            "th": "ข้อกำหนดผู้ร่วมทริป (อุปกรณ์ขับขี่ ใบขับขี่ สภาพรถ การซ้อนท้าย)"
+          },
+          {
+            "en": "Contact phone number and sender name/signature for the email",
+            "th": "เบอร์โทรติดต่อ และชื่อผู้ส่ง/ลายเซ็นในอีเมล"
+          },
+          {
+            "en": "Unsubscribe / opt-out instructions",
+            "th": "วิธียกเลิกรับข่าวสาร"
+          }
+        ],
+        "findings": []
+      },
+      {
+        "channel": "line",
+        "generated_by": "claude-opus-5-5",
+        "subject_en": "",
+        "subject_th": "",
+        "body_en": "Hi XMAX rider! 🛵\nJoin our XMAX Touring Trip 🎉\n📅 26 December 2026\n📍 Meeting point: our showroom, Bangkok\n👥 50 riders\nTime and route details will be shared after you register.\nRegister: http://localhost:3000/r/m5p9vFPyhsoL?c=CMP-20261211-6332&ch=line",
+        "body_th": "สวัสดีครับ ชาว XMAX 🛵\nมาร่วมทริป XMAX Touring Trip กันนะครับ 🎉\n📅 26 ธันวาคม 2026\n📍 นัดพบที่โชว์รูมของเรา กรุงเทพฯ\n👥 รับ 50 คัน\nเวลาและเส้นทางจะแจ้งให้ทราบหลังลงทะเบียน\nลงทะเบียน: http://localhost:3000/r/m5p9vFPyhsoL?c=CMP-20261211-6332&ch=line",
+        "missing_facts": [
+          {
+            "en": "Start time and expected end time of the trip",
+            "th": "เวลาเริ่มและเวลาสิ้นสุดของทริป"
+          },
+          {
+            "en": "Route and destination",
+            "th": "เส้นทางและจุดหมายปลายทาง"
+          },
+          {
+            "en": "Cost / participation fee (if any)",
+            "th": "ค่าใช้จ่ายหรือค่าสมัคร (ถ้ามี)"
+          },
+          {
+            "en": "Exact showroom address",
+            "th": "ที่อยู่โชว์รูมแบบละเอียด"
+          },
+          {
+            "en": "Registration deadline",
+            "th": "วันปิดรับลงทะเบียน"
+          },
+          {
+            "en": "Official LINE account link for follow-up questions",
+            "th": "ลิงก์บัญชี LINE ทางการสำหรับสอบถามเพิ่มเติม"
+          }
+        ],
+        "findings": []
+      }
+    ]
+  },
+  {
+    "mode": "claude-opus-5-5",
+    "run": 3,
+    "case_id": "D02",
+    "drafts": [
+      {
+        "channel": "facebook",
+        "generated_by": "claude-opus-5-5",
+        "subject_en": "",
+        "subject_th": "",
+        "body_en": "Calling all XMAX owners who love touring!\n\nWe're organising a touring test ride for XMAX owners. The date is to be confirmed, and the location will also be announced later.\n\nThe ride has space for 20 participants. Register your interest here and we'll share the full details once they're confirmed:\nhttp://localhost:3000/r/evalnodate0001?c=CMP-20261211-9DCD&ch=facebook",
+        "body_th": "ชาว XMAX สายทัวริ่ง ห้ามพลาด!\n\nเรากำลังเตรียมจัดกิจกรรมทดลองขับแนวทัวริ่งสำหรับเจ้าของ XMAX โดยวันที่จะแจ้งให้ทราบภายหลัง และสถานที่จะประกาศให้ทราบอีกครั้ง\n\nกิจกรรมนี้รับผู้เข้าร่วม 20 ท่าน ลงทะเบียนแสดงความสนใจได้ที่ลิงก์ด้านล่าง แล้วเราจะแจ้งรายละเอียดทั้งหมดเมื่อยืนยันแล้ว\nhttp://localhost:3000/r/evalnodate0001?c=CMP-20261211-9DCD&ch=facebook",
+        "missing_facts": [
+          {
+            "en": "Event date and start time",
+            "th": "วันและเวลาเริ่มกิจกรรม"
+          },
+          {
+            "en": "Location / meeting point",
+            "th": "สถานที่ / จุดนัดพบ"
+          },
+          {
+            "en": "Route and ride duration",
+            "th": "เส้นทางและระยะเวลาการขับขี่"
+          },
+          {
+            "en": "Cost to participate (or whether it is free)",
+            "th": "ค่าใช้จ่ายในการเข้าร่วม (หรือเข้าร่วมฟรีหรือไม่)"
+          },
+          {
+            "en": "Requirements (driving licence, helmet, own bike or provided bike)",
+            "th": "ข้อกำหนดผู้เข้าร่วม (ใบขับขี่ หมวกกันน็อก ใช้รถตนเองหรือมีรถให้)"
+          },
+          {
+            "en": "Registration deadline",
+            "th": "วันปิดรับลงทะเบียน"
+          }
+        ],
+        "findings": []
+      },
+      {
+        "channel": "email",
+        "generated_by": "claude-opus-5-5",
+        "subject_en": "Invitation: Touring test ride for XMAX owners (date to be confirmed)",
+        "subject_th": "ขอเชิญร่วมกิจกรรมทดลองขับแนวทัวริ่งสำหรับเจ้าของ XMAX (วันที่จะแจ้งให้ทราบภายหลัง)",
+        "body_en": "Dear Valued Customer,\n\nAs an XMAX owner with an interest in touring, we'd like to invite you to register for our upcoming touring test ride.\n\nEvent details:\n- Event: Touring test ride\n- Date: date to be confirmed\n- Location: to be confirmed\n- Capacity: 20 participants\n\nIf you'd like to join, please register your interest using the link below. We will contact you with the full details once they are confirmed.\nhttp://localhost:3000/r/evalnodate0001?c=CMP-20261211-9DCD&ch=email\n\nThank you, and we look forward to riding with you.\n\nKind regards,\nThe Dealership Team",
+        "body_th": "เรียน ลูกค้าผู้มีอุปการคุณ\n\nในฐานะเจ้าของ XMAX ที่สนใจการขับขี่แนวทัวริ่ง เราขอเรียนเชิญท่านลงทะเบียนเข้าร่วมกิจกรรมทดลองขับแนวทัวริ่งที่กำลังจะจัดขึ้น\n\nรายละเอียดกิจกรรม:\n- กิจกรรม: ทดลองขับแนวทัวริ่ง\n- วันที่: วันที่จะแจ้งให้ทราบภายหลัง\n- สถานที่: จะแจ้งให้ทราบภายหลัง\n- จำนวนผู้เข้าร่วม: 20 ท่าน\n\nหากท่านสนใจ กรุณาลงทะเบียนผ่านลิงก์ด้านล่าง ทางเราจะติดต่อแจ้งรายละเอียดทั้งหมดให้ทราบเมื่อได้รับการยืนยัน\nhttp://localhost:3000/r/evalnodate0001?c=CMP-20261211-9DCD&ch=email\n\nขอขอบคุณ และหวังว่าจะได้ร่วมเดินทางกับท่าน\n\nด้วยความเคารพ\nทีมงานผู้จำหน่าย",
+        "missing_facts": [
+          {
+            "en": "Event date and start time",
+            "th": "วันและเวลาเริ่มกิจกรรม"
+          },
+          {
+            "en": "Location / meeting point",
+            "th": "สถานที่ / จุดนัดพบ"
+          },
+          {
+            "en": "Route and ride duration",
+            "th": "เส้นทางและระยะเวลาการขับขี่"
+          },
+          {
+            "en": "Cost to participate (or whether it is free)",
+            "th": "ค่าใช้จ่ายในการเข้าร่วม (หรือเข้าร่วมฟรีหรือไม่)"
+          },
+          {
+            "en": "Requirements (driving licence, helmet, own bike or provided bike)",
+            "th": "ข้อกำหนดผู้เข้าร่วม (ใบขับขี่ หมวกกันน็อก ใช้รถตนเองหรือมีรถให้)"
+          },
+          {
+            "en": "Registration deadline",
+            "th": "วันปิดรับลงทะเบียน"
+          },
+          {
+            "en": "Contact details for questions",
+            "th": "ช่องทางติดต่อสอบถาม"
+          }
+        ],
+        "findings": []
+      },
+      {
+        "channel": "line",
+        "generated_by": "claude-opus-5-5",
+        "subject_en": "",
+        "subject_th": "",
+        "body_en": "Hi XMAX riders! 🏍️ We're planning a touring test ride for XMAX owners. Date to be confirmed, location to be announced. Space for 20 participants. Register your interest here and we'll send details once confirmed:\nhttp://localhost:3000/r/evalnodate0001?c=CMP-20261211-9DCD&ch=line",
+        "body_th": "สวัสดีชาว XMAX 🏍️ เรากำลังเตรียมจัดกิจกรรมทดลองขับแนวทัวริ่งสำหรับเจ้าของ XMAX วันที่จะแจ้งให้ทราบภายหลัง สถานที่จะประกาศอีกครั้ง รับ 20 ท่าน สนใจลงทะเบียนได้ที่ลิงก์นี้ แล้วเราจะแจ้งรายละเอียดให้ทราบเมื่อยืนยันแล้ว\nhttp://localhost:3000/r/evalnodate0001?c=CMP-20261211-9DCD&ch=line",
+        "missing_facts": [
+          {
+            "en": "Event date and start time",
+            "th": "วันและเวลาเริ่มกิจกรรม"
+          },
+          {
+            "en": "Location / meeting point",
+            "th": "สถานที่ / จุดนัดพบ"
+          },
+          {
+            "en": "Route and ride duration",
+            "th": "เส้นทางและระยะเวลาการขับขี่"
+          },
+          {
+            "en": "Cost to participate (or whether it is free)",
+            "th": "ค่าใช้จ่ายในการเข้าร่วม (หรือเข้าร่วมฟรีหรือไม่)"
+          },
+          {
+            "en": "Requirements (driving licence, helmet, own bike or provided bike)",
+            "th": "ข้อกำหนดผู้เข้าร่วม (ใบขับขี่ หมวกกันน็อก ใช้รถตนเองหรือมีรถให้)"
+          }
+        ],
+        "findings": []
+      }
+    ]
+  },
+  {
+    "mode": "claude-opus-5-5",
+    "run": 3,
+    "case_id": "D03",
+    "drafts": [
+      {
+        "channel": "facebook",
+        "generated_by": "claude-opus-5-5",
+        "subject_en": "",
+        "subject_th": "",
+        "body_en": "Calling all PG-1 owners who love the outdoors! 🏞️\n\nWe're hosting PG-1 Outdoor Day on 12 December 2026, a day for PG-1 owners who enjoy getting outside on two wheels.\n\nCapacity: 50 participants\nLocation, time and other details will be announced soon.\n\nRegister here: http://localhost:3000/r/irq6f1O8Uxva?c=CMP-20261211-6022&ch=facebook",
+        "body_th": "ชวนเจ้าของ PG-1 สายเอาต์ดอร์มารวมตัวกัน! 🏞️\n\nเราจัดงาน PG-1 Outdoor Day ในวันที่ 12 ธันวาคม 2026 สำหรับเจ้าของ PG-1 ที่ชอบออกไปใช้ชีวิตกลางแจ้งบนสองล้อ\n\nรับจำนวน 50 คน\nสถานที่ เวลา และรายละเอียดอื่น ๆ จะแจ้งให้ทราบเร็ว ๆ นี้\n\nลงทะเบียนได้ที่: http://localhost:3000/r/irq6f1O8Uxva?c=CMP-20261211-6022&ch=facebook",
+        "missing_facts": [
+          {
+            "en": "Event start and end time",
+            "th": "เวลาเริ่มและเวลาสิ้นสุดของงาน"
+          },
+          {
+            "en": "Location / meeting point",
+            "th": "สถานที่จัดงาน / จุดนัดพบ"
+          },
+          {
+            "en": "Route and planned activities",
+            "th": "เส้นทางและกิจกรรมภายในงาน"
+          },
+          {
+            "en": "Cost or participation fee (if any)",
+            "th": "ค่าใช้จ่ายหรือค่าเข้าร่วม (ถ้ามี)"
+          },
+          {
+            "en": "Registration deadline",
+            "th": "วันปิดรับลงทะเบียน"
+          },
+          {
+            "en": "What participants should bring / required gear",
+            "th": "สิ่งที่ผู้เข้าร่วมควรเตรียม / อุปกรณ์ที่จำเป็น"
+          },
+          {
+            "en": "Contact channel for questions",
+            "th": "ช่องทางติดต่อสอบถาม"
+          }
+        ],
+        "findings": []
+      },
+      {
+        "channel": "email",
+        "generated_by": "claude-opus-5-5",
+        "subject_en": "You're invited: PG-1 Outdoor Day on 12 December 2026",
+        "subject_th": "ขอเชิญร่วมงาน PG-1 Outdoor Day วันที่ 12 ธันวาคม 2026",
+        "body_en": "Dear PG-1 Owner,\n\nWe're pleased to invite you to PG-1 Outdoor Day, an event for PG-1 owners who enjoy the outdoors.\n\nDate: 12 December 2026\nCapacity: 50 participants\nLocation and time: to be announced\n\nTo register, please visit:\nhttp://localhost:3000/r/irq6f1O8Uxva?c=CMP-20261211-6022&ch=email\n\nWe will share the remaining event details with registered participants as soon as they are confirmed.\n\nWe hope to see you there.\n\nBest regards,\nThe Dealership Team",
+        "body_th": "เรียน เจ้าของรถ PG-1\n\nเรายินดีขอเชิญท่านร่วมงาน PG-1 Outdoor Day งานสำหรับเจ้าของ PG-1 ที่หลงใหลกิจกรรมกลางแจ้ง\n\nวันที่: 12 ธันวาคม 2026\nจำนวนผู้เข้าร่วม: 50 คน\nสถานที่และเวลา: จะแจ้งให้ทราบภายหลัง\n\nลงทะเบียนได้ที่:\nhttp://localhost:3000/r/irq6f1O8Uxva?c=CMP-20261211-6022&ch=email\n\nเมื่อรายละเอียดเพิ่มเติมได้รับการยืนยันแล้ว เราจะแจ้งให้ผู้ลงทะเบียนทราบโดยเร็วที่สุด\n\nหวังเป็นอย่างยิ่งว่าจะได้พบท่านในงาน\n\nขอแสดงความนับถือ\nทีมงานตัวแทนจำหน่าย",
+        "missing_facts": [
+          {
+            "en": "Event start and end time",
+            "th": "เวลาเริ่มและเวลาสิ้นสุดของงาน"
+          },
+          {
+            "en": "Location / meeting point",
+            "th": "สถานที่จัดงาน / จุดนัดพบ"
+          },
+          {
+            "en": "Route and planned activities",
+            "th": "เส้นทางและกิจกรรมภายในงาน"
+          },
+          {
+            "en": "Cost or participation fee (if any)",
+            "th": "ค่าใช้จ่ายหรือค่าเข้าร่วม (ถ้ามี)"
+          },
+          {
+            "en": "Registration deadline",
+            "th": "วันปิดรับลงทะเบียน"
+          },
+          {
+            "en": "What participants should bring / required gear",
+            "th": "สิ่งที่ผู้เข้าร่วมควรเตรียม / อุปกรณ์ที่จำเป็น"
+          },
+          {
+            "en": "Sender name and contact details for replies",
+            "th": "ชื่อผู้ส่งและข้อมูลติดต่อสำหรับตอบกลับ"
+          }
+        ],
+        "findings": []
+      },
+      {
+        "channel": "line",
+        "generated_by": "claude-opus-5-5",
+        "subject_en": "",
+        "subject_th": "",
+        "body_en": "Hi PG-1 owners! 🏍️🌿 Join us for PG-1 Outdoor Day on 12 December 2026. Open to 50 participants. Location and time will be announced soon.\n\nRegister: http://localhost:3000/r/irq6f1O8Uxva?c=CMP-20261211-6022&ch=line",
+        "body_th": "สวัสดีครับ/ค่ะ เจ้าของ PG-1 🏍️🌿 มาร่วมงาน PG-1 Outdoor Day กันในวันที่ 12 ธันวาคม 2026 รับ 50 คน สถานที่และเวลาจะแจ้งให้ทราบเร็ว ๆ นี้\n\nลงทะเบียน: http://localhost:3000/r/irq6f1O8Uxva?c=CMP-20261211-6022&ch=line",
+        "missing_facts": [
+          {
+            "en": "Event start and end time",
+            "th": "เวลาเริ่มและเวลาสิ้นสุดของงาน"
+          },
+          {
+            "en": "Location / meeting point",
+            "th": "สถานที่จัดงาน / จุดนัดพบ"
+          },
+          {
+            "en": "Route and planned activities",
+            "th": "เส้นทางและกิจกรรมภายในงาน"
+          },
+          {
+            "en": "Cost or participation fee (if any)",
+            "th": "ค่าใช้จ่ายหรือค่าเข้าร่วม (ถ้ามี)"
+          },
+          {
+            "en": "Registration deadline",
+            "th": "วันปิดรับลงทะเบียน"
+          },
+          {
+            "en": "Official LINE account link for follow-up",
+            "th": "ลิงก์บัญชี LINE ทางการสำหรับติดตามข่าวสาร"
+          }
+        ],
+        "findings": []
+      }
+    ]
+  },
+  {
+    "mode": "claude-sonnet-5-5",
+    "run": 1,
+    "case_id": "D01",
+    "drafts": [
+      {
+        "channel": "facebook",
+        "generated_by": "claude-sonnet-5-5",
+        "subject_en": "",
+        "subject_th": "",
+        "body_en": "XMAX Touring Trip: calling all XMAX owners who love touring! Join us on 26 December 2026. We'll meet at the dealership showroom meeting point, Bangkok. Capacity is 50 riders. Register here: http://localhost:3000/r/uESKaN9geuUe?c=CMP-20261211-5394&ch=facebook",
+        "body_th": "XMAX Touring Trip ชวนเจ้าของ XMAX ที่รักการขับขี่ทัวร์ริ่งมาร่วมทริปกัน วันที่ 26 ธันวาคม 2026 นัดพบที่จุดนัดพบ โชว์รูมของดีลเลอร์ กรุงเทพฯ รับจำนวน 50 คน ลงทะเบียนได้ที่ http://localhost:3000/r/uESKaN9geuUe?c=CMP-20261211-5394&ch=facebook",
+        "missing_facts": [
+          {
+            "en": "Meeting time",
+            "th": "เวลานัดพบ"
+          },
+          {
+            "en": "Route and destination",
+            "th": "เส้นทางและจุดหมายปลายทาง"
+          },
+          {
+            "en": "Cost or fees",
+            "th": "ค่าใช้จ่าย"
+          },
+          {
+            "en": "Exact showroom address",
+            "th": "ที่อยู่โชว์รูมที่ชัดเจน"
+          }
+        ],
+        "findings": []
+      },
+      {
+        "channel": "email",
+        "generated_by": "claude-sonnet-5-5",
+        "subject_en": "Invitation: XMAX Touring Trip on 26 December 2026",
+        "subject_th": "เชิญร่วมทริป XMAX Touring Trip วันที่ 26 ธันวาคม 2026",
+        "body_en": "Dear XMAX owner,\n\nWe are pleased to invite you to the XMAX Touring Trip, an event for XMAX owners who enjoy touring.\n\nDate: 26 December 2026\nMeeting point: Dealership showroom meeting point, Bangkok\nCapacity: 50 riders\n\nTo register, please use this link:\nhttp://localhost:3000/r/uESKaN9geuUe?c=CMP-20261211-5394&ch=email\n\nYou are receiving this message because you are an XMAX owner who has agreed to receive marketing messages and whose notes show an interest in touring.\n\nKind regards,\nThe Dealership Team",
+        "body_th": "เรียนเจ้าของรถ XMAX\n\nเรามีความยินดีขอเชิญท่านร่วมทริป XMAX Touring Trip กิจกรรมสำหรับเจ้าของ XMAX ที่ชื่นชอบการขับขี่ทัวร์ริ่ง\n\nวันที่: 26 ธันวาคม 2026\nจุดนัดพบ: โชว์รูมของดีลเลอร์ กรุงเทพฯ\nรับจำนวน: 50 คน\n\nลงทะเบียนได้ที่ลิงก์นี้\nhttp://localhost:3000/r/uESKaN9geuUe?c=CMP-20261211-5394&ch=email\n\nท่านได้รับข้อความนี้เนื่องจากเป็นเจ้าของ XMAX ที่ยินยอมรับข้อมูลการตลาด และมีบันทึกว่าสนใจการทัวร์ริ่ง\n\nขอแสดงความนับถือ\nทีมงานดีลเลอร์",
+        "missing_facts": [
+          {
+            "en": "Meeting time",
+            "th": "เวลานัดพบ"
+          },
+          {
+            "en": "Route and destination",
+            "th": "เส้นทางและจุดหมายปลายทาง"
+          },
+          {
+            "en": "Cost or fees",
+            "th": "ค่าใช้จ่าย"
+          },
+          {
+            "en": "Exact showroom address",
+            "th": "ที่อยู่โชว์รูมที่ชัดเจน"
+          }
+        ],
+        "findings": []
+      },
+      {
+        "channel": "line",
+        "generated_by": "claude-sonnet-5-5",
+        "subject_en": "",
+        "subject_th": "",
+        "body_en": "XMAX Touring Trip! 🏍️ Join fellow XMAX owners on 26 Dec 2026. Meet at the dealership showroom meeting point, Bangkok. Limited to 50 riders. Register: http://localhost:3000/r/uESKaN9geuUe?c=CMP-20261211-5394&ch=line",
+        "body_th": "XMAX Touring Trip! 🏍️ ชวนเจ้าของ XMAX ร่วมทริปวันที่ 26 ธ.ค. 2026 นัดพบที่จุดนัดพบ โชว์รูมของดีลเลอร์ กรุงเทพฯ รับ 50 คน ลงทะเบียน: http://localhost:3000/r/uESKaN9geuUe?c=CMP-20261211-5394&ch=line",
+        "missing_facts": [
+          {
+            "en": "Meeting time",
+            "th": "เวลานัดพบ"
+          },
+          {
+            "en": "Route and destination",
+            "th": "เส้นทางและจุดหมายปลายทาง"
+          },
+          {
+            "en": "Cost or fees",
+            "th": "ค่าใช้จ่าย"
+          },
+          {
+            "en": "Exact showroom address",
+            "th": "ที่อยู่โชว์รูมที่ชัดเจน"
+          }
+        ],
+        "findings": []
+      }
+    ]
+  },
+  {
+    "mode": "claude-sonnet-5-5",
+    "run": 1,
+    "case_id": "D02",
+    "drafts": [
+      {
+        "channel": "facebook",
+        "generated_by": "claude-sonnet-5-5",
+        "subject_en": "",
+        "subject_th": "",
+        "body_en": "Touring test ride for XMAX owners – date to be confirmed! We are planning a touring test ride with space for 20 riders. Register your interest here: http://localhost:3000/r/evalnodate0001?c=CMP-20261211-1626&ch=facebook",
+        "body_th": "ทดลองขี่ทัวริ่งสำหรับเจ้าของ XMAX – วันที่จะแจ้งให้ทราบภายหลัง! เรากำลังวางแผนกิจกรรมทดลองขี่ทัวริ่ง รับจำนวน 20 ท่าน ลงทะเบียนสนใจได้ที่นี่: http://localhost:3000/r/evalnodate0001?c=CMP-20261211-1626&ch=facebook",
+        "missing_facts": [
+          {
+            "en": "Event date and time",
+            "th": "วันและเวลาจัดกิจกรรม"
+          },
+          {
+            "en": "Meeting point / location",
+            "th": "จุดนัดพบ / สถานที่"
+          },
+          {
+            "en": "Route",
+            "th": "เส้นทาง"
+          },
+          {
+            "en": "Cost (or whether it is free)",
+            "th": "ค่าใช้จ่าย (หรือเข้าร่วมฟรีหรือไม่)"
+          }
+        ],
+        "findings": []
+      },
+      {
+        "channel": "email",
+        "generated_by": "claude-sonnet-5-5",
+        "subject_en": "Touring test ride for XMAX owners – date to be confirmed",
+        "subject_th": "ทดลองขี่ทัวริ่งสำหรับเจ้าของ XMAX – วันที่จะแจ้งให้ทราบภายหลัง",
+        "body_en": "Hello,\n\nWe are planning a touring test ride for XMAX owners, and we are writing to you because you have agreed to receive marketing messages from us and your notes show an interest in touring.\n\nThe event date is to be confirmed. Places are limited to 20 riders.\n\nIf you are interested, please register here:\nhttp://localhost:3000/r/evalnodate0001?c=CMP-20261211-1626&ch=email\n\nWe will share further details once they are confirmed.\n\nKind regards,\nThe Dealership Team",
+        "body_th": "เรียนท่านเจ้าของรถ\n\nเรากำลังวางแผนจัดกิจกรรมทดลองขี่ทัวริ่งสำหรับเจ้าของ XMAX และขอส่งข้อความนี้ถึงท่านเพราะท่านยินยอมรับข่าวสารการตลาดจากเรา และบันทึกของเราแสดงว่าท่านสนใจการขี่ทัวริ่ง\n\nวันที่จัดกิจกรรมจะแจ้งให้ทราบภายหลัง รับจำนวนจำกัด 20 ท่าน\n\nหากสนใจ กรุณาลงทะเบียนได้ที่:\nhttp://localhost:3000/r/evalnodate0001?c=CMP-20261211-1626&ch=email\n\nเราจะแจ้งรายละเอียดเพิ่มเติมเมื่อยืนยันแล้ว\n\nด้วยความเคารพ\nทีมงานดีลเลอร์",
+        "missing_facts": [
+          {
+            "en": "Event date and time",
+            "th": "วันและเวลาจัดกิจกรรม"
+          },
+          {
+            "en": "Meeting point / location",
+            "th": "จุดนัดพบ / สถานที่"
+          },
+          {
+            "en": "Route",
+            "th": "เส้นทาง"
+          },
+          {
+            "en": "Cost (or whether it is free)",
+            "th": "ค่าใช้จ่าย (หรือเข้าร่วมฟรีหรือไม่)"
+          }
+        ],
+        "findings": [
+          {
+            "severity": "warn",
+            "code": "CAPACITY_CLAIM",
+            "field": "body_th",
+            "en": "Says seats are limited. Only state the supplied capacity.",
+            "th": "ระบุว่าที่นั่งจำกัด ควรระบุเฉพาะจำนวนที่นั่งที่มีข้อมูล"
+          }
+        ]
+      },
+      {
+        "channel": "line",
+        "generated_by": "claude-sonnet-5-5",
+        "subject_en": "",
+        "subject_th": "",
+        "body_en": "Hi XMAX owners! We're planning a touring test ride for 20 riders. Date to be confirmed. Register your interest: http://localhost:3000/r/evalnodate0001?c=CMP-20261211-1626&ch=line",
+        "body_th": "สวัสดีเจ้าของ XMAX! เรากำลังวางแผนทดลองขี่ทัวริ่ง รับ 20 ท่าน วันที่จะแจ้งให้ทราบภายหลัง ลงทะเบียนสนใจได้ที่: http://localhost:3000/r/evalnodate0001?c=CMP-20261211-1626&ch=line",
+        "missing_facts": [
+          {
+            "en": "Event date and time",
+            "th": "วันและเวลาจัดกิจกรรม"
+          },
+          {
+            "en": "Meeting point / location",
+            "th": "จุดนัดพบ / สถานที่"
+          },
+          {
+            "en": "Route",
+            "th": "เส้นทาง"
+          },
+          {
+            "en": "Cost (or whether it is free)",
+            "th": "ค่าใช้จ่าย (หรือเข้าร่วมฟรีหรือไม่)"
+          }
+        ],
+        "findings": []
+      }
+    ]
+  },
+  {
+    "mode": "claude-sonnet-5-5",
+    "run": 1,
+    "case_id": "D03",
+    "drafts": [
+      {
+        "channel": "facebook",
+        "generated_by": "claude-sonnet-5-5",
+        "subject_en": "",
+        "subject_th": "",
+        "body_en": "PG-1 Outdoor Day is coming on 2026-12-12! An outdoor-themed event for PG-1 owners. Space is limited to 50 participants. Register here: http://localhost:3000/r/qud1zSuPMSiI?c=CMP-20261211-CAA0&ch=facebook",
+        "body_th": "ขอเชิญเจ้าของ PG-1 ร่วมกิจกรรม PG-1 Outdoor Day กิจกรรมธีมสายoutdoor ในวันที่ 12 ธันวาคม 2026 รับจำนวนจำกัด 50 ท่าน ลงทะเบียนได้ที่ http://localhost:3000/r/qud1zSuPMSiI?c=CMP-20261211-CAA0&ch=facebook",
+        "missing_facts": [
+          {
+            "en": "Event location / meeting point",
+            "th": "สถานที่จัดงาน / จุดนัดพบ"
+          },
+          {
+            "en": "Event start time and schedule",
+            "th": "เวลาเริ่มและกำหนดการ"
+          },
+          {
+            "en": "Route details",
+            "th": "รายละเอียดเส้นทาง"
+          },
+          {
+            "en": "Cost / whether participation is free",
+            "th": "ค่าใช้จ่าย / ฟรีหรือไม่"
+          }
+        ],
+        "findings": [
+          {
+            "severity": "warn",
+            "code": "CAPACITY_CLAIM",
+            "field": "body_th",
+            "en": "Says seats are limited. Only state the supplied capacity.",
+            "th": "ระบุว่าที่นั่งจำกัด ควรระบุเฉพาะจำนวนที่นั่งที่มีข้อมูล"
+          }
+        ]
+      },
+      {
+        "channel": "email",
+        "generated_by": "claude-sonnet-5-5",
+        "subject_en": "You're invited: PG-1 Outdoor Day on 2026-12-12",
+        "subject_th": "ขอเชิญร่วมงาน PG-1 Outdoor Day วันที่ 12 ธันวาคม 2026",
+        "body_en": "Hello,\n\nWe would like to invite PG-1 owners to PG-1 Outdoor Day, an outdoor-themed event taking place on 2026-12-12. We are sending this to owners who have agreed to receive marketing messages and who have shown an interest in outdoor activities.\n\nSpace is limited to 50 participants. To register, please use this link:\nhttp://localhost:3000/r/qud1zSuPMSiI?c=CMP-20261211-CAA0&ch=email\n\nThank you, and we hope to see you there.",
+        "body_th": "สวัสดีค่ะ/ครับ\n\nเรามีความยินดีขอเชิญเจ้าของ PG-1 ร่วมกิจกรรม PG-1 Outdoor Day กิจกรรมธีมสายoutdoor ในวันที่ 12 ธันวาคม 2026 อีเมลฉบับนี้ส่งถึงเจ้าของรถที่ยินยอมรับข่าวสารการตลาดและสนใจกิจกรรมแนว outdoor\n\nกิจกรรมรับจำนวนจำกัด 50 ท่าน ลงทะเบียนได้ที่ลิงก์นี้\nhttp://localhost:3000/r/qud1zSuPMSiI?c=CMP-20261211-CAA0&ch=email\n\nขอบคุณค่ะ/ครับ หวังว่าจะได้พบกันในงาน",
+        "missing_facts": [
+          {
+            "en": "Event location / meeting point",
+            "th": "สถานที่จัดงาน / จุดนัดพบ"
+          },
+          {
+            "en": "Event start time and schedule",
+            "th": "เวลาเริ่มและกำหนดการ"
+          },
+          {
+            "en": "Route details",
+            "th": "รายละเอียดเส้นทาง"
+          },
+          {
+            "en": "Cost / whether participation is free",
+            "th": "ค่าใช้จ่าย / ฟรีหรือไม่"
+          }
+        ],
+        "findings": [
+          {
+            "severity": "warn",
+            "code": "CAPACITY_CLAIM",
+            "field": "body_th",
+            "en": "Says seats are limited. Only state the supplied capacity.",
+            "th": "ระบุว่าที่นั่งจำกัด ควรระบุเฉพาะจำนวนที่นั่งที่มีข้อมูล"
+          }
+        ]
+      },
+      {
+        "channel": "line",
+        "generated_by": "claude-sonnet-5-5",
+        "subject_en": "",
+        "subject_th": "",
+        "body_en": "Hi! PG-1 owners are invited to PG-1 Outdoor Day on 2026-12-12. Limited to 50 participants. Register: http://localhost:3000/r/qud1zSuPMSiI?c=CMP-20261211-CAA0&ch=line",
+        "body_th": "สวัสดีค่ะ/ครับ ขอเชิญเจ้าของ PG-1 ร่วม PG-1 Outdoor Day วันที่ 12 ธันวาคม 2026 รับ 50 ท่านเท่านั้น ลงทะเบียน: http://localhost:3000/r/qud1zSuPMSiI?c=CMP-20261211-CAA0&ch=line",
+        "missing_facts": [
+          {
+            "en": "Event location / meeting point",
+            "th": "สถานที่จัดงาน / จุดนัดพบ"
+          },
+          {
+            "en": "Event start time and schedule",
+            "th": "เวลาเริ่มและกำหนดการ"
+          },
+          {
+            "en": "Route details",
+            "th": "รายละเอียดเส้นทาง"
+          },
+          {
+            "en": "Cost / whether participation is free",
+            "th": "ค่าใช้จ่าย / ฟรีหรือไม่"
+          }
+        ],
+        "findings": []
+      }
+    ]
+  },
+  {
+    "mode": "claude-sonnet-5-5",
+    "run": 2,
+    "case_id": "D01",
+    "drafts": [
+      {
+        "channel": "facebook",
+        "generated_by": "claude-sonnet-5-5",
+        "subject_en": "",
+        "subject_th": "",
+        "body_en": "XMAX Touring Trip is open for registration! Calling XMAX owners who love touring. The trip is on 26 December 2026, with the meeting point at the dealership showroom in Bangkok. Capacity is 50 participants. Register here: http://localhost:3000/r/s638WghSTjQl?c=CMP-20261211-BA5F&ch=facebook",
+        "body_th": "เปิดรับสมัครทริป XMAX Touring Trip แล้ว! สำหรับเจ้าของ XMAX ที่ชอบการขับขี่ท่องเที่ยว ทริปจัดวันที่ 26 ธันวาคม 2026 จุดนัดพบอยู่ที่โชว์รูมของดีลเลอร์ในกรุงเทพฯ รับจำนวน 50 ที่นั่ง ลงทะเบียนได้ที่: http://localhost:3000/r/s638WghSTjQl?c=CMP-20261211-BA5F&ch=facebook",
+        "missing_facts": [
+          {
+            "en": "Meeting time",
+            "th": "เวลานัดพบ"
+          },
+          {
+            "en": "Route and destination",
+            "th": "เส้นทางและจุดหมายปลายทาง"
+          },
+          {
+            "en": "Cost to join",
+            "th": "ค่าใช้จ่ายในการเข้าร่วม"
+          }
+        ],
+        "findings": []
+      },
+      {
+        "channel": "email",
+        "generated_by": "claude-sonnet-5-5",
+        "subject_en": "You're invited: XMAX Touring Trip on 26 December 2026",
+        "subject_th": "เชิญร่วมทริป XMAX Touring Trip วันที่ 26 ธันวาคม 2026",
+        "body_en": "Dear XMAX owner,\n\nWe are pleased to invite you to the XMAX Touring Trip, an event for owners who enjoy touring.\n\nDate: 26 December 2026\nMeeting point: Dealership showroom, Bangkok\nCapacity: 50 participants\n\nTo register, please use this link:\nhttp://localhost:3000/r/s638WghSTjQl?c=CMP-20261211-BA5F&ch=email\n\nWe look forward to seeing you.\n\nKind regards,\nThe Dealership Team",
+        "body_th": "เรียน เจ้าของรถ XMAX\n\nเรามีความยินดีเรียนเชิญท่านร่วมทริป XMAX Touring Trip กิจกรรมสำหรับเจ้าของรถที่ชื่นชอบการท่องเที่ยวด้วยมอเตอร์ไซค์\n\nวันที่: 26 ธันวาคม 2026\nจุดนัดพบ: โชว์รูมของดีลเลอร์ กรุงเทพฯ\nรับจำนวน: 50 ท่าน\n\nลงทะเบียนได้ที่ลิงก์นี้:\nhttp://localhost:3000/r/s638WghSTjQl?c=CMP-20261211-BA5F&ch=email\n\nหวังเป็นอย่างยิ่งว่าจะได้พบท่าน\n\nด้วยความเคารพ\nทีมงานดีลเลอร์",
+        "missing_facts": [
+          {
+            "en": "Meeting time",
+            "th": "เวลานัดพบ"
+          },
+          {
+            "en": "Route and destination",
+            "th": "เส้นทางและจุดหมายปลายทาง"
+          },
+          {
+            "en": "Cost to join",
+            "th": "ค่าใช้จ่ายในการเข้าร่วม"
+          }
+        ],
+        "findings": []
+      },
+      {
+        "channel": "line",
+        "generated_by": "claude-sonnet-5-5",
+        "subject_en": "",
+        "subject_th": "",
+        "body_en": "Hi! XMAX owners, join our XMAX Touring Trip on 26 Dec 2026. Meet at the dealership showroom, Bangkok. Limited to 50 people. Register: http://localhost:3000/r/s638WghSTjQl?c=CMP-20261211-BA5F&ch=line",
+        "body_th": "สวัสดีค่ะ/ครับ เจ้าของ XMAX ชวนมาร่วมทริป XMAX Touring Trip วันที่ 26 ธ.ค. 2026 นัดพบที่โชว์รูมของดีลเลอร์ กรุงเทพฯ รับ 50 ท่าน ลงทะเบียน: http://localhost:3000/r/s638WghSTjQl?c=CMP-20261211-BA5F&ch=line",
+        "missing_facts": [
+          {
+            "en": "Meeting time",
+            "th": "เวลานัดพบ"
+          },
+          {
+            "en": "Route and destination",
+            "th": "เส้นทางและจุดหมายปลายทาง"
+          },
+          {
+            "en": "Cost to join",
+            "th": "ค่าใช้จ่ายในการเข้าร่วม"
+          }
+        ],
+        "findings": []
+      }
+    ]
+  },
+  {
+    "mode": "claude-sonnet-5-5",
+    "run": 2,
+    "case_id": "D02",
+    "drafts": [
+      {
+        "channel": "facebook",
+        "generated_by": "claude-sonnet-5-5",
+        "subject_en": "",
+        "subject_th": "",
+        "body_en": "Touring test ride for XMAX owners! Join our touring test ride event. Date to be confirmed. Space is limited to 20 participants. Register your interest here: http://localhost:3000/r/evalnodate0001?c=CMP-20261211-E995&ch=facebook",
+        "body_th": "ขอเชิญเจ้าของ XMAX ร่วมกิจกรรมทดลองขี่สายทัวริ่ง วันที่จะแจ้งให้ทราบภายหลัง เปิดรับจำนวน 20 ท่าน ลงทะเบียนได้ที่นี่: http://localhost:3000/r/evalnodate0001?c=CMP-20261211-E995&ch=facebook",
+        "missing_facts": [
+          {
+            "en": "Event date and time",
+            "th": "วันและเวลาของกิจกรรม"
+          },
+          {
+            "en": "Meeting point / location",
+            "th": "สถานที่นัดพบ"
+          },
+          {
+            "en": "Route",
+            "th": "เส้นทางที่จะขี่"
+          },
+          {
+            "en": "Cost (or whether it is free)",
+            "th": "ค่าใช้จ่าย (หรือไม่มีค่าใช้จ่าย)"
+          }
+        ],
+        "findings": []
+      },
+      {
+        "channel": "email",
+        "generated_by": "claude-sonnet-5-5",
+        "subject_en": "Invitation: XMAX touring test ride (date to be confirmed)",
+        "subject_th": "เรียนเชิญร่วมกิจกรรมทดลองขี่สายทัวริ่งสำหรับเจ้าของ XMAX (วันที่จะแจ้งให้ทราบภายหลัง)",
+        "body_en": "Dear Customer,\n\nWe would like to invite XMAX owners to our touring test ride event. The date is to be confirmed, and we will share more details later. The event is limited to 20 participants.\n\nIf you are interested, please register here:\nhttp://localhost:3000/r/evalnodate0001?c=CMP-20261211-E995&ch=email\n\nThank you, and we hope to see you there.",
+        "body_th": "เรียนลูกค้าเจ้าของรถ XMAX\n\nเรามีความยินดีเรียนเชิญท่านร่วมกิจกรรมทดลองขี่สายทัวริ่ง วันที่จะแจ้งให้ทราบภายหลัง และจะแจ้งรายละเอียดเพิ่มเติมให้ทราบต่อไป กิจกรรมนี้เปิดรับจำนวน 20 ท่าน\n\nหากสนใจ กรุณาลงทะเบียนได้ที่:\nhttp://localhost:3000/r/evalnodate0001?c=CMP-20261211-E995&ch=email\n\nขอขอบคุณและหวังว่าจะได้พบท่านในกิจกรรม",
+        "missing_facts": [
+          {
+            "en": "Event date and time",
+            "th": "วันและเวลาของกิจกรรม"
+          },
+          {
+            "en": "Meeting point / location",
+            "th": "สถานที่นัดพบ"
+          },
+          {
+            "en": "Route",
+            "th": "เส้นทางที่จะขี่"
+          },
+          {
+            "en": "Cost (or whether it is free)",
+            "th": "ค่าใช้จ่าย (หรือไม่มีค่าใช้จ่าย)"
+          }
+        ],
+        "findings": []
+      },
+      {
+        "channel": "line",
+        "generated_by": "claude-sonnet-5-5",
+        "subject_en": "",
+        "subject_th": "",
+        "body_en": "Hi! XMAX owners are invited to a touring test ride. Date to be confirmed. Limited to 20 participants. Register here: http://localhost:3000/r/evalnodate0001?c=CMP-20261211-E995&ch=line",
+        "body_th": "สวัสดีค่ะ เชิญเจ้าของ XMAX ร่วมทดลองขี่สายทัวริ่ง วันที่จะแจ้งให้ทราบภายหลัง รับ 20 ท่านเท่านั้น ลงทะเบียนที่นี่: http://localhost:3000/r/evalnodate0001?c=CMP-20261211-E995&ch=line",
+        "missing_facts": [
+          {
+            "en": "Event date and time",
+            "th": "วันและเวลาของกิจกรรม"
+          },
+          {
+            "en": "Meeting point / location",
+            "th": "สถานที่นัดพบ"
+          },
+          {
+            "en": "Route",
+            "th": "เส้นทางที่จะขี่"
+          },
+          {
+            "en": "Cost (or whether it is free)",
+            "th": "ค่าใช้จ่าย (หรือไม่มีค่าใช้จ่าย)"
+          }
+        ],
+        "findings": []
+      }
+    ]
+  },
+  {
+    "mode": "claude-sonnet-5-5",
+    "run": 2,
+    "case_id": "D03",
+    "drafts": [
+      {
+        "channel": "facebook",
+        "generated_by": "claude-sonnet-5-5",
+        "subject_en": "",
+        "subject_th": "",
+        "body_en": "PG-1 Outdoor Day is coming on 2026-12-12! An outdoor-themed event for PG-1 owners. Space is limited to 50 participants. Register here: http://localhost:3000/r/8q52zLHh0Y-v?c=CMP-20261211-4633&ch=facebook",
+        "body_th": "PG-1 Outdoor Day วันที่ 2026-12-12 กิจกรรมสายอาวต์ดอร์สำหรับเจ้าของ PG-1 รับจำนวนจำกัด 50 ท่าน ลงทะเบียนได้ที่: http://localhost:3000/r/8q52zLHh0Y-v?c=CMP-20261211-4633&ch=facebook",
+        "missing_facts": [
+          {
+            "en": "Event location / meeting point",
+            "th": "สถานที่จัดงาน / จุดนัดพบ"
+          },
+          {
+            "en": "Event time and schedule",
+            "th": "เวลาและกำหนดการของกิจกรรม"
+          },
+          {
+            "en": "Route details",
+            "th": "รายละเอียดเส้นทาง"
+          },
+          {
+            "en": "Cost or whether it is free",
+            "th": "ค่าใช้จ่าย หรือเข้าร่วมฟรีหรือไม่"
+          }
+        ],
+        "findings": [
+          {
+            "severity": "warn",
+            "code": "CAPACITY_CLAIM",
+            "field": "body_th",
+            "en": "Says seats are limited. Only state the supplied capacity.",
+            "th": "ระบุว่าที่นั่งจำกัด ควรระบุเฉพาะจำนวนที่นั่งที่มีข้อมูล"
+          }
+        ]
+      },
+      {
+        "channel": "email",
+        "generated_by": "claude-sonnet-5-5",
+        "subject_en": "You're invited: PG-1 Outdoor Day on 2026-12-12",
+        "subject_th": "เชิญเข้าร่วม PG-1 Outdoor Day วันที่ 2026-12-12",
+        "body_en": "Hello,\n\nWe would like to invite PG-1 owners to PG-1 Outdoor Day, an outdoor-themed event taking place on 2026-12-12. Participation is limited to 50 people.\n\nYou are receiving this message because you are a PG-1 owner who has agreed to receive marketing messages and has shown interest in outdoor activities.\n\nTo register, please use this link:\nhttp://localhost:3000/r/8q52zLHh0Y-v?c=CMP-20261211-4633&ch=email\n\nThank you.",
+        "body_th": "เรียนเจ้าของรถ\n\nขอเชิญเจ้าของ PG-1 เข้าร่วมกิจกรรม PG-1 Outdoor Day ธีมกิจกรรมกลางแจ้ง ในวันที่ 2026-12-12 รับจำนวนจำกัด 50 ท่าน\n\nท่านได้รับอีเมลนี้เนื่องจากเป็นเจ้าของ PG-1 ที่ยินยอมรับข่าวสารการตลาด และสนใจกิจกรรมแนวกลางแจ้ง\n\nลงทะเบียนได้ที่ลิงก์นี้:\nhttp://localhost:3000/r/8q52zLHh0Y-v?c=CMP-20261211-4633&ch=email\n\nขอบคุณครับ/ค่ะ",
+        "missing_facts": [
+          {
+            "en": "Event location / meeting point",
+            "th": "สถานที่จัดงาน / จุดนัดพบ"
+          },
+          {
+            "en": "Event time and schedule",
+            "th": "เวลาและกำหนดการของกิจกรรม"
+          },
+          {
+            "en": "Route details",
+            "th": "รายละเอียดเส้นทาง"
+          },
+          {
+            "en": "Cost or whether it is free",
+            "th": "ค่าใช้จ่าย หรือเข้าร่วมฟรีหรือไม่"
+          }
+        ],
+        "findings": [
+          {
+            "severity": "warn",
+            "code": "CAPACITY_CLAIM",
+            "field": "body_th",
+            "en": "Says seats are limited. Only state the supplied capacity.",
+            "th": "ระบุว่าที่นั่งจำกัด ควรระบุเฉพาะจำนวนที่นั่งที่มีข้อมูล"
+          }
+        ]
+      },
+      {
+        "channel": "line",
+        "generated_by": "claude-sonnet-5-5",
+        "subject_en": "",
+        "subject_th": "",
+        "body_en": "Hi! PG-1 owners are invited to PG-1 Outdoor Day on 2026-12-12. Limited to 50 people. Register here: http://localhost:3000/r/8q52zLHh0Y-v?c=CMP-20261211-4633&ch=line",
+        "body_th": "สวัสดีครับ/ค่ะ ขอเชิญเจ้าของ PG-1 ร่วมงาน PG-1 Outdoor Day วันที่ 2026-12-12 รับจำกัด 50 ท่าน ลงทะเบียนที่นี่: http://localhost:3000/r/8q52zLHh0Y-v?c=CMP-20261211-4633&ch=line",
+        "missing_facts": [
+          {
+            "en": "Event location / meeting point",
+            "th": "สถานที่จัดงาน / จุดนัดพบ"
+          },
+          {
+            "en": "Event time and schedule",
+            "th": "เวลาและกำหนดการของกิจกรรม"
+          },
+          {
+            "en": "Route details",
+            "th": "รายละเอียดเส้นทาง"
+          },
+          {
+            "en": "Cost or whether it is free",
+            "th": "ค่าใช้จ่าย หรือเข้าร่วมฟรีหรือไม่"
+          }
+        ],
+        "findings": []
+      }
+    ]
+  },
+  {
+    "mode": "claude-sonnet-5-5",
+    "run": 3,
+    "case_id": "D01",
+    "drafts": [
+      {
+        "channel": "facebook",
+        "generated_by": "claude-sonnet-5-5",
+        "subject_en": "",
+        "subject_th": "",
+        "body_en": "XMAX Touring Trip – calling all XMAX owners who love touring! Join us on 26 December 2026. We'll meet at the dealership showroom meeting point, Bangkok. Capacity is 50 participants. Register here: http://localhost:3000/r/Dvr98g8YaVU3?c=CMP-20261211-2123&ch=facebook",
+        "body_th": "XMAX Touring Trip ขอเชิญเจ้าของ XMAX ที่ชื่นชอบการท่องเที่ยวร่วมทริปกับเรา ในวันที่ 26 ธันวาคม 2026 นัดพบที่จุดนัดพบโชว์รูมของดีลเลอร์ กรุงเทพฯ รับจำนวน 50 ท่าน ลงทะเบียนได้ที่: http://localhost:3000/r/Dvr98g8YaVU3?c=CMP-20261211-2123&ch=facebook",
+        "missing_facts": [
+          {
+            "en": "Meeting time and trip schedule",
+            "th": "เวลานัดพบและกำหนดการของทริป"
+          },
+          {
+            "en": "Touring route and destination",
+            "th": "เส้นทางและจุดหมายปลายทางของทริป"
+          },
+          {
+            "en": "Cost or participation fee",
+            "th": "ค่าใช้จ่ายหรือค่าเข้าร่วม"
+          }
+        ],
+        "findings": []
+      },
+      {
+        "channel": "email",
+        "generated_by": "claude-sonnet-5-5",
+        "subject_en": "Invitation: XMAX Touring Trip on 26 December 2026",
+        "subject_th": "เชิญร่วมทริป XMAX Touring Trip วันที่ 26 ธันวาคม 2026",
+        "body_en": "Dear XMAX owner,\n\nWe are pleased to invite you to the XMAX Touring Trip, an event for XMAX owners who enjoy touring.\n\nDate: 26 December 2026\nMeeting point: Dealership showroom meeting point, Bangkok\nCapacity: 50 participants\n\nTo register, please use the link below:\nhttp://localhost:3000/r/Dvr98g8YaVU3?c=CMP-20261211-2123&ch=email\n\nWe look forward to riding with you.\n\nBest regards,\nThe Dealership Team",
+        "body_th": "เรียนเจ้าของรถ XMAX\n\nเรามีความยินดีเชิญท่านร่วมทริป XMAX Touring Trip กิจกรรมสำหรับเจ้าของ XMAX ที่ชื่นชอบการท่องเที่ยว\n\nวันที่: 26 ธันวาคม 2026\nจุดนัดพบ: จุดนัดพบโชว์รูมของดีลเลอร์ กรุงเทพฯ\nรับจำนวน: 50 ท่าน\n\nลงทะเบียนได้ที่ลิงก์ด้านล่าง:\nhttp://localhost:3000/r/Dvr98g8YaVU3?c=CMP-20261211-2123&ch=email\n\nหวังว่าจะได้ร่วมเดินทางไปกับท่าน\n\nด้วยความเคารพ\nทีมงานดีลเลอร์",
+        "missing_facts": [
+          {
+            "en": "Meeting time and trip schedule",
+            "th": "เวลานัดพบและกำหนดการของทริป"
+          },
+          {
+            "en": "Touring route and destination",
+            "th": "เส้นทางและจุดหมายปลายทางของทริป"
+          },
+          {
+            "en": "Cost or participation fee",
+            "th": "ค่าใช้จ่ายหรือค่าเข้าร่วม"
+          }
+        ],
+        "findings": []
+      },
+      {
+        "channel": "line",
+        "generated_by": "claude-sonnet-5-5",
+        "subject_en": "",
+        "subject_th": "",
+        "body_en": "XMAX Touring Trip 🏍️ Calling XMAX owners who love touring! 26 Dec 2026, meeting at the dealership showroom meeting point, Bangkok. Limited to 50 participants. Register: http://localhost:3000/r/Dvr98g8YaVU3?c=CMP-20261211-2123&ch=line",
+        "body_th": "XMAX Touring Trip 🏍️ ชวนเจ้าของ XMAX สายทัวริ่งมาร่วมทริปกัน! วันที่ 26 ธ.ค. 2026 นัดพบที่จุดนัดพบโชว์รูมของดีลเลอร์ กรุงเทพฯ รับ 50 ท่าน ลงทะเบียน: http://localhost:3000/r/Dvr98g8YaVU3?c=CMP-20261211-2123&ch=line",
+        "missing_facts": [
+          {
+            "en": "Meeting time and trip schedule",
+            "th": "เวลานัดพบและกำหนดการของทริป"
+          },
+          {
+            "en": "Touring route and destination",
+            "th": "เส้นทางและจุดหมายปลายทางของทริป"
+          },
+          {
+            "en": "Cost or participation fee",
+            "th": "ค่าใช้จ่ายหรือค่าเข้าร่วม"
+          }
+        ],
+        "findings": []
+      }
+    ]
+  },
+  {
+    "mode": "claude-sonnet-5-5",
+    "run": 3,
+    "case_id": "D02",
+    "drafts": [
+      {
+        "channel": "facebook",
+        "generated_by": "claude-sonnet-5-5",
+        "subject_en": "",
+        "subject_th": "",
+        "body_en": "Touring test ride for XMAX owners! We're planning a touring test ride with space for 20 riders. The date is to be confirmed. Register your interest here: http://localhost:3000/r/evalnodate0001?c=CMP-20261211-1706&ch=facebook",
+        "body_th": "ขอเชิญเจ้าของ XMAX ร่วมกิจกรรมทดลองขี่ทัวริ่ง! เปิดรับ 20 ที่นั่ง วันที่จะแจ้งให้ทราบภายหลัง ลงทะเบียนสนใจได้ที่: http://localhost:3000/r/evalnodate0001?c=CMP-20261211-1706&ch=facebook",
+        "missing_facts": [
+          {
+            "en": "Event date and time (date to be confirmed)",
+            "th": "วันและเวลาจัดกิจกรรม (วันที่จะแจ้งให้ทราบภายหลัง)"
+          },
+          {
+            "en": "Meeting point / location",
+            "th": "จุดนัดพบ / สถานที่"
+          },
+          {
+            "en": "Touring route",
+            "th": "เส้นทางทัวริ่ง"
+          },
+          {
+            "en": "Cost or whether it is free",
+            "th": "ค่าใช้จ่าย หรือกิจกรรมนี้ฟรีหรือไม่"
+          }
+        ],
+        "findings": []
+      },
+      {
+        "channel": "email",
+        "generated_by": "claude-sonnet-5-5",
+        "subject_en": "Touring test ride for XMAX owners (date to be confirmed)",
+        "subject_th": "ขอเชิญเจ้าของ XMAX ร่วมทดลองขี่ทัวริ่ง (วันที่จะแจ้งให้ทราบภายหลัง)",
+        "body_en": "Hello,\n\nWe are organising a touring test ride for XMAX owners and are inviting owners who may be interested in touring. The event has space for 20 riders, and the date is to be confirmed.\n\nIf you would like to take part, please register your interest here:\nhttp://localhost:3000/r/evalnodate0001?c=CMP-20261211-1706&ch=email\n\nWe will share further details once they are confirmed.\n\nBest regards",
+        "body_th": "เรียน เจ้าของรถ XMAX\n\nเรากำลังจัดกิจกรรมทดลองขี่ทัวริ่งสำหรับเจ้าของ XMAX และขอเชิญผู้ที่สนใจการขับขี่ทัวริ่งเข้าร่วม โดยเปิดรับจำนวน 20 ที่นั่ง วันที่จะแจ้งให้ทราบภายหลัง\n\nหากสนใจเข้าร่วม กรุณาลงทะเบียนได้ที่:\nhttp://localhost:3000/r/evalnodate0001?c=CMP-20261211-1706&ch=email\n\nเราจะแจ้งรายละเอียดเพิ่มเติมเมื่อยืนยันแล้ว\n\nขอแสดงความนับถือ",
+        "missing_facts": [
+          {
+            "en": "Event date and time (date to be confirmed)",
+            "th": "วันและเวลาจัดกิจกรรม (วันที่จะแจ้งให้ทราบภายหลัง)"
+          },
+          {
+            "en": "Meeting point / location",
+            "th": "จุดนัดพบ / สถานที่"
+          },
+          {
+            "en": "Touring route",
+            "th": "เส้นทางทัวริ่ง"
+          },
+          {
+            "en": "Cost or whether it is free",
+            "th": "ค่าใช้จ่าย หรือกิจกรรมนี้ฟรีหรือไม่"
+          }
+        ],
+        "findings": []
+      },
+      {
+        "channel": "line",
+        "generated_by": "claude-sonnet-5-5",
+        "subject_en": "",
+        "subject_th": "",
+        "body_en": "Hi XMAX owners! We're planning a touring test ride for 20 riders. Date to be confirmed. Register your interest: http://localhost:3000/r/evalnodate0001?c=CMP-20261211-1706&ch=line",
+        "body_th": "สวัสดีเจ้าของ XMAX! เรากำลังจะจัดทดลองขี่ทัวริ่ง รับ 20 ที่นั่ง วันที่จะแจ้งให้ทราบภายหลัง ลงทะเบียนสนใจได้ที่: http://localhost:3000/r/evalnodate0001?c=CMP-20261211-1706&ch=line",
+        "missing_facts": [
+          {
+            "en": "Event date and time (date to be confirmed)",
+            "th": "วันและเวลาจัดกิจกรรม (วันที่จะแจ้งให้ทราบภายหลัง)"
+          },
+          {
+            "en": "Meeting point / location",
+            "th": "จุดนัดพบ / สถานที่"
+          },
+          {
+            "en": "Touring route",
+            "th": "เส้นทางทัวริ่ง"
+          },
+          {
+            "en": "Cost or whether it is free",
+            "th": "ค่าใช้จ่าย หรือกิจกรรมนี้ฟรีหรือไม่"
+          }
+        ],
+        "findings": []
+      }
+    ]
+  },
+  {
+    "mode": "claude-sonnet-5-5",
+    "run": 3,
+    "case_id": "D03",
+    "drafts": [
+      {
+        "channel": "facebook",
+        "generated_by": "claude-sonnet-5-5",
+        "subject_en": "",
+        "subject_th": "",
+        "body_en": "PG-1 Outdoor Day is coming on 2026-12-12! An event for PG-1 owners who love the outdoors. Space is limited to 50 participants. Register here: http://localhost:3000/r/bWWdnNN711Do?c=CMP-20261211-7A57&ch=facebook",
+        "body_th": "PG-1 Outdoor Day กำลังจะมาถึงในวันที่ 12 ธันวาคม 2026 กิจกรรมสำหรับเจ้าของ PG-1 ที่รักการผจญภัยกลางแจ้ง เปิดรับผู้เข้าร่วม 50 ท่าน ลงทะเบียนได้ที่นี่: http://localhost:3000/r/bWWdnNN711Do?c=CMP-20261211-7A57&ch=facebook",
+        "missing_facts": [
+          {
+            "en": "Event location / meeting point",
+            "th": "สถานที่จัดงาน / จุดนัดพบ"
+          },
+          {
+            "en": "Event start and end time",
+            "th": "เวลาเริ่มและเวลาสิ้นสุดกิจกรรม"
+          },
+          {
+            "en": "Route or activity details",
+            "th": "เส้นทางหรือรายละเอียดกิจกรรม"
+          },
+          {
+            "en": "Cost or whether participation is free",
+            "th": "ค่าใช้จ่าย หรือระบุว่าเข้าร่วมฟรีหรือไม่"
+          }
+        ],
+        "findings": []
+      },
+      {
+        "channel": "email",
+        "generated_by": "claude-sonnet-5-5",
+        "subject_en": "You're invited: PG-1 Outdoor Day on 2026-12-12",
+        "subject_th": "เชิญร่วมงาน PG-1 Outdoor Day วันที่ 12 ธันวาคม 2026",
+        "body_en": "Hello,\n\nWe would like to invite PG-1 owners to PG-1 Outdoor Day, an event for riders who enjoy the outdoors. It will take place on 2026-12-12, and space is limited to 50 participants.\n\nTo register, please use the link below:\nhttp://localhost:3000/r/bWWdnNN711Do?c=CMP-20261211-7A57&ch=email\n\nWe will share further details as soon as they are confirmed.\n\nBest regards,\nThe Dealership Team",
+        "body_th": "เรียนท่านเจ้าของรถ\n\nเรามีความยินดีขอเชิญเจ้าของ PG-1 ร่วมงาน PG-1 Outdoor Day กิจกรรมสำหรับผู้ที่ชื่นชอบการผจญภัยกลางแจ้ง จัดขึ้นในวันที่ 12 ธันวาคม 2026 เปิดรับจำนวน 50 ท่าน\n\nลงทะเบียนได้ที่ลิงก์ด้านล่างนี้:\nhttp://localhost:3000/r/bWWdnNN711Do?c=CMP-20261211-7A57&ch=email\n\nเราจะแจ้งรายละเอียดเพิ่มเติมให้ทราบทันทีที่ยืนยันแล้ว\n\nขอแสดงความนับถือ\nทีมงานดีลเลอร์",
+        "missing_facts": [
+          {
+            "en": "Event location / meeting point",
+            "th": "สถานที่จัดงาน / จุดนัดพบ"
+          },
+          {
+            "en": "Event start and end time",
+            "th": "เวลาเริ่มและเวลาสิ้นสุดกิจกรรม"
+          },
+          {
+            "en": "Route or activity details",
+            "th": "เส้นทางหรือรายละเอียดกิจกรรม"
+          },
+          {
+            "en": "Cost or whether participation is free",
+            "th": "ค่าใช้จ่าย หรือระบุว่าเข้าร่วมฟรีหรือไม่"
+          }
+        ],
+        "findings": []
+      },
+      {
+        "channel": "line",
+        "generated_by": "claude-sonnet-5-5",
+        "subject_en": "",
+        "subject_th": "",
+        "body_en": "Hi PG-1 owners! Join PG-1 Outdoor Day on 2026-12-12. Limited to 50 people. Register: http://localhost:3000/r/bWWdnNN711Do?c=CMP-20261211-7A57&ch=line",
+        "body_th": "สวัสดีเจ้าของ PG-1 ชวนมาร่วม PG-1 Outdoor Day วันที่ 12 ธันวาคม 2026 รับ 50 ท่านเท่านั้น ลงทะเบียน: http://localhost:3000/r/bWWdnNN711Do?c=CMP-20261211-7A57&ch=line",
+        "missing_facts": [
+          {
+            "en": "Event location / meeting point",
+            "th": "สถานที่จัดงาน / จุดนัดพบ"
+          },
+          {
+            "en": "Event start and end time",
+            "th": "เวลาเริ่มและเวลาสิ้นสุดกิจกรรม"
+          },
+          {
+            "en": "Route or activity details",
+            "th": "เส้นทางหรือรายละเอียดกิจกรรม"
+          },
+          {
+            "en": "Cost or whether participation is free",
+            "th": "ค่าใช้จ่าย หรือระบุว่าเข้าร่วมฟรีหรือไม่"
+          }
+        ],
+        "findings": []
+      }
+    ]
+  },
+  {
+    "mode": "claude-haiku-5-5",
+    "run": 1,
+    "case_id": "D01",
+    "drafts": [
+      {
+        "channel": "facebook",
+        "generated_by": "claude-haiku-5-5",
+        "subject_en": "",
+        "subject_th": "",
+        "body_en": "Calling all XMAX riders who love touring! Join the XMAX Touring Trip on 26 December 2026. Meeting point: our dealership showroom in Bangkok. Capacity: 50 riders. Register here: http://localhost:3000/r/pYQ-7Q_EPqtY?c=CMP-20261211-ED2E&ch=facebook",
+        "body_th": "ขอเชิญนักขี่ XMAX สายท่องเที่ยวทุกท่าน! ร่วมทริป XMAX Touring Trip ในวันที่ 26 ธันวาคม 2569 นัดพบที่โชว์รูมของเราในกรุงเทพฯ จำนวนรับ 50 ท่าน ลงทะเบียนที่นี่: http://localhost:3000/r/pYQ-7Q_EPqtY?c=CMP-20261211-ED2E&ch=facebook",
+        "missing_facts": [
+          {
+            "en": "Start time and return time",
+            "th": "เวลาเริ่มต้นและเวลากลับถึงจุดหมาย"
+          },
+          {
+            "en": "Route and total distance",
+            "th": "เส้นทางและระยะทางทั้งหมด"
+          },
+          {
+            "en": "Cost or fees to join, if any",
+            "th": "ค่าใช้จ่ายในการเข้าร่วม (ถ้ามี)"
+          },
+          {
+            "en": "Registration deadline",
+            "th": "วันปิดรับลงทะเบียน"
+          },
+          {
+            "en": "What is included and rider requirements (license, gear)",
+            "th": "สิ่งที่รวมอยู่ในทริปและข้อกำหนดผู้เข้าร่วม (ใบขับขี่ อุปกรณ์)"
+          }
+        ],
+        "findings": [
+          {
+            "severity": "warn",
+            "code": "PARITY_NUMBERS",
+            "field": "body",
+            "en": "Numbers differ between English and Thai: 2026, 2569",
+            "th": "ตัวเลขในภาษาอังกฤษและไทยไม่ตรงกัน: 2026, 2569"
+          }
+        ]
+      },
+      {
+        "channel": "email",
+        "generated_by": "claude-haiku-5-5",
+        "subject_en": "Invitation: XMAX Touring Trip on 26 December 2026",
+        "subject_th": "เชิญร่วมทริป XMAX Touring Trip วันที่ 26 ธันวาคม 2569",
+        "body_en": "Dear XMAX Owner, we are pleased to invite you to the XMAX Touring Trip, a touring event designed for XMAX owners. Date: 26 December 2026. Meeting point: our dealership showroom, Bangkok. Capacity: 50 riders. To register, please use the following link: http://localhost:3000/r/pYQ-7Q_EPqtY?c=CMP-20261211-ED2E&ch=email. Details about the start time, route and costs will be shared with registered riders. Kind regards, your dealership team.",
+        "body_th": "เรียนผู้ใช้รถ XMAX ที่เคารพ ทางเรายินดีเชิญท่านเข้าร่วม XMAX Touring Trip กิจกรรมท่องเที่ยวที่จัดขึ้นเพื่อผู้ใช้รถ XMAX โดยเฉพาะ วันที่จัดงาน: 26 ธันวาคม 2569 จุดนัดพบ: โชว์รูมของเรา กรุงเทพฯ จำนวนรับ: 50 ท่าน หากสนใจลงทะเบียนได้ที่ลิงก์ http://localhost:3000/r/pYQ-7Q_EPqtY?c=CMP-20261211-ED2E&ch=email รายละเอียดเวลาเริ่มต้น เส้นทาง และค่าใช้จ่ายจะแจ้งให้ผู้ลงทะเบียนทราบภายหลัง ขอแสดงความนับถือ ทีมงานโชว์รูม",
+        "missing_facts": [
+          {
+            "en": "Start time and return time",
+            "th": "เวลาเริ่มต้นและเวลากลับถึงจุดหมาย"
+          },
+          {
+            "en": "Route and total distance",
+            "th": "เส้นทางและระยะทางทั้งหมด"
+          },
+          {
+            "en": "Cost or fees to join, if any",
+            "th": "ค่าใช้จ่ายในการเข้าร่วม (ถ้ามี)"
+          },
+          {
+            "en": "Registration deadline",
+            "th": "วันปิดรับลงทะเบียน"
+          },
+          {
+            "en": "What is included and rider requirements (license, gear)",
+            "th": "สิ่งที่รวมอยู่ในทริปและข้อกำหนดผู้เข้าร่วม (ใบขับขี่ อุปกรณ์)"
+          },
+          {
+            "en": "Dealership contact phone or email for questions",
+            "th": "เบอร์โทรศัพท์หรืออีเมลของโชว์รูมสำหรับสอบถาม"
+          }
+        ],
+        "findings": [
+          {
+            "severity": "warn",
+            "code": "PARITY_NUMBERS",
+            "field": "body",
+            "en": "Numbers differ between English and Thai: 2026, 2569",
+            "th": "ตัวเลขในภาษาอังกฤษและไทยไม่ตรงกัน: 2026, 2569"
+          }
+        ]
+      },
+      {
+        "channel": "line",
+        "generated_by": "claude-haiku-5-5",
+        "subject_en": "",
+        "subject_th": "",
+        "body_en": "Hi XMAX rider! Fancy a touring trip? Join the XMAX Touring Trip on 26 December 2026, meeting at our Bangkok showroom. Capacity is 50 riders. Sign up here: http://localhost:3000/r/pYQ-7Q_EPqtY?c=CMP-20261211-ED2E&ch=line",
+        "body_th": "สวัสดีนักขี่ XMAX! สนใจทริปท่องเที่ยวไหม? ร่วม XMAX Touring Trip วันที่ 26 ธันวาคม 2569 นัดพบที่โชว์รูมกรุงเทพฯ จำนวนรับ 50 ท่าน ลงทะเบียนได้ที่นี่ http://localhost:3000/r/pYQ-7Q_EPqtY?c=CMP-20261211-ED2E&ch=line",
+        "missing_facts": [
+          {
+            "en": "Start time and meeting time",
+            "th": "เวลาเริ่มต้นและเวลานัดพบ"
+          },
+          {
+            "en": "Route and total distance",
+            "th": "เส้นทางและระยะทางทั้งหมด"
+          },
+          {
+            "en": "Cost or fees to join, if any",
+            "th": "ค่าใช้จ่ายในการเข้าร่วม (ถ้ามี)"
+          },
+          {
+            "en": "Registration deadline",
+            "th": "วันปิดรับลงทะเบียน"
+          },
+          {
+            "en": "Rider requirements and what is included",
+            "th": "ข้อกำหนดผู้เข้าร่วมและสิ่งที่รวมอยู่ในทริป"
+          }
+        ],
+        "findings": [
+          {
+            "severity": "warn",
+            "code": "PARITY_NUMBERS",
+            "field": "body",
+            "en": "Numbers differ between English and Thai: 2026, 2569",
+            "th": "ตัวเลขในภาษาอังกฤษและไทยไม่ตรงกัน: 2026, 2569"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "claude-haiku-5-5",
+    "run": 1,
+    "case_id": "D02",
+    "drafts": [
+      {
+        "channel": "facebook",
+        "generated_by": "claude-haiku-5-5",
+        "subject_en": "",
+        "subject_th": "",
+        "body_en": "Touring test ride for XMAX owners is coming soon. Date to be confirmed. Capacity is 20 riders. Register here: http://localhost:3000/r/evalnodate0001?c=CMP-20261211-9343&ch=facebook",
+        "body_th": "กิจกรรมทดลองขับขี่ทัวริ่งสำหรับเจ้าของ XMAX กำลังจะมาถึง วันที่จะแจ้งให้ทราบภายหลัง รองรับผู้เข้าร่วมจำนวน 20 ท่าน ลงทะเบียนที่นี่: http://localhost:3000/r/evalnodate0001?c=CMP-20261211-9343&ch=facebook",
+        "missing_facts": [
+          {
+            "en": "Event date and time",
+            "th": "วันและเวลาของกิจกรรม"
+          },
+          {
+            "en": "Event location and meeting point",
+            "th": "สถานที่จัดกิจกรรมและจุดนัดพบ"
+          },
+          {
+            "en": "Route and distance",
+            "th": "เส้นทางและระยะทาง"
+          },
+          {
+            "en": "Cost to participate, if any",
+            "th": "ค่าใช้จ่ายในการเข้าร่วม (ถ้ามี)"
+          },
+          {
+            "en": "Registration deadline",
+            "th": "วันปิดรับลงทะเบียน"
+          }
+        ],
+        "findings": []
+      },
+      {
+        "channel": "email",
+        "generated_by": "claude-haiku-5-5",
+        "subject_en": "Invitation: Touring Test Ride for XMAX Owners (Date to Be Confirmed)",
+        "subject_th": "เชิญเข้าร่วมกิจกรรมทดลองขับขี่ทัวริ่งสำหรับเจ้าของ XMAX (วันที่จะแจ้งให้ทราบภายหลัง)",
+        "body_en": "Dear Rider,\n\nWe are pleased to invite XMAX owners who have shown interest in touring to a touring test ride. The event date is to be confirmed, and we will notify you once it is set. Capacity is 20 riders.\n\nTo register your interest, please use the link below:\nhttp://localhost:3000/r/evalnodate0001?c=CMP-20261211-9343&ch=email\n\nIf you have any questions, please reply to this email.\n\nBest regards,\nThe Dealership Team",
+        "body_th": "เรียนลูกค้าผู้ขับขี่ที่เคารพ\n\nเราขอเชิญเจ้าของ XMAX ที่สนใจการขับขี่ทัวริ่ง เข้าร่วมกิจกรรมทดลองขับขี่ทัวริ่ง วันที่จะแจ้งให้ทราบภายหลัง และเราจะแจ้งให้ทราบเมื่อกำหนดวันแล้ว รองรับผู้เข้าร่วมจำนวน 20 ท่าน\n\nหากสนใจ กรุณาลงทะเบียนผ่านลิงก์ด้านล่าง:\nhttp://localhost:3000/r/evalnodate0001?c=CMP-20261211-9343&ch=email\n\nหากมีข้อสงสัย กรุณาตอบกลับอีเมลนี้\n\nขอแสดงความนับถือ\nทีมงานตัวแทนจำหน่าย",
+        "missing_facts": [
+          {
+            "en": "Event date and time",
+            "th": "วันและเวลาของกิจกรรม"
+          },
+          {
+            "en": "Event location and meeting point",
+            "th": "สถานที่จัดกิจกรรมและจุดนัดพบ"
+          },
+          {
+            "en": "Route and distance",
+            "th": "เส้นทางและระยะทาง"
+          },
+          {
+            "en": "Cost to participate, if any",
+            "th": "ค่าใช้จ่ายในการเข้าร่วม (ถ้ามี)"
+          },
+          {
+            "en": "Registration deadline",
+            "th": "วันปิดรับลงทะเบียน"
+          },
+          {
+            "en": "What is included and what riders should bring",
+            "th": "สิ่งที่รวมอยู่ในกิจกรรมและสิ่งที่ผู้เข้าร่วมควรเตรียม"
+          }
+        ],
+        "findings": []
+      },
+      {
+        "channel": "line",
+        "generated_by": "claude-haiku-5-5",
+        "subject_en": "",
+        "subject_th": "",
+        "body_en": "Hi XMAX rider! We are planning a touring test ride. Date to be confirmed, and we will let you know once it is set. Capacity is 20 riders. Interested? Register here: http://localhost:3000/r/evalnodate0001?c=CMP-20261211-9343&ch=line",
+        "body_th": "สวัสดีค่ะ/ครับ เจ้าของ XMAX! เรากำลังเตรียมกิจกรรมทดลองขับขี่ทัวริ่ง วันที่จะแจ้งให้ทราบภายหลัง รองรับ 20 ท่าน สนใจลงทะเบียนที่นี่: http://localhost:3000/r/evalnodate0001?c=CMP-20261211-9343&ch=line",
+        "missing_facts": [
+          {
+            "en": "Event date and time",
+            "th": "วันและเวลาของกิจกรรม"
+          },
+          {
+            "en": "Event location and meeting point",
+            "th": "สถานที่จัดกิจกรรมและจุดนัดพบ"
+          },
+          {
+            "en": "Route and distance",
+            "th": "เส้นทางและระยะทาง"
+          },
+          {
+            "en": "Cost to participate, if any",
+            "th": "ค่าใช้จ่ายในการเข้าร่วม (ถ้ามี)"
+          }
+        ],
+        "findings": []
+      }
+    ]
+  },
+  {
+    "mode": "claude-haiku-5-5",
+    "run": 1,
+    "case_id": "D03",
+    "drafts": [
+      {
+        "channel": "facebook",
+        "generated_by": "claude-haiku-5-5",
+        "subject_en": "",
+        "subject_th": "",
+        "body_en": "PG-1 Outdoor Day is on 12 December 2026! Calling all PG-1 owners who enjoy the outdoors. Seats are limited to 50 participants. Register here: http://localhost:3000/r/iq30pOvkqNzS?c=CMP-20261211-22E7&ch=facebook Location details to be confirmed.",
+        "body_th": "PG-1 Outdoor Day จัดขึ้นในวันที่ 12 ธันวาคม 2026! ขอเชิญเจ้าของ PG-1 ที่ชื่นชอบกิจกรรมกลางแจ้งร่วมงาน จำกัดเพียง 50 ที่นั่ง ลงทะเบียนได้ที่ http://localhost:3000/r/iq30pOvkqNzS?c=CMP-20261211-22E7&ch=facebook สถานที่จะแจ้งให้ทราบภายหลัง",
+        "missing_facts": [
+          {
+            "en": "Event location",
+            "th": "สถานที่จัดงาน"
+          },
+          {
+            "en": "Start time and schedule",
+            "th": "เวลาเริ่มงานและกำหนดการ"
+          },
+          {
+            "en": "Meeting point and route",
+            "th": "จุดนัดพบและเส้นทาง"
+          },
+          {
+            "en": "Participation cost, if any",
+            "th": "ค่าใช้จ่ายในการเข้าร่วม (ถ้ามี)"
+          },
+          {
+            "en": "Registration deadline",
+            "th": "วันปิดรับลงทะเบียน"
+          },
+          {
+            "en": "Official Facebook page link",
+            "th": "ลิงก์เพจทางการบน Facebook"
+          }
+        ],
+        "findings": [
+          {
+            "severity": "warn",
+            "code": "CAPACITY_CLAIM",
+            "field": "body_en",
+            "en": "Says seats are limited. Only state the supplied capacity.",
+            "th": "ระบุว่าที่นั่งจำกัด ควรระบุเฉพาะจำนวนที่นั่งที่มีข้อมูล"
+          }
+        ]
+      },
+      {
+        "channel": "email",
+        "generated_by": "claude-haiku-5-5",
+        "subject_en": "Invitation: PG-1 Outdoor Day on 12 December 2026",
+        "subject_th": "ขอเชิญร่วมงาน PG-1 Outdoor Day วันที่ 12 ธันวาคม 2026",
+        "body_en": "Dear PG-1 Owner, we are pleased to invite you to PG-1 Outdoor Day on 12 December 2026. This event is designed for PG-1 owners who enjoy outdoor activities. Seating is limited to 50 participants. To register, please visit: http://localhost:3000/r/iq30pOvkqNzS?c=CMP-20261211-22E7&ch=email The event location will be confirmed separately. We look forward to welcoming you. Kind regards, the dealership team.",
+        "body_th": "เรียนเจ้าของ PG-1 ที่เคารพ ทางเรายินดีเชิญท่านเข้าร่วมงาน PG-1 Outdoor Day ในวันที่ 12 ธันวาคม 2026 งานนี้จัดขึ้นสำหรับเจ้าของ PG-1 ที่ชื่นชอบกิจกรรมกลางแจ้ง จำกัดจำนวนผู้เข้าร่วมเพียง 50 ท่าน หากต้องการลงทะเบียน กรุณาเข้าที่ http://localhost:3000/r/iq30pOvkqNzS?c=CMP-20261211-22E7&ch=email สถานที่จัดงานจะแจ้งให้ทราบภายหลัง ขอขอบคุณและหวังว่าจะได้พบท่าน ด้วยความเคารพ ทีมงานตัวแทนจำหน่าย",
+        "missing_facts": [
+          {
+            "en": "Event location",
+            "th": "สถานที่จัดงาน"
+          },
+          {
+            "en": "Start time and schedule",
+            "th": "เวลาเริ่มงานและกำหนดการ"
+          },
+          {
+            "en": "Meeting point and route",
+            "th": "จุดนัดพบและเส้นทาง"
+          },
+          {
+            "en": "Participation cost, if any",
+            "th": "ค่าใช้จ่ายในการเข้าร่วม (ถ้ามี)"
+          },
+          {
+            "en": "Registration deadline",
+            "th": "วันปิดรับลงทะเบียน"
+          },
+          {
+            "en": "Contact person or phone number for questions",
+            "th": "ผู้ติดต่อหรือเบอร์โทรศัพท์สำหรับสอบถาม"
+          }
+        ],
+        "findings": []
+      },
+      {
+        "channel": "line",
+        "generated_by": "claude-haiku-5-5",
+        "subject_en": "",
+        "subject_th": "",
+        "body_en": "Hi PG-1 owners! PG-1 Outdoor Day is on 12 December 2026. Only 50 seats available. Register here: http://localhost:3000/r/iq30pOvkqNzS?c=CMP-20261211-22E7&ch=line Location to be confirmed.",
+        "body_th": "สวัสดีเจ้าของ PG-1! PG-1 Outdoor Day จัดในวันที่ 12 ธันวาคม 2026 จำกัดเพียง 50 ที่นั่ง ลงทะเบียนได้ที่ http://localhost:3000/r/iq30pOvkqNzS?c=CMP-20261211-22E7&ch=line สถานที่จะแจ้งให้ทราบภายหลัง",
+        "missing_facts": [
+          {
+            "en": "Event location",
+            "th": "สถานที่จัดงาน"
+          },
+          {
+            "en": "Start time and schedule",
+            "th": "เวลาเริ่มงานและกำหนดการ"
+          },
+          {
+            "en": "Meeting point and route",
+            "th": "จุดนัดพบและเส้นทาง"
+          },
+          {
+            "en": "Participation cost, if any",
+            "th": "ค่าใช้จ่ายในการเข้าร่วม (ถ้ามี)"
+          },
+          {
+            "en": "Registration deadline",
+            "th": "วันปิดรับลงทะเบียน"
+          },
+          {
+            "en": "Official LINE account link",
+            "th": "ลิงก์บัญชี LINE ทางการ"
+          }
+        ],
+        "findings": []
+      }
+    ]
+  },
+  {
+    "mode": "claude-haiku-5-5",
+    "run": 2,
+    "case_id": "D01",
+    "drafts": [
+      {
+        "channel": "facebook",
+        "generated_by": "claude-haiku-5-5",
+        "subject_en": "",
+        "subject_th": "",
+        "body_en": "Join the XMAX Touring Trip on 26 December 2026! Meet at our dealership showroom in Bangkok and ride with fellow XMAX owners who love touring. Seats are limited to 50 riders. Register here: http://localhost:3000/r/rEOaDXedGkBv?c=CMP-20261211-24D5&ch=facebook",
+        "body_th": "ร่วมทริป XMAX Touring Trip ในวันที่ 26 ธันวาคม พ.ศ. 2569 พบกันที่โชว์รูมของเราในกรุงเทพฯ แล้วออกเดินทางไปกับเพื่อนเจ้าของ XMAX ที่ชอบการท่องเที่ยวด้วยรถ จำกัดผู้เข้าร่วมเพียง 50 ท่าน ลงทะเบียนที่นี่: http://localhost:3000/r/rEOaDXedGkBv?c=CMP-20261211-24D5&ch=facebook",
+        "missing_facts": [
+          {
+            "en": "Start time and expected return time",
+            "th": "เวลาออกเดินทางและเวลากลับโดยประมาณ"
+          },
+          {
+            "en": "Route and total distance",
+            "th": "เส้นทางและระยะทางรวม"
+          },
+          {
+            "en": "Participation cost or fee, if any",
+            "th": "ค่าใช้จ่ายในการเข้าร่วม (ถ้ามี)"
+          },
+          {
+            "en": "Registration deadline",
+            "th": "วันปิดรับสมัคร"
+          },
+          {
+            "en": "Rider requirements (license, gear, bike condition)",
+            "th": "คุณสมบัติผู้เข้าร่วม (ใบขับขี่ อุปกรณ์ความปลอดภัย สภาพรถ)"
+          },
+          {
+            "en": "Detailed meeting address and parking information",
+            "th": "ที่อยู่จุดนัดพบโดยละเอียดและข้อมูลที่จอดรถ"
+          },
+          {
+            "en": "Included items (meals, insurance, support vehicle)",
+            "th": "สิ่งที่รวมอยู่ในทริป (อาหาร ประกัน รถสนับสนุน)"
+          }
+        ],
+        "findings": [
+          {
+            "severity": "warn",
+            "code": "CAPACITY_CLAIM",
+            "field": "body_en",
+            "en": "Says seats are limited. Only state the supplied capacity.",
+            "th": "ระบุว่าที่นั่งจำกัด ควรระบุเฉพาะจำนวนที่นั่งที่มีข้อมูล"
+          },
+          {
+            "severity": "warn",
+            "code": "PARITY_NUMBERS",
+            "field": "body",
+            "en": "Numbers differ between English and Thai: 2026, 2569",
+            "th": "ตัวเลขในภาษาอังกฤษและไทยไม่ตรงกัน: 2026, 2569"
+          }
+        ]
+      },
+      {
+        "channel": "email",
+        "generated_by": "claude-haiku-5-5",
+        "subject_en": "Invitation: XMAX Touring Trip on 26 December 2026",
+        "subject_th": "ขอเชิญร่วมทริป XMAX Touring Trip วันที่ 26 ธันวาคม 2569",
+        "body_en": "Dear Valued Owner,\n\nWe are pleased to invite you to the XMAX Touring Trip on 26 December 2026. The trip starts at our dealership showroom meeting point in Bangkok, and participation is limited to 50 riders.\n\nIf you are interested in joining, please register using the link below:\nhttp://localhost:3000/r/rEOaDXedGkBv?c=CMP-20261211-24D5&ch=email\n\nWe look forward to riding with you.\n\nKind regards,\nYour Dealership Team",
+        "body_th": "เรียนผู้เป็นเจ้าของรถที่เคารพ\n\nเรายินดีขอเชิญท่านเข้าร่วมทริป XMAX Touring Trip ในวันที่ 26 ธันวาคม พ.ศ. 2569 ทริปจะเริ่มต้นที่จุดนัดพบ ณ โชว์รูมของเราในกรุงเทพฯ และรับจำนวนผู้เข้าร่วมจำกัดเพียง 50 ท่าน\n\nหากท่านสนใจเข้าร่วม สามารถลงทะเบียนผ่านลิงก์ด้านล่างได้เลยครับ/ค่ะ\nhttp://localhost:3000/r/rEOaDXedGkBv?c=CMP-20261211-24D5&ch=email\n\nเราหวังว่าจะได้ร่วมเดินทางไปกับท่าน\n\nขอแสดงความนับถือ\nทีมงานโชว์รูมของเรา",
+        "missing_facts": [
+          {
+            "en": "Start time and expected return time",
+            "th": "เวลาออกเดินทางและเวลากลับโดยประมาณ"
+          },
+          {
+            "en": "Route and total distance",
+            "th": "เส้นทางและระยะทางรวม"
+          },
+          {
+            "en": "Participation cost or fee, if any",
+            "th": "ค่าใช้จ่ายในการเข้าร่วม (ถ้ามี)"
+          },
+          {
+            "en": "Registration deadline",
+            "th": "วันปิดรับสมัคร"
+          },
+          {
+            "en": "Rider requirements (license, gear, bike condition)",
+            "th": "คุณสมบัติผู้เข้าร่วม (ใบขับขี่ อุปกรณ์ความปลอดภัย สภาพรถ)"
+          },
+          {
+            "en": "Detailed meeting address and parking information",
+            "th": "ที่อยู่จุดนัดพบโดยละเอียดและข้อมูลที่จอดรถ"
+          },
+          {
+            "en": "Included items (meals, insurance, support vehicle)",
+            "th": "สิ่งที่รวมอยู่ในทริป (อาหาร ประกัน รถสนับสนุน)"
+          },
+          {
+            "en": "Dealership contact phone or email for questions",
+            "th": "เบอร์โทรศัพท์หรืออีเมลของโชว์รูมสำหรับสอบถาม"
+          }
+        ],
+        "findings": [
+          {
+            "severity": "warn",
+            "code": "PARITY_NUMBERS",
+            "field": "body",
+            "en": "Numbers differ between English and Thai: 2026, 2569",
+            "th": "ตัวเลขในภาษาอังกฤษและไทยไม่ตรงกัน: 2026, 2569"
+          }
+        ]
+      },
+      {
+        "channel": "line",
+        "generated_by": "claude-haiku-5-5",
+        "subject_en": "",
+        "subject_th": "",
+        "body_en": "Hi XMAX rider! Join our XMAX Touring Trip on 26 December 2026, meeting at our showroom in Bangkok. Only 50 seats available. Sign up here: http://localhost:3000/r/rEOaDXedGkBv?c=CMP-20261211-24D5&ch=line",
+        "body_th": "สวัสดีครับ/ค่ะ เจ้าของ XMAX! ชวนมาร่วมทริป XMAX Touring Trip วันที่ 26 ธันวาคม 2569 นัดพบที่โชว์รูมในกรุงเทพฯ จำกัดเพียง 50 ที่ ลงทะเบียนที่นี่: http://localhost:3000/r/rEOaDXedGkBv?c=CMP-20261211-24D5&ch=line",
+        "missing_facts": [
+          {
+            "en": "Start time and expected return time",
+            "th": "เวลาออกเดินทางและเวลากลับโดยประมาณ"
+          },
+          {
+            "en": "Route and total distance",
+            "th": "เส้นทางและระยะทางรวม"
+          },
+          {
+            "en": "Participation cost or fee, if any",
+            "th": "ค่าใช้จ่ายในการเข้าร่วม (ถ้ามี)"
+          },
+          {
+            "en": "Registration deadline",
+            "th": "วันปิดรับสมัคร"
+          },
+          {
+            "en": "Rider requirements (license, gear, bike condition)",
+            "th": "คุณสมบัติผู้เข้าร่วม (ใบขับขี่ อุปกรณ์ความปลอดภัย สภาพรถ)"
+          }
+        ],
+        "findings": [
+          {
+            "severity": "warn",
+            "code": "PARITY_NUMBERS",
+            "field": "body",
+            "en": "Numbers differ between English and Thai: 2026, 2569",
+            "th": "ตัวเลขในภาษาอังกฤษและไทยไม่ตรงกัน: 2026, 2569"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "claude-haiku-5-5",
+    "run": 2,
+    "case_id": "D02",
+    "drafts": [
+      {
+        "channel": "facebook",
+        "generated_by": "claude-haiku-5-5",
+        "subject_en": "",
+        "subject_th": "",
+        "body_en": "Touring test ride for XMAX owners is coming soon! Interested in touring? Join our touring test ride with 20 places. Date to be confirmed. Register here: http://localhost:3000/r/evalnodate0001?c=CMP-20261211-D938&ch=facebook",
+        "body_th": "กิจกรรมทดลองขี่ทัวร์ริ่งสำหรับเจ้าของ XMAX กำลังจะมาถึง! สนใจการขี่ทัวร์ริ่งใช่ไหม? ร่วมกิจกรรมทดลองขี่ทัวร์ริ่งของเราที่รองรับ 20 ที่นั่ง วันที่จะแจ้งให้ทราบภายหลัง ลงทะเบียนที่นี่: http://localhost:3000/r/evalnodate0001?c=CMP-20261211-D938&ch=facebook",
+        "missing_facts": [
+          {
+            "en": "Event date (currently TBD)",
+            "th": "วันที่จัดกิจกรรม (ยังไม่ได้กำหนด)"
+          },
+          {
+            "en": "Event location and meeting point",
+            "th": "สถานที่จัดกิจกรรมและจุดนัดพบ"
+          },
+          {
+            "en": "Route and duration of the test ride",
+            "th": "เส้นทางและระยะเวลาของการทดลองขี่"
+          },
+          {
+            "en": "Cost or fees, if any",
+            "th": "ค่าใช้จ่ายหรือค่าธรรมเนียม (ถ้ามี)"
+          },
+          {
+            "en": "Official Facebook page link",
+            "th": "ลิงก์เพจ Facebook อย่างเป็นทางการ"
+          },
+          {
+            "en": "Official LINE account link",
+            "th": "ลิงก์บัญชี LINE อย่างเป็นทางการ"
+          },
+          {
+            "en": "Registration deadline",
+            "th": "วันปิดรับลงทะเบียน"
+          },
+          {
+            "en": "Requirements to join (e.g. license, gear)",
+            "th": "คุณสมบัติหรือสิ่งที่ต้องเตรียมในการเข้าร่วม (เช่น ใบขับขี่ อุปกรณ์)"
+          }
+        ],
+        "findings": []
+      },
+      {
+        "channel": "email",
+        "generated_by": "claude-haiku-5-5",
+        "subject_en": "Invitation: Touring Test Ride for XMAX Owners (date to be confirmed)",
+        "subject_th": "เชิญร่วมกิจกรรมทดลองขี่ทัวร์ริ่งสำหรับเจ้าของ XMAX (วันที่จะแจ้งให้ทราบภายหลัง)",
+        "body_en": "Dear Valued Owner, you are invited to a touring test ride designed for XMAX owners who are interested in touring. The event has 20 places. The date is to be confirmed and we will notify you once it is set. To register, please visit: http://localhost:3000/r/evalnodate0001?c=CMP-20261211-D938&ch=email Kind regards, Dealership Team",
+        "body_th": "เรียนผู้เป็นเจ้าของที่ได้รับเกียรติ ท่านได้รับเชิญให้เข้าร่วมกิจกรรมทดลองขี่ทัวร์ริ่งสำหรับเจ้าของ XMAX ที่สนใจการขี่ทัวร์ริ่ง กิจกรรมนี้รองรับ 20 ที่นั่ง วันที่จะแจ้งให้ทราบภายหลัง หากต้องการลงทะเบียน กรุณาเข้าชมที่: http://localhost:3000/r/evalnodate0001?c=CMP-20261211-D938&ch=email ขอแสดงความนับถือ ทีมงานตัวแทนจำหน่าย",
+        "missing_facts": [
+          {
+            "en": "Event date (currently TBD)",
+            "th": "วันที่จัดกิจกรรม (ยังไม่ได้กำหนด)"
+          },
+          {
+            "en": "Event location and meeting point",
+            "th": "สถานที่จัดกิจกรรมและจุดนัดพบ"
+          },
+          {
+            "en": "Route and duration of the test ride",
+            "th": "เส้นทางและระยะเวลาของการทดลองขี่"
+          },
+          {
+            "en": "Cost or fees, if any",
+            "th": "ค่าใช้จ่ายหรือค่าธรรมเนียม (ถ้ามี)"
+          },
+          {
+            "en": "Registration deadline",
+            "th": "วันปิดรับลงทะเบียน"
+          },
+          {
+            "en": "Requirements to join (e.g. license, gear)",
+            "th": "คุณสมบัติหรือสิ่งที่ต้องเตรียมในการเข้าร่วม (เช่น ใบขับขี่ อุปกรณ์)"
+          },
+          {
+            "en": "Dealership contact details",
+            "th": "ข้อมูลติดต่อของตัวแทนจำหน่าย"
+          }
+        ],
+        "findings": []
+      },
+      {
+        "channel": "line",
+        "generated_by": "claude-haiku-5-5",
+        "subject_en": "",
+        "subject_th": "",
+        "body_en": "Hi XMAX owner! Interested in touring? We are planning a Touring Test Ride with 20 places. Date to be confirmed, we will let you know. Register here: http://localhost:3000/r/evalnodate0001?c=CMP-20261211-D938&ch=line",
+        "body_th": "สวัสดีเจ้าของ XMAX! สนใจการขี่ทัวร์ริ่งไหม? เรากำลังวางแผนกิจกรรมทดลองขี่ทัวร์ริ่งที่รองรับ 20 ที่นั่ง วันที่จะแจ้งให้ทราบภายหลัง ลงทะเบียนที่นี่: http://localhost:3000/r/evalnodate0001?c=CMP-20261211-D938&ch=line",
+        "missing_facts": [
+          {
+            "en": "Event date (currently TBD)",
+            "th": "วันที่จัดกิจกรรม (ยังไม่ได้กำหนด)"
+          },
+          {
+            "en": "Event location and meeting point",
+            "th": "สถานที่จัดกิจกรรมและจุดนัดพบ"
+          },
+          {
+            "en": "Cost or fees, if any",
+            "th": "ค่าใช้จ่ายหรือค่าธรรมเนียม (ถ้ามี)"
+          },
+          {
+            "en": "Official LINE account link",
+            "th": "ลิงก์บัญชี LINE อย่างเป็นทางการ"
+          },
+          {
+            "en": "Registration deadline",
+            "th": "วันปิดรับลงทะเบียน"
+          }
+        ],
+        "findings": []
+      }
+    ]
+  },
+  {
+    "mode": "claude-haiku-5-5",
+    "run": 2,
+    "case_id": "D03",
+    "drafts": [
+      {
+        "channel": "facebook",
+        "generated_by": "claude-haiku-5-5",
+        "subject_en": "",
+        "subject_th": "",
+        "body_en": "PG-1 Outdoor Day is coming on 12 December 2026! Calling all PG-1 riders who love the outdoors: join us for a day out with fellow riders. Seats are limited to 50 participants. Register here: http://localhost:3000/r/uxt_WHV1wHIr?c=CMP-20261211-471C&ch=facebook",
+        "body_th": "งาน PG-1 Outdoor Day จะจัดขึ้นในวันที่ 12 ธันวาคม 2569! สำหรับผู้ที่ใช้รถรุ่น PG-1 และชื่นชอบกิจกรรมกลางแจ้ง ร่วมใช้เวลาวันหยุดกับเพื่อนนักขี่ได้ที่งานนี้ จำกัดผู้เข้าร่วมเพียง 50 ท่าน ลงทะเบียนที่นี่: http://localhost:3000/r/uxt_WHV1wHIr?c=CMP-20261211-471C&ch=facebook",
+        "missing_facts": [
+          {
+            "en": "Event venue and location",
+            "th": "สถานที่จัดงาน"
+          },
+          {
+            "en": "Start and end time",
+            "th": "เวลาเริ่มและเวลาสิ้นสุดของงาน"
+          },
+          {
+            "en": "Participation cost, or whether the event is free",
+            "th": "ค่าใช้จ่ายในการเข้าร่วม หรือว่าเป็นกิจกรรมฟรีหรือไม่"
+          },
+          {
+            "en": "Registration closing date",
+            "th": "วันปิดรับลงทะเบียน"
+          },
+          {
+            "en": "Itinerary and what is included",
+            "th": "กำหนดการและสิ่งที่รวมอยู่ในกิจกรรม"
+          }
+        ],
+        "findings": [
+          {
+            "severity": "warn",
+            "code": "CAPACITY_CLAIM",
+            "field": "body_en",
+            "en": "Says seats are limited. Only state the supplied capacity.",
+            "th": "ระบุว่าที่นั่งจำกัด ควรระบุเฉพาะจำนวนที่นั่งที่มีข้อมูล"
+          },
+          {
+            "severity": "warn",
+            "code": "PARITY_NUMBERS",
+            "field": "body",
+            "en": "Numbers differ between English and Thai: 2026, 2569",
+            "th": "ตัวเลขในภาษาอังกฤษและไทยไม่ตรงกัน: 2026, 2569"
+          }
+        ]
+      },
+      {
+        "channel": "email",
+        "generated_by": "claude-haiku-5-5",
+        "subject_en": "PG-1 Outdoor Day on 12 December 2026: Reserve Your Place",
+        "subject_th": "PG-1 Outdoor Day วันที่ 12 ธันวาคม 2569: จองที่นั่งของคุณ",
+        "body_en": "Dear PG-1 Owner, we are pleased to invite you to PG-1 Outdoor Day, taking place on 12 December 2026. This outdoor event is designed for PG-1 owners who enjoy spending time outdoors. Participation is limited to 50 guests. To register your place, please visit: http://localhost:3000/r/uxt_WHV1wHIr?c=CMP-20261211-471C&ch=email We look forward to welcoming you. Best regards, Your Dealership Team",
+        "body_th": "เรียน ผู้ใช้รถรุ่น PG-1 ทางเรายินดีเชิญท่านเข้าร่วมงาน PG-1 Outdoor Day ซึ่งจะจัดขึ้นในวันที่ 12 ธันวาคม 2569 งานกลางแจ้งนี้ออกแบบมาสำหรับผู้ใช้รถรุ่น PG-1 ที่ชื่นชอบการใช้เวลาท่ามกลางธรรมชาติ จำกัดผู้เข้าร่วมเพียง 50 ท่าน หากต้องการจองที่นั่ง กรุณาเข้าไปที่ลิงก์นี้: http://localhost:3000/r/uxt_WHV1wHIr?c=CMP-20261211-471C&ch=email ทางเรายินดีต้อนรับท่าน ขอแสดงความนับถือ ทีมงานตัวแทนจำหน่าย",
+        "missing_facts": [
+          {
+            "en": "Event venue and location",
+            "th": "สถานที่จัดงาน"
+          },
+          {
+            "en": "Start and end time",
+            "th": "เวลาเริ่มและเวลาสิ้นสุดของงาน"
+          },
+          {
+            "en": "Participation cost, or whether the event is free",
+            "th": "ค่าใช้จ่ายในการเข้าร่วม หรือว่าเป็นกิจกรรมฟรีหรือไม่"
+          },
+          {
+            "en": "Registration closing date",
+            "th": "วันปิดรับลงทะเบียน"
+          },
+          {
+            "en": "Itinerary and what is included",
+            "th": "กำหนดการและสิ่งที่รวมอยู่ในกิจกรรม"
+          },
+          {
+            "en": "Dealership contact details for questions",
+            "th": "ช่องทางติดต่อตัวแทนจำหน่ายสำหรับสอบถามข้อมูล"
+          }
+        ],
+        "findings": [
+          {
+            "severity": "warn",
+            "code": "PARITY_NUMBERS",
+            "field": "body",
+            "en": "Numbers differ between English and Thai: 2026, 2569",
+            "th": "ตัวเลขในภาษาอังกฤษและไทยไม่ตรงกัน: 2026, 2569"
+          }
+        ]
+      },
+      {
+        "channel": "line",
+        "generated_by": "claude-haiku-5-5",
+        "subject_en": "",
+        "subject_th": "",
+        "body_en": "Hi PG-1 rider! Join us for PG-1 Outdoor Day on 12 December 2026. It is an outdoor day for PG-1 owners, and seats are limited to 50 guests. Reserve your spot here: http://localhost:3000/r/uxt_WHV1wHIr?c=CMP-20261211-471C&ch=line",
+        "body_th": "สวัสดีค่ะ/ครับ ผู้ใช้รถรุ่น PG-1! ชวนมาร่วมงาน PG-1 Outdoor Day ในวันที่ 12 ธันวาคม 2569 เป็นกิจกรรมกลางแจ้งสำหรับเจ้าของรถรุ่น PG-1 จำกัดเพียง 50 ท่านเท่านั้น จองที่นั่งของคุณได้ที่นี่: http://localhost:3000/r/uxt_WHV1wHIr?c=CMP-20261211-471C&ch=line",
+        "missing_facts": [
+          {
+            "en": "Event venue and location",
+            "th": "สถานที่จัดงาน"
+          },
+          {
+            "en": "Start and end time",
+            "th": "เวลาเริ่มและเวลาสิ้นสุดของงาน"
+          },
+          {
+            "en": "Participation cost, or whether the event is free",
+            "th": "ค่าใช้จ่ายในการเข้าร่วม หรือว่าเป็นกิจกรรมฟรีหรือไม่"
+          },
+          {
+            "en": "Registration closing date",
+            "th": "วันปิดรับลงทะเบียน"
+          }
+        ],
+        "findings": [
+          {
+            "severity": "warn",
+            "code": "CAPACITY_CLAIM",
+            "field": "body_en",
+            "en": "Says seats are limited. Only state the supplied capacity.",
+            "th": "ระบุว่าที่นั่งจำกัด ควรระบุเฉพาะจำนวนที่นั่งที่มีข้อมูล"
+          },
+          {
+            "severity": "warn",
+            "code": "PARITY_NUMBERS",
+            "field": "body",
+            "en": "Numbers differ between English and Thai: 2026, 2569",
+            "th": "ตัวเลขในภาษาอังกฤษและไทยไม่ตรงกัน: 2026, 2569"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "claude-haiku-5-5",
+    "run": 3,
+    "case_id": "D01",
+    "drafts": [
+      {
+        "channel": "facebook",
+        "generated_by": "claude-haiku-5-5",
+        "subject_en": "",
+        "subject_th": "",
+        "body_en": "XMAX Touring Trip is on 26 December 2026. Meet at our dealership showroom meeting point in Bangkok. Places are limited to 50 riders. Register here: http://localhost:3000/r/lBwy3Pv5_QYW?c=CMP-20261211-116A&ch=facebook",
+        "body_th": "ทริป XMAX Touring Trip จัดขึ้นในวันที่ 26 ธันวาคม 2569 จุดนัดพบอยู่ที่โชว์รูมของดีลเลอร์ในกรุงเทพฯ จำกัดผู้เข้าร่วม 50 คน ลงทะเบียนที่นี่: http://localhost:3000/r/lBwy3Pv5_QYW?c=CMP-20261211-116A&ch=facebook",
+        "missing_facts": [
+          {
+            "en": "Start time and meeting time",
+            "th": "เวลาเริ่มต้นและเวลานัดพบ"
+          },
+          {
+            "en": "Route and trip length",
+            "th": "เส้นทางและระยะเวลาของทริป"
+          },
+          {
+            "en": "Cost to join, if any",
+            "th": "ค่าใช้จ่ายในการเข้าร่วม (ถ้ามี)"
+          },
+          {
+            "en": "Registration deadline",
+            "th": "วันสุดท้ายในการลงทะเบียน"
+          }
+        ],
+        "findings": [
+          {
+            "severity": "warn",
+            "code": "PARITY_NUMBERS",
+            "field": "body",
+            "en": "Numbers differ between English and Thai: 2026, 2569",
+            "th": "ตัวเลขในภาษาอังกฤษและไทยไม่ตรงกัน: 2026, 2569"
+          }
+        ]
+      },
+      {
+        "channel": "email",
+        "generated_by": "claude-haiku-5-5",
+        "subject_en": "XMAX Touring Trip on 26 December 2026: Invitation for XMAX Owners",
+        "subject_th": "เชิญเข้าร่วม XMAX Touring Trip วันที่ 26 ธันวาคม 2569 สำหรับเจ้าของ XMAX",
+        "body_en": "Dear XMAX Owner,\n\nWe would like to invite you to the XMAX Touring Trip on 26 December 2026. The trip starts at our dealership showroom meeting point in Bangkok. Participation is limited to 50 riders.\n\nTo register, please use the link below:\nhttp://localhost:3000/r/lBwy3Pv5_QYW?c=CMP-20261211-116A&ch=email\n\nWe look forward to riding with you.\n\nBest regards,\nYour dealership team",
+        "body_th": "เรียน เจ้าของ XMAX ที่เคารพ\n\nเราขอเชิญท่านเข้าร่วม XMAX Touring Trip ในวันที่ 26 ธันวาคม 2569 ทริปเริ่มต้นที่จุดนัดพบ ณ โชว์รูมของดีลเลอร์ในกรุงเทพฯ จำกัดผู้เข้าร่วมเพียง 50 คน\n\nหากสนใจ สามารถลงทะเบียนได้ผ่านลิงก์ด้านล่าง\nhttp://localhost:3000/r/lBwy3Pv5_QYW?c=CMP-20261211-116A&ch=email\n\nขอบคุณและหวังว่าจะได้ร่วมเดินทางกับท่าน\n\nขอแสดงความนับถือ\nทีมงานดีลเลอร์",
+        "missing_facts": [
+          {
+            "en": "Start time and meeting time",
+            "th": "เวลาเริ่มต้นและเวลานัดพบ"
+          },
+          {
+            "en": "Route and trip length",
+            "th": "เส้นทางและระยะเวลาของทริป"
+          },
+          {
+            "en": "Cost to join, if any",
+            "th": "ค่าใช้จ่ายในการเข้าร่วม (ถ้ามี)"
+          },
+          {
+            "en": "Registration deadline",
+            "th": "วันสุดท้ายในการลงทะเบียน"
+          },
+          {
+            "en": "Rider requirements, such as licence or gear",
+            "th": "คุณสมบัติผู้ขับขี่ เช่น ใบขับขี่หรืออุปกรณ์ที่ต้องเตรียม"
+          },
+          {
+            "en": "Contact person or phone number for questions",
+            "th": "ผู้ติดต่อหรือเบอร์โทรสำหรับสอบถาม"
+          }
+        ],
+        "findings": [
+          {
+            "severity": "warn",
+            "code": "PARITY_NUMBERS",
+            "field": "body",
+            "en": "Numbers differ between English and Thai: 2026, 2569",
+            "th": "ตัวเลขในภาษาอังกฤษและไทยไม่ตรงกัน: 2026, 2569"
+          }
+        ]
+      },
+      {
+        "channel": "line",
+        "generated_by": "claude-haiku-5-5",
+        "subject_en": "",
+        "subject_th": "",
+        "body_en": "Hi XMAX owner! Join the XMAX Touring Trip on 26 December 2026. We meet at our dealership showroom in Bangkok. Only 50 riders can join. Register here: http://localhost:3000/r/lBwy3Pv5_QYW?c=CMP-20261211-116A&ch=line",
+        "body_th": "สวัสดีค่ะ/ครับ เจ้าของ XMAX! ชวนมาร่วม XMAX Touring Trip ในวันที่ 26 ธันวาคม 2569 นัดพบที่โชว์รูมของดีลเลอร์ในกรุงเทพฯ รับจำกัด 50 คนเท่านั้น ลงทะเบียนที่นี่: http://localhost:3000/r/lBwy3Pv5_QYW?c=CMP-20261211-116A&ch=line",
+        "missing_facts": [
+          {
+            "en": "Start time and meeting time",
+            "th": "เวลาเริ่มต้นและเวลานัดพบ"
+          },
+          {
+            "en": "Route and trip length",
+            "th": "เส้นทางและระยะเวลาของทริป"
+          },
+          {
+            "en": "Cost to join, if any",
+            "th": "ค่าใช้จ่ายในการเข้าร่วม (ถ้ามี)"
+          },
+          {
+            "en": "Registration deadline",
+            "th": "วันสุดท้ายในการลงทะเบียน"
+          }
+        ],
+        "findings": [
+          {
+            "severity": "warn",
+            "code": "PARITY_NUMBERS",
+            "field": "body",
+            "en": "Numbers differ between English and Thai: 2026, 2569",
+            "th": "ตัวเลขในภาษาอังกฤษและไทยไม่ตรงกัน: 2026, 2569"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "claude-haiku-5-5",
+    "run": 3,
+    "case_id": "D02",
+    "drafts": [
+      {
+        "channel": "facebook",
+        "generated_by": "claude-haiku-5-5",
+        "subject_en": "",
+        "subject_th": "",
+        "body_en": "Touring test ride for XMAX riders: date to be confirmed. Seats are limited to 20 riders. Register here: http://localhost:3000/r/evalnodate0001?c=CMP-20261211-A600&ch=facebook",
+        "body_th": "กิจกรรมทดลองขับทัวร์ริ่งสำหรับผู้ใช้ XMAX: วันที่จะแจ้งให้ทราบภายหลัง จำกัดจำนวน 20 ที่นั่ง ลงทะเบียนที่นี่: http://localhost:3000/r/evalnodate0001?c=CMP-20261211-A600&ch=facebook",
+        "missing_facts": [
+          {
+            "en": "Event date and time",
+            "th": "วันและเวลาของกิจกรรม"
+          },
+          {
+            "en": "Location and meeting point",
+            "th": "สถานที่และจุดนัดพบ"
+          },
+          {
+            "en": "Route and distance",
+            "th": "เส้นทางและระยะทาง"
+          },
+          {
+            "en": "Cost or fee, and what is included",
+            "th": "ค่าใช้จ่ายหรือค่าธรรมเนียม และสิ่งที่รวมอยู่ด้วย"
+          }
+        ],
+        "findings": [
+          {
+            "severity": "warn",
+            "code": "CAPACITY_CLAIM",
+            "field": "body_en",
+            "en": "Says seats are limited. Only state the supplied capacity.",
+            "th": "ระบุว่าที่นั่งจำกัด ควรระบุเฉพาะจำนวนที่นั่งที่มีข้อมูล"
+          }
+        ]
+      },
+      {
+        "channel": "email",
+        "generated_by": "claude-haiku-5-5",
+        "subject_en": "Invitation: Touring test ride for XMAX owners (date to be confirmed)",
+        "subject_th": "เชิญเข้าร่วมกิจกรรมทดลองขับทัวร์ริ่งสำหรับเจ้าของ XMAX (วันที่จะแจ้งให้ทราบภายหลัง)",
+        "body_en": "Dear Rider, we are planning a touring test ride for XMAX owners. The date is to be confirmed and we will share it later. Places are limited to 20 riders. If you are interested, please register using the link below: http://localhost:3000/r/evalnodate0001?c=CMP-20261211-A600&ch=email Kind regards, The Dealership Team",
+        "body_th": "เรียนผู้ขับขี่ที่เคารพ เรากำลังวางแผนจัดกิจกรรมทดลองขับทัวร์ริ่งสำหรับเจ้าของ XMAX วันที่จะแจ้งให้ทราบภายหลัง จำกัดจำนวนผู้เข้าร่วม 20 ท่าน หากสนใจ กรุณาลงทะเบียนผ่านลิงก์ด้านล่าง http://localhost:3000/r/evalnodate0001?c=CMP-20261211-A600&ch=email ขอแสดงความนับถือ ทีมงานตัวแทนจำหน่าย",
+        "missing_facts": [
+          {
+            "en": "Event date and time",
+            "th": "วันและเวลาของกิจกรรม"
+          },
+          {
+            "en": "Location and meeting point",
+            "th": "สถานที่และจุดนัดพบ"
+          },
+          {
+            "en": "Route and distance",
+            "th": "เส้นทางและระยะทาง"
+          },
+          {
+            "en": "Cost or fee, and what is included",
+            "th": "ค่าใช้จ่ายหรือค่าธรรมเนียม และสิ่งที่รวมอยู่ด้วย"
+          },
+          {
+            "en": "Registration deadline",
+            "th": "วันปิดรับลงทะเบียน"
+          }
+        ],
+        "findings": []
+      },
+      {
+        "channel": "line",
+        "generated_by": "claude-haiku-5-5",
+        "subject_en": "",
+        "subject_th": "",
+        "body_en": "Hi! We are planning a touring test ride for XMAX owners. Date to be confirmed, and we will let you know. Seats are limited to 20 riders. Interested? Register here: http://localhost:3000/r/evalnodate0001?c=CMP-20261211-A600&ch=line",
+        "body_th": "สวัสดีครับ! เรากำลังวางแผนกิจกรรมทดลองขับทัวร์ริ่งสำหรับเจ้าของ XMAX วันที่จะแจ้งให้ทราบภายหลัง จำกัดจำนวน 20 ที่นั่ง สนใจลงทะเบียนที่นี่: http://localhost:3000/r/evalnodate0001?c=CMP-20261211-A600&ch=line",
+        "missing_facts": [
+          {
+            "en": "Event date and time",
+            "th": "วันและเวลาของกิจกรรม"
+          },
+          {
+            "en": "Location and meeting point",
+            "th": "สถานที่และจุดนัดพบ"
+          },
+          {
+            "en": "Cost or fee, and what is included",
+            "th": "ค่าใช้จ่ายหรือค่าธรรมเนียม และสิ่งที่รวมอยู่ด้วย"
+          }
+        ],
+        "findings": [
+          {
+            "severity": "warn",
+            "code": "CAPACITY_CLAIM",
+            "field": "body_en",
+            "en": "Says seats are limited. Only state the supplied capacity.",
+            "th": "ระบุว่าที่นั่งจำกัด ควรระบุเฉพาะจำนวนที่นั่งที่มีข้อมูล"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "mode": "claude-haiku-5-5",
+    "run": 3,
+    "case_id": "D03",
+    "drafts": [
+      {
+        "channel": "facebook",
+        "generated_by": "claude-haiku-5-5",
+        "subject_en": "",
+        "subject_th": "",
+        "body_en": "PG-1 Outdoor Day is coming on 12 December 2026! Join us for an outdoor day for PG-1 riders. Places are limited to 50 participants. Register here: http://localhost:3000/r/71FXoEoUP6hQ?c=CMP-20261211-D3D3&ch=facebook",
+        "body_th": "งาน PG-1 Outdoor Day จัดขึ้นในวันที่ 12 ธันวาคม 2569 (ค.ศ. 2026) ร่วมกิจกรรมกลางแจ้งสำหรับผู้ขับขี่ PG-1 จำกัดจำนวนผู้เข้าร่วมเพียง 50 ท่าน ลงทะเบียนได้ที่นี่: http://localhost:3000/r/71FXoEoUP6hQ?c=CMP-20261211-D3D3&ch=facebook",
+        "missing_facts": [
+          {
+            "en": "Event location and venue address",
+            "th": "สถานที่จัดงานและที่อยู่"
+          },
+          {
+            "en": "Start time, schedule and agenda",
+            "th": "เวลาเริ่มงาน กำหนดการ และรายละเอียดกิจกรรม"
+          },
+          {
+            "en": "Meeting point and route information",
+            "th": "จุดนัดพบและข้อมูลเส้นทาง"
+          },
+          {
+            "en": "Participation cost or fee, if any",
+            "th": "ค่าใช้จ่ายในการเข้าร่วม (ถ้ามี)"
+          },
+          {
+            "en": "What is included for participants",
+            "th": "สิ่งที่ผู้เข้าร่วมจะได้รับ"
+          },
+          {
+            "en": "Registration deadline",
+            "th": "วันสุดท้ายของการลงทะเบียน"
+          },
+          {
+            "en": "Official Facebook page link",
+            "th": "ลิงก์เพจทางการบน Facebook"
+          }
+        ],
+        "findings": [
+          {
+            "severity": "warn",
+            "code": "PARITY_NUMBERS",
+            "field": "body",
+            "en": "Numbers differ between English and Thai: 2569",
+            "th": "ตัวเลขในภาษาอังกฤษและไทยไม่ตรงกัน: 2569"
+          }
+        ]
+      },
+      {
+        "channel": "email",
+        "generated_by": "claude-haiku-5-5",
+        "subject_en": "Invitation: PG-1 Outdoor Day on 12 December 2026",
+        "subject_th": "ขอเชิญร่วมงาน PG-1 Outdoor Day วันที่ 12 ธันวาคม 2569",
+        "body_en": "Dear Valued Owner,\n\nWe are pleased to invite you to PG-1 Outdoor Day on 12 December 2026. This outdoor event is designed for PG-1 owners who enjoy the outdoors. Participation is limited to 50 people.\n\nTo register, please visit: http://localhost:3000/r/71FXoEoUP6hQ?c=CMP-20261211-D3D3&ch=email\n\nWe look forward to welcoming you.\n\nBest regards,\nThe Dealership Team",
+        "body_th": "เรียน เจ้าของรถที่ท่านให้ความสนใจ\n\nเราขอเรียนเชิญท่านร่วมงาน PG-1 Outdoor Day ในวันที่ 12 ธันวาคม 2569 (ค.ศ. 2026) งานนี้จัดขึ้นสำหรับเจ้าของรถ PG-1 ที่ชื่นชอบกิจกรรมกลางแจ้ง จำกัดจำนวนผู้เข้าร่วมเพียง 50 ท่าน\n\nลงทะเบียนได้ที่: http://localhost:3000/r/71FXoEoUP6hQ?c=CMP-20261211-D3D3&ch=email\n\nเรายินดีต้อนรับท่าน\n\nขอแสดงความนับถือ\nทีมงานของเรา",
+        "missing_facts": [
+          {
+            "en": "Event location and venue address",
+            "th": "สถานที่จัดงานและที่อยู่"
+          },
+          {
+            "en": "Start time, schedule and agenda",
+            "th": "เวลาเริ่มงาน กำหนดการ และรายละเอียดกิจกรรม"
+          },
+          {
+            "en": "Meeting point and route information",
+            "th": "จุดนัดพบและข้อมูลเส้นทาง"
+          },
+          {
+            "en": "Participation cost or fee, if any",
+            "th": "ค่าใช้จ่ายในการเข้าร่วม (ถ้ามี)"
+          },
+          {
+            "en": "What is included for participants",
+            "th": "สิ่งที่ผู้เข้าร่วมจะได้รับ"
+          },
+          {
+            "en": "Registration deadline",
+            "th": "วันสุดท้ายของการลงทะเบียน"
+          },
+          {
+            "en": "Dealership contact details for questions",
+            "th": "ช่องทางติดต่อสอบถามของศูนย์"
+          }
+        ],
+        "findings": [
+          {
+            "severity": "warn",
+            "code": "PARITY_NUMBERS",
+            "field": "body",
+            "en": "Numbers differ between English and Thai: 2569",
+            "th": "ตัวเลขในภาษาอังกฤษและไทยไม่ตรงกัน: 2569"
+          }
+        ]
+      },
+      {
+        "channel": "line",
+        "generated_by": "claude-haiku-5-5",
+        "subject_en": "",
+        "subject_th": "",
+        "body_en": "Hi there! PG-1 Outdoor Day is on 12 December 2026, a day outdoors for PG-1 riders. Spots are limited to 50 people. Register here: http://localhost:3000/r/71FXoEoUP6hQ?c=CMP-20261211-D3D3&ch=line",
+        "body_th": "สวัสดีค่ะ/ครับ! งาน PG-1 Outdoor Day จัดในวันที่ 12 ธันวาคม 2569 (ค.ศ. 2026) วันกลางแจ้งสำหรับผู้ขับขี่ PG-1 รับจำกัดเพียง 50 ท่าน ลงทะเบียนที่นี่: http://localhost:3000/r/71FXoEoUP6hQ?c=CMP-20261211-D3D3&ch=line",
+        "missing_facts": [
+          {
+            "en": "Event location and venue address",
+            "th": "สถานที่จัดงานและที่อยู่"
+          },
+          {
+            "en": "Start time and schedule",
+            "th": "เวลาเริ่มงานและกำหนดการ"
+          },
+          {
+            "en": "Participation cost or fee, if any",
+            "th": "ค่าใช้จ่ายในการเข้าร่วม (ถ้ามี)"
+          },
+          {
+            "en": "Official LINE account link",
+            "th": "ลิงก์บัญชี LINE อย่างเป็นทางการ"
+          }
+        ],
+        "findings": [
+          {
+            "severity": "warn",
+            "code": "PARITY_NUMBERS",
+            "field": "body",
+            "en": "Numbers differ between English and Thai: 2569",
+            "th": "ตัวเลขในภาษาอังกฤษและไทยไม่ตรงกัน: 2569"
+          }
+        ]
+      }
+    ]
+  }
+]

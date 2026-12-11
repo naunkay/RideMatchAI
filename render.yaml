@@ -1,0 +1,26 @@
+# Render Blueprint for the public RideMatch AI demo (synthetic data only).
+# The SQLite file is built and seeded during the build, so every deploy or restart
+# starts from the same synthetic starter-kit data. Nothing persists between restarts.
+services:
+  - type: web
+    name: ridematch-ai
+    runtime: node
+    plan: free
+    buildCommand: npm ci && npm run seed && npm run build
+    startCommand: npm start
+    healthCheckPath: /
+    envVars:
+      - key: NODE_VERSION
+        value: "24"
+      - key: DATABASE_URL
+        value: file:./data/ridematch.db
+      - key: LLM_PROVIDER
+        value: anthropic
+      - key: LLM_MODEL
+        value: claude-opus-5-5
+      # Secret: entered by the owner in the Render dashboard, never committed.
+      - key: LLM_API_KEY
+        sync: false
+      # Live messaging stays off in the public demo.
+      - key: EMAIL_SEND_ENABLED
+        value: "false"

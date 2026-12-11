@@ -1,0 +1,501 @@
+﻿customer_id,model,branch_id,purchase_date,email,preferred_channel,marketing_consent,interest,notes,source
+C0001,PG-1,B2,2024-08-16,customer0001@example.invalid,email,yes,touring,Interested in touring trips,synthetic
+C0002,PG-1,B4,2024-02-02,customer0002@example.invalid,email,yes,maintenance,สอบถามเรื่องบำรุงรักษา,synthetic
+C0003,PG-1,B5,2024-01-28,customer0003@example.invalid,Facebook,yes,community,Enjoys community rides,synthetic
+C0004,AEROX,B4,2025-08-26,customer0004@example.invalid,LINE,yes,maintenance,สอบถามเรื่องบำรุงรักษา,synthetic
+C0005,XMAX,B3,2024-10-11,customer0005@example.invalid,email,yes,community,Enjoys community rides,synthetic
+C0006,AEROX,B4,2024-04-09,customer0006@example.invalid,LINE,yes,commuting,ใช้รถเดินทางไปทำงาน,synthetic
+C0007,FAZZIO,B1,2026-01-17,customer0007@example.invalid,LINE,yes,maintenance,Asked about maintenance,synthetic
+C0008,PG-1,B3,2026-04-29,customer0008@example.invalid,Facebook,yes,outdoor,ชอบกิจกรรมกลางแจ้ง,synthetic
+C0009,FAZZIO,B1,2024-02-16,customer0009@example.invalid,Facebook,yes,maintenance,Asked about maintenance,synthetic
+C0010,AEROX,B2,2026-06-06,customer0010@example.invalid,email,unknown,commuting,ใช้รถเดินทางไปทำงาน,synthetic
+C0011,GRAND FILANO,B3,2024-06-15,customer0011@example.invalid,LINE,yes,commuting,Uses bike for commuting,synthetic
+C0012,FAZZIO,B1,2025-09-15,customer0012@example.invalid,Facebook,yes,community,ชอบกิจกรรมกลุ่ม,synthetic
+C0013,NMAX,B2,2025-04-18,customer0013@example.invalid,LINE,yes,maintenance,Asked about maintenance,synthetic
+C0014,FINN,B3,2026-05-13,customer0014@example.invalid,email,yes,maintenance,สอบถามเรื่องบำรุงรักษา,synthetic
+C0015,AEROX,B4,2024-10-01,customer0015@example.invalid,email,no,touring,Interested in touring trips,synthetic
+C0016,AEROX,B3,2024-08-05,customer0016@example.invalid,Facebook,no,maintenance,สอบถามเรื่องบำรุงรักษา,synthetic
+C0017,YZF-R15,B4,2024-05-26,customer0017@example.invalid,LINE,no,outdoor,Enjoys outdoor activities,synthetic
+C0018,NMAX,B5,2024-09-26,customer0018@example.invalid,Facebook,yes,community,ชอบกิจกรรมกลุ่ม,synthetic
+C0019,GRAND FILANO,B2,2024-05-21,customer0019@example.invalid,Facebook,yes,maintenance,Asked about maintenance,synthetic
+C0020,YZF-R15,B1,2024-06-05,customer0020@example.invalid,Facebook,yes,touring,สนใจทริปเดินทาง,synthetic
+C0021,NMAX,B4,2025-01-25,customer0021@example.invalid,Facebook,yes,outdoor,Enjoys outdoor activities,synthetic
+C0022,YZF-R15,B5,2026-05-31,customer0022@example.invalid,email,yes,maintenance,สอบถามเรื่องบำรุงรักษา,synthetic
+C0023,PG-1,B3,2024-04-24,customer0023@example.invalid,LINE,yes,maintenance,Asked about maintenance,synthetic
+C0024,GRAND FILANO,B3,2026-09-22,customer0024@example.invalid,Facebook,yes,community,ชอบกิจกรรมกลุ่ม,synthetic
+C0025,NMAX,B3,2026-05-11,customer0025@example.invalid,Facebook,no,maintenance,Asked about maintenance,synthetic
+C0026,AEROX,B2,2025-07-06,customer0026@example.invalid,Facebook,yes,community,ชอบกิจกรรมกลุ่ม,synthetic
+C0027,XMAX,B1,2024-04-24,customer0027@example.invalid,LINE,yes,maintenance,Asked about maintenance,synthetic
+C0028,FINN,B5,2026-08-27,customer0028@example.invalid,email,yes,community,ชอบกิจกรรมกลุ่ม,synthetic
+C0029,PG-1,B5,2026-02-23,customer0029@example.invalid,email,no,outdoor,Enjoys outdoor activities,synthetic
+C0030,NMAX,B2,2024-09-28,customer0030@example.invalid,Facebook,no,outdoor,ชอบกิจกรรมกลางแจ้ง,synthetic
+C0031,GRAND FILANO,B2,2025-12-31,customer0031@example.invalid,LINE,no,community,Enjoys community rides,synthetic
+C0032,GRAND FILANO,B5,2025-04-07,customer0032@example.invalid,email,yes,commuting,ใช้รถเดินทางไปทำงาน,synthetic
+C0033,AEROX,B1,2025-08-25,customer0033@example.invalid,Facebook,yes,community,Enjoys community rides,synthetic
+C0034,AEROX,B1,2025-12-25,customer0034@example.invalid,Facebook,yes,maintenance,สอบถามเรื่องบำรุงรักษา,synthetic
+C0035,XMAX,B1,2026-05-30,customer0035@example.invalid,LINE,yes,community,Enjoys community rides,synthetic
+C0036,PG-1,B4,2024-08-07,customer0036@example.invalid,Facebook,yes,maintenance,สอบถามเรื่องบำรุงรักษา,synthetic
+C0037,NMAX,B2,2026-03-14,customer0037@example.invalid,LINE,yes,maintenance,Asked about maintenance,synthetic
+C0038,GRAND FILANO,B4,2024-12-28,customer0038@example.invalid,LINE,yes,community,ชอบกิจกรรมกลุ่ม,synthetic
+C0039,GRAND FILANO,B1,2025-11-20,customer0039@example.invalid,Facebook,no,outdoor,Enjoys outdoor activities,synthetic
+C0040,PG-1,B3,2026-03-30,customer0040@example.invalid,email,yes,touring,สนใจทริปเดินทาง,synthetic
+C0041,AEROX,B4,2024-05-23,customer0041@example.invalid,LINE,yes,community,Enjoys community rides,synthetic
+C0042,NMAX,B1,2025-03-29,customer0042@example.invalid,Facebook,yes,commuting,ใช้รถเดินทางไปทำงาน,synthetic
+C0043,PG-1,B5,2026-05-06,customer0043@example.invalid,email,yes,touring,Interested in touring trips,synthetic
+C0044,PG-1,B4,2025-05-07,customer0044@example.invalid,email,yes,community,ชอบกิจกรรมกลุ่ม,synthetic
+C0045,GRAND FILANO,B1,2025-02-03,customer0045@example.invalid,LINE,yes,touring,Interested in touring trips,synthetic
+C0046,YZF-R15,B5,2025-11-08,customer0046@example.invalid,Facebook,yes,commuting,ใช้รถเดินทางไปทำงาน,synthetic
+C0047,YZF-R15,B2,2026-09-18,customer0047@example.invalid,email,yes,community,Enjoys community rides,synthetic
+C0048,XMAX,B5,2025-05-03,customer0048@example.invalid,Facebook,yes,commuting,ใช้รถเดินทางไปทำงาน,synthetic
+C0049,NMAX,B1,2026-05-21,customer0049@example.invalid,email,unknown,touring,Interested in touring trips,synthetic
+C0050,PG-1,B2,2025-02-17,customer0050@example.invalid,email,yes,maintenance,สอบถามเรื่องบำรุงรักษา,synthetic
+C0051,AEROX,B5,2024-03-24,customer0051@example.invalid,LINE,yes,maintenance,Asked about maintenance,synthetic
+C0052,FAZZIO,B3,2024-09-01,customer0052@example.invalid,LINE,yes,commuting,ใช้รถเดินทางไปทำงาน,synthetic
+C0053,GRAND FILANO,B3,2025-04-13,customer0053@example.invalid,LINE,yes,community,Enjoys community rides,synthetic
+C0054,PG-1,B5,2024-04-12,customer0054@example.invalid,email,yes,touring,สนใจทริปเดินทาง,synthetic
+C0055,AEROX,B3,2026-06-21,customer0055@example.invalid,email,yes,maintenance,Asked about maintenance,synthetic
+C0056,AEROX,B4,2026-05-03,customer0056@example.invalid,Facebook,yes,commuting,ใช้รถเดินทางไปทำงาน,synthetic
+C0057,FINN,B5,2024-01-09,customer0057@example.invalid,Facebook,unknown,maintenance,Asked about maintenance,synthetic
+C0058,FINN,B2,2024-09-27,customer0058@example.invalid,email,no,touring,สนใจทริปเดินทาง,synthetic
+C0059,PG-1,B3,2025-09-11,customer0059@example.invalid,email,yes,maintenance,Asked about maintenance,synthetic
+C0060,FAZZIO,B3,2025-06-01,customer0060@example.invalid,LINE,yes,community,ชอบกิจกรรมกลุ่ม,synthetic
+C0061,FINN,B4,2026-04-29,customer0061@example.invalid,LINE,yes,touring,Interested in touring trips,synthetic
+C0062,XMAX,B2,2025-10-14,customer0062@example.invalid,LINE,yes,touring,สนใจทริปเดินทาง,synthetic
+C0063,NMAX,B4,2025-07-28,customer0063@example.invalid,email,yes,outdoor,Enjoys outdoor activities,synthetic
+C0064,PG-1,B2,2025-07-12,customer0064@example.invalid,email,no,touring,สนใจทริปเดินทาง,synthetic
+C0065,FAZZIO,B4,2024-05-10,customer0065@example.invalid,email,yes,maintenance,Asked about maintenance,synthetic
+C0066,FINN,B1,2026-07-09,customer0066@example.invalid,LINE,no,commuting,ใช้รถเดินทางไปทำงาน,synthetic
+C0067,AEROX,B3,2026-03-09,customer0067@example.invalid,Facebook,yes,community,Enjoys community rides,synthetic
+C0068,GRAND FILANO,B2,2026-06-04,customer0068@example.invalid,email,yes,maintenance,สอบถามเรื่องบำรุงรักษา,synthetic
+C0069,NMAX,B3,2026-03-12,customer0069@example.invalid,LINE,yes,outdoor,Enjoys outdoor activities,synthetic
+C0070,AEROX,B1,2025-01-26,customer0070@example.invalid,email,yes,commuting,ใช้รถเดินทางไปทำงาน,synthetic
+C0071,YZF-R15,B4,2024-12-24,customer0071@example.invalid,LINE,yes,community,Enjoys community rides,synthetic
+C0072,AEROX,B2,2025-02-12,customer0072@example.invalid,LINE,yes,community,ชอบกิจกรรมกลุ่ม,synthetic
+C0073,FINN,B3,2024-12-25,customer0073@example.invalid,Facebook,unknown,touring,Interested in touring trips,synthetic
+C0074,GRAND FILANO,B1,2024-04-28,customer0074@example.invalid,LINE,yes,maintenance,สอบถามเรื่องบำรุงรักษา,synthetic
+C0075,NMAX,B3,2024-02-09,customer0075@example.invalid,email,unknown,maintenance,Asked about maintenance,synthetic
+C0076,GRAND FILANO,B3,2025-03-22,customer0076@example.invalid,Facebook,yes,commuting,ใช้รถเดินทางไปทำงาน,synthetic
+C0077,PG-1,B2,2024-09-17,customer0077@example.invalid,email,no,outdoor,Enjoys outdoor activities,synthetic
+C0078,GRAND FILANO,B5,2025-12-04,customer0078@example.invalid,Facebook,yes,touring,สนใจทริปเดินทาง,synthetic
+C0079,AEROX,B3,2025-09-30,customer0079@example.invalid,LINE,yes,commuting,Uses bike for commuting,synthetic
+C0080,PG-1,B4,2024-11-30,customer0080@example.invalid,LINE,yes,commuting,ใช้รถเดินทางไปทำงาน,synthetic
+C0081,FINN,B4,2025-11-11,customer0081@example.invalid,LINE,yes,maintenance,Asked about maintenance,synthetic
+C0082,NMAX,B4,2025-07-15,customer0082@example.invalid,email,yes,maintenance,สอบถามเรื่องบำรุงรักษา,synthetic
+C0083,FINN,B5,2025-09-13,customer0083@example.invalid,Facebook,yes,commuting,Uses bike for commuting,synthetic
+C0084,FAZZIO,B2,2025-06-07,customer0084@example.invalid,LINE,yes,outdoor,ชอบกิจกรรมกลางแจ้ง,synthetic
+C0085,NMAX,B5,2024-12-09,customer0085@example.invalid,email,yes,touring,Interested in touring trips,synthetic
+C0086,AEROX,B2,2024-05-30,customer0086@example.invalid,email,yes,commuting,ใช้รถเดินทางไปทำงาน,synthetic
+C0087,XMAX,B5,2026-05-20,customer0087@example.invalid,email,unknown,community,Enjoys community rides,synthetic
+C0088,YZF-R15,B5,2024-07-18,customer0088@example.invalid,Facebook,no,outdoor,ชอบกิจกรรมกลางแจ้ง,synthetic
+C0089,GRAND FILANO,B2,2025-11-02,customer0089@example.invalid,Facebook,yes,outdoor,Enjoys outdoor activities,synthetic
+C0090,XMAX,B2,2024-06-29,customer0090@example.invalid,Facebook,yes,touring,สนใจทริปเดินทาง,synthetic
+C0091,YZF-R15,B1,2025-04-12,customer0091@example.invalid,email,yes,touring,Interested in touring trips,synthetic
+C0092,YZF-R15,B5,2024-11-20,customer0092@example.invalid,LINE,unknown,maintenance,สอบถามเรื่องบำรุงรักษา,synthetic
+C0093,GRAND FILANO,B2,2026-01-31,customer0093@example.invalid,LINE,yes,maintenance,Asked about maintenance,synthetic
+C0094,YZF-R15,B3,2026-02-23,customer0094@example.invalid,Facebook,yes,commuting,ใช้รถเดินทางไปทำงาน,synthetic
+C0095,YZF-R15,B1,2025-12-31,customer0095@example.invalid,LINE,yes,community,Enjoys community rides,synthetic
+C0096,AEROX,B5,2024-03-23,customer0096@example.invalid,email,yes,commuting,ใช้รถเดินทางไปทำงาน,synthetic
+C0097,NMAX,B2,2025-12-24,customer0097@example.invalid,email,yes,community,Enjoys community rides,synthetic
+C0098,PG-1,B5,2025-04-22,customer0098@example.invalid,LINE,yes,outdoor,ชอบกิจกรรมกลางแจ้ง,synthetic
+C0099,XMAX,B4,2026-07-15,customer0099@example.invalid,Facebook,no,community,Enjoys community rides,synthetic
+C0100,XMAX,B1,2026-08-23,customer0100@example.invalid,LINE,yes,maintenance,สอบถามเรื่องบำรุงรักษา,synthetic
+C0101,FINN,B4,2025-07-05,customer0101@example.invalid,Facebook,no,outdoor,Enjoys outdoor activities,synthetic
+C0102,AEROX,B4,2025-05-12,customer0102@example.invalid,email,yes,outdoor,ชอบกิจกรรมกลางแจ้ง,synthetic
+C0103,GRAND FILANO,B4,2026-01-11,customer0103@example.invalid,email,yes,commuting,Uses bike for commuting,synthetic
+C0104,YZF-R15,B5,2024-01-28,customer0104@example.invalid,LINE,unknown,community,ชอบกิจกรรมกลุ่ม,synthetic
+C0105,XMAX,B2,2026-06-06,customer0105@example.invalid,LINE,yes,touring,Interested in touring trips,synthetic
+C0106,NMAX,B3,2024-08-04,customer0106@example.invalid,LINE,yes,touring,สนใจทริปเดินทาง,synthetic
+C0107,FAZZIO,B4,2024-10-11,customer0107@example.invalid,LINE,yes,commuting,Uses bike for commuting,synthetic
+C0108,FINN,B5,2024-02-23,customer0108@example.invalid,LINE,yes,touring,สนใจทริปเดินทาง,synthetic
+C0109,AEROX,B1,2026-02-11,customer0109@example.invalid,email,yes,touring,Interested in touring trips,synthetic
+C0110,AEROX,B5,2024-06-05,customer0110@example.invalid,email,no,community,ชอบกิจกรรมกลุ่ม,synthetic
+C0111,NMAX,B5,2026-08-28,customer0111@example.invalid,email,yes,outdoor,Enjoys outdoor activities,synthetic
+C0112,YZF-R15,B2,2025-09-12,customer0112@example.invalid,Facebook,yes,commuting,ใช้รถเดินทางไปทำงาน,synthetic
+C0113,PG-1,B1,2025-08-15,customer0113@example.invalid,email,unknown,community,Enjoys community rides,synthetic
+C0114,FINN,B4,2025-02-10,customer0114@example.invalid,Facebook,yes,maintenance,สอบถามเรื่องบำรุงรักษา,synthetic
+C0115,AEROX,B2,2024-04-14,customer0115@example.invalid,Facebook,yes,touring,Interested in touring trips,synthetic
+C0116,FINN,B5,2026-03-12,customer0116@example.invalid,email,no,maintenance,สอบถามเรื่องบำรุงรักษา,synthetic
+C0117,FAZZIO,B3,2024-03-11,customer0117@example.invalid,Facebook,yes,maintenance,Asked about maintenance,synthetic
+C0118,FAZZIO,B4,2024-04-18,customer0118@example.invalid,LINE,no,touring,สนใจทริปเดินทาง,synthetic
+C0119,FAZZIO,B4,2024-06-29,customer0119@example.invalid,Facebook,yes,outdoor,Enjoys outdoor activities,synthetic
+C0120,FINN,B5,2026-03-04,customer0120@example.invalid,LINE,no,maintenance,สอบถามเรื่องบำรุงรักษา,synthetic
+C0121,YZF-R15,B5,2024-10-01,customer0121@example.invalid,LINE,no,outdoor,Enjoys outdoor activities,synthetic
+C0122,AEROX,B4,2024-09-06,customer0122@example.invalid,LINE,yes,touring,สนใจทริปเดินทาง,synthetic
+C0123,GRAND FILANO,B3,2024-07-05,customer0123@example.invalid,LINE,yes,commuting,Uses bike for commuting,synthetic
+C0124,AEROX,B3,2024-10-13,customer0124@example.invalid,Facebook,yes,commuting,ใช้รถเดินทางไปทำงาน,synthetic
+C0125,FINN,B2,2024-03-28,customer0125@example.invalid,email,yes,maintenance,Asked about maintenance,synthetic
+C0126,GRAND FILANO,B2,2025-12-08,customer0126@example.invalid,LINE,yes,outdoor,ชอบกิจกรรมกลางแจ้ง,synthetic
+C0127,YZF-R15,B1,2024-10-28,customer0127@example.invalid,email,yes,outdoor,Enjoys outdoor activities,synthetic
+C0128,GRAND FILANO,B5,2025-01-12,customer0128@example.invalid,LINE,yes,community,ชอบกิจกรรมกลุ่ม,synthetic
+C0129,FAZZIO,B5,2024-12-04,customer0129@example.invalid,LINE,unknown,outdoor,Enjoys outdoor activities,synthetic
+C0130,YZF-R15,B2,2024-05-03,customer0130@example.invalid,Facebook,yes,commuting,ใช้รถเดินทางไปทำงาน,synthetic
+C0131,AEROX,B5,2026-08-31,customer0131@example.invalid,Facebook,yes,commuting,Uses bike for commuting,synthetic
+C0132,NMAX,B4,2024-10-10,customer0132@example.invalid,Facebook,yes,community,ชอบกิจกรรมกลุ่ม,synthetic
+C0133,FINN,B3,2024-08-20,customer0133@example.invalid,LINE,no,touring,Interested in touring trips,synthetic
+C0134,NMAX,B5,2024-05-09,customer0134@example.invalid,LINE,yes,commuting,ใช้รถเดินทางไปทำงาน,synthetic
+C0135,XMAX,B2,2025-10-15,customer0135@example.invalid,LINE,yes,touring,Interested in touring trips,synthetic
+C0136,PG-1,B4,2025-05-05,customer0136@example.invalid,LINE,yes,touring,สนใจทริปเดินทาง,synthetic
+C0137,FAZZIO,B3,2026-08-21,customer0137@example.invalid,LINE,unknown,community,Enjoys community rides,synthetic
+C0138,PG-1,B1,2025-08-13,customer0138@example.invalid,Facebook,yes,touring,สนใจทริปเดินทาง,synthetic
+C0139,XMAX,B5,2026-08-29,customer0139@example.invalid,LINE,yes,community,Enjoys community rides,synthetic
+C0140,PG-1,B4,2025-09-12,customer0140@example.invalid,Facebook,yes,community,ชอบกิจกรรมกลุ่ม,synthetic
+C0141,AEROX,B4,2024-10-31,customer0141@example.invalid,Facebook,yes,maintenance,Asked about maintenance,synthetic
+C0142,GRAND FILANO,B1,2025-09-16,customer0142@example.invalid,Facebook,yes,commuting,ใช้รถเดินทางไปทำงาน,synthetic
+C0143,PG-1,B3,2025-11-07,customer0143@example.invalid,email,yes,community,Enjoys community rides,synthetic
+C0144,NMAX,B1,2024-06-09,customer0144@example.invalid,email,yes,community,ชอบกิจกรรมกลุ่ม,synthetic
+C0145,GRAND FILANO,B4,2024-10-25,customer0145@example.invalid,email,yes,outdoor,Enjoys outdoor activities,synthetic
+C0146,AEROX,B4,2024-03-13,customer0146@example.invalid,Facebook,yes,commuting,ใช้รถเดินทางไปทำงาน,synthetic
+C0147,AEROX,B5,2025-11-08,customer0147@example.invalid,email,yes,commuting,Uses bike for commuting,synthetic
+C0148,GRAND FILANO,B2,2026-07-19,customer0148@example.invalid,LINE,yes,touring,สนใจทริปเดินทาง,synthetic
+C0149,NMAX,B3,2025-09-01,customer0149@example.invalid,Facebook,yes,touring,Interested in touring trips,synthetic
+C0150,FINN,B3,2025-12-17,customer0150@example.invalid,LINE,yes,outdoor,ชอบกิจกรรมกลางแจ้ง,synthetic
+C0151,FINN,B4,2024-03-23,customer0151@example.invalid,Facebook,yes,maintenance,Asked about maintenance,synthetic
+C0152,XMAX,B5,2024-09-13,customer0152@example.invalid,email,yes,outdoor,ชอบกิจกรรมกลางแจ้ง,synthetic
+C0153,PG-1,B5,2025-08-24,customer0153@example.invalid,email,unknown,community,Enjoys community rides,synthetic
+C0154,FINN,B2,2025-04-26,customer0154@example.invalid,Facebook,yes,maintenance,สอบถามเรื่องบำรุงรักษา,synthetic
+C0155,YZF-R15,B5,2025-03-22,customer0155@example.invalid,Facebook,yes,commuting,Uses bike for commuting,synthetic
+C0156,YZF-R15,B4,2024-12-07,customer0156@example.invalid,LINE,yes,touring,สนใจทริปเดินทาง,synthetic
+C0157,PG-1,B4,2024-10-22,customer0157@example.invalid,Facebook,yes,community,Enjoys community rides,synthetic
+C0158,GRAND FILANO,B1,2024-11-18,customer0158@example.invalid,LINE,yes,maintenance,สอบถามเรื่องบำรุงรักษา,synthetic
+C0159,FAZZIO,B4,2026-06-04,customer0159@example.invalid,Facebook,unknown,touring,Interested in touring trips,synthetic
+C0160,XMAX,B1,2024-07-11,customer0160@example.invalid,Facebook,yes,maintenance,สอบถามเรื่องบำรุงรักษา,synthetic
+C0161,FAZZIO,B4,2026-02-17,customer0161@example.invalid,email,yes,maintenance,Asked about maintenance,synthetic
+C0162,AEROX,B3,2025-03-24,customer0162@example.invalid,Facebook,yes,commuting,ใช้รถเดินทางไปทำงาน,synthetic
+C0163,YZF-R15,B5,2026-03-29,customer0163@example.invalid,email,yes,touring,Interested in touring trips,synthetic
+C0164,NMAX,B5,2025-02-21,customer0164@example.invalid,email,yes,commuting,ใช้รถเดินทางไปทำงาน,synthetic
+C0165,AEROX,B1,2025-10-25,customer0165@example.invalid,email,yes,touring,Interested in touring trips,synthetic
+C0166,YZF-R15,B3,2025-03-01,customer0166@example.invalid,LINE,yes,commuting,ใช้รถเดินทางไปทำงาน,synthetic
+C0167,YZF-R15,B2,2025-01-27,customer0167@example.invalid,email,yes,community,Enjoys community rides,synthetic
+C0168,NMAX,B4,2024-12-14,customer0168@example.invalid,Facebook,yes,touring,สนใจทริปเดินทาง,synthetic
+C0169,FINN,B3,2026-05-07,customer0169@example.invalid,Facebook,yes,touring,Interested in touring trips,synthetic
+C0170,YZF-R15,B4,2024-12-19,customer0170@example.invalid,LINE,yes,community,ชอบกิจกรรมกลุ่ม,synthetic
+C0171,GRAND FILANO,B2,2025-12-15,customer0171@example.invalid,email,no,outdoor,Enjoys outdoor activities,synthetic
+C0172,GRAND FILANO,B4,2024-02-14,customer0172@example.invalid,LINE,no,community,ชอบกิจกรรมกลุ่ม,synthetic
+C0173,YZF-R15,B2,2025-05-22,customer0173@example.invalid,email,yes,outdoor,Enjoys outdoor activities,synthetic
+C0174,NMAX,B3,2026-06-09,customer0174@example.invalid,email,unknown,maintenance,สอบถามเรื่องบำรุงรักษา,synthetic
+C0175,YZF-R15,B4,2024-01-16,customer0175@example.invalid,Facebook,yes,touring,Interested in touring trips,synthetic
+C0176,NMAX,B2,2024-03-17,customer0176@example.invalid,LINE,no,outdoor,ชอบกิจกรรมกลางแจ้ง,synthetic
+C0177,FINN,B4,2025-10-27,customer0177@example.invalid,email,yes,commuting,Uses bike for commuting,synthetic
+C0178,FAZZIO,B3,2025-10-03,customer0178@example.invalid,Facebook,yes,maintenance,สอบถามเรื่องบำรุงรักษา,synthetic
+C0179,YZF-R15,B1,2024-08-28,customer0179@example.invalid,Facebook,yes,maintenance,Asked about maintenance,synthetic
+C0180,FINN,B4,2024-04-10,customer0180@example.invalid,Facebook,yes,community,ชอบกิจกรรมกลุ่ม,synthetic
+C0181,PG-1,B3,2026-07-14,customer0181@example.invalid,email,yes,outdoor,Enjoys outdoor activities,synthetic
+C0182,XMAX,B3,2025-01-02,customer0182@example.invalid,LINE,yes,commuting,ใช้รถเดินทางไปทำงาน,synthetic
+C0183,GRAND FILANO,B4,2025-08-02,customer0183@example.invalid,Facebook,yes,community,Enjoys community rides,synthetic
+C0184,NMAX,B5,2026-06-10,customer0184@example.invalid,LINE,yes,community,ชอบกิจกรรมกลุ่ม,synthetic
+C0185,AEROX,B2,2024-08-25,customer0185@example.invalid,LINE,no,outdoor,Enjoys outdoor activities,synthetic
+C0186,FINN,B1,2026-07-09,customer0186@example.invalid,LINE,yes,outdoor,ชอบกิจกรรมกลางแจ้ง,synthetic
+C0187,FINN,B4,2026-08-25,customer0187@example.invalid,LINE,yes,maintenance,Asked about maintenance,synthetic
+C0188,FINN,B4,2026-05-15,customer0188@example.invalid,LINE,yes,outdoor,ชอบกิจกรรมกลางแจ้ง,synthetic
+C0189,AEROX,B1,2024-08-30,customer0189@example.invalid,LINE,no,outdoor,Enjoys outdoor activities,synthetic
+C0190,FAZZIO,B3,2024-01-23,customer0190@example.invalid,Facebook,yes,maintenance,สอบถามเรื่องบำรุงรักษา,synthetic
+C0191,GRAND FILANO,B1,2026-07-21,customer0191@example.invalid,Facebook,yes,commuting,Uses bike for commuting,synthetic
+C0192,YZF-R15,B2,2025-09-13,customer0192@example.invalid,LINE,yes,commuting,ใช้รถเดินทางไปทำงาน,synthetic
+C0193,AEROX,B2,2025-10-05,customer0193@example.invalid,email,yes,community,Enjoys community rides,synthetic
+C0194,XMAX,B1,2025-08-16,customer0194@example.invalid,LINE,yes,commuting,ใช้รถเดินทางไปทำงาน,synthetic
+C0195,NMAX,B3,2026-02-04,customer0195@example.invalid,LINE,no,touring,Interested in touring trips,synthetic
+C0196,NMAX,B5,2026-06-16,customer0196@example.invalid,LINE,yes,community,ชอบกิจกรรมกลุ่ม,synthetic
+C0197,FINN,B4,2026-09-17,customer0197@example.invalid,LINE,yes,community,Enjoys community rides,synthetic
+C0198,FAZZIO,B1,2024-05-24,customer0198@example.invalid,email,yes,touring,สนใจทริปเดินทาง,synthetic
+C0199,GRAND FILANO,B4,2024-01-15,customer0199@example.invalid,LINE,yes,maintenance,Asked about maintenance,synthetic
+C0200,PG-1,B3,2025-08-21,customer0200@example.invalid,LINE,yes,outdoor,ชอบกิจกรรมกลางแจ้ง,synthetic
+C0201,FAZZIO,B4,2024-01-26,customer0201@example.invalid,Facebook,yes,touring,Interested in touring trips,synthetic
+C0202,FAZZIO,B1,2025-10-12,customer0202@example.invalid,LINE,yes,maintenance,สอบถามเรื่องบำรุงรักษา,synthetic
+C0203,FINN,B1,2026-08-26,customer0203@example.invalid,email,yes,outdoor,Enjoys outdoor activities,synthetic
+C0204,FINN,B2,2026-06-27,customer0204@example.invalid,Facebook,yes,outdoor,ชอบกิจกรรมกลางแจ้ง,synthetic
+C0205,NMAX,B5,2025-03-05,customer0205@example.invalid,Facebook,yes,outdoor,Enjoys outdoor activities,synthetic
+C0206,NMAX,B4,2025-09-22,customer0206@example.invalid,LINE,yes,outdoor,ชอบกิจกรรมกลางแจ้ง,synthetic
+C0207,FINN,B2,2025-03-30,customer0207@example.invalid,LINE,yes,touring,Interested in touring trips,synthetic
+C0208,AEROX,B3,2025-07-11,customer0208@example.invalid,Facebook,yes,commuting,ใช้รถเดินทางไปทำงาน,synthetic
+C0209,FAZZIO,B2,2026-09-18,customer0209@example.invalid,email,yes,touring,Interested in touring trips,synthetic
+C0210,YZF-R15,B5,2026-09-21,customer0210@example.invalid,email,yes,touring,สนใจทริปเดินทาง,synthetic
+C0211,XMAX,B2,2026-03-16,customer0211@example.invalid,Facebook,yes,commuting,Uses bike for commuting,synthetic
+C0212,AEROX,B5,2024-07-31,customer0212@example.invalid,Facebook,no,touring,สนใจทริปเดินทาง,synthetic
+C0213,AEROX,B2,2026-03-18,customer0213@example.invalid,Facebook,yes,community,Enjoys community rides,synthetic
+C0214,XMAX,B2,2024-05-13,customer0214@example.invalid,Facebook,no,commuting,ใช้รถเดินทางไปทำงาน,synthetic
+C0215,FINN,B1,2024-05-14,customer0215@example.invalid,email,yes,community,Enjoys community rides,synthetic
+C0216,FAZZIO,B1,2024-06-27,customer0216@example.invalid,LINE,yes,community,ชอบกิจกรรมกลุ่ม,synthetic
+C0217,XMAX,B5,2024-04-26,customer0217@example.invalid,Facebook,yes,community,Enjoys community rides,synthetic
+C0218,PG-1,B3,2025-06-09,customer0218@example.invalid,Facebook,yes,outdoor,ชอบกิจกรรมกลางแจ้ง,synthetic
+C0219,PG-1,B5,2024-02-14,customer0219@example.invalid,Facebook,yes,outdoor,Enjoys outdoor activities,synthetic
+C0220,FINN,B1,2024-03-03,customer0220@example.invalid,LINE,yes,outdoor,ชอบกิจกรรมกลางแจ้ง,synthetic
+C0221,GRAND FILANO,B4,2025-12-30,customer0221@example.invalid,LINE,yes,outdoor,Enjoys outdoor activities,synthetic
+C0222,PG-1,B2,2024-03-08,customer0222@example.invalid,email,yes,touring,สนใจทริปเดินทาง,synthetic
+C0223,FINN,B5,2025-12-30,customer0223@example.invalid,LINE,yes,maintenance,Asked about maintenance,synthetic
+C0224,GRAND FILANO,B4,2025-06-01,customer0224@example.invalid,Facebook,yes,maintenance,สอบถามเรื่องบำรุงรักษา,synthetic
+C0225,GRAND FILANO,B1,2026-05-23,customer0225@example.invalid,Facebook,yes,touring,Interested in touring trips,synthetic
+C0226,AEROX,B2,2025-02-27,customer0226@example.invalid,LINE,yes,outdoor,ชอบกิจกรรมกลางแจ้ง,synthetic
+C0227,YZF-R15,B1,2024-11-16,customer0227@example.invalid,LINE,yes,outdoor,Enjoys outdoor activities,synthetic
+C0228,FAZZIO,B2,2025-12-04,customer0228@example.invalid,LINE,yes,commuting,ใช้รถเดินทางไปทำงาน,synthetic
+C0229,PG-1,B1,2025-03-18,customer0229@example.invalid,email,no,touring,Interested in touring trips,synthetic
+C0230,FAZZIO,B5,2026-09-06,customer0230@example.invalid,Facebook,yes,community,ชอบกิจกรรมกลุ่ม,synthetic
+C0231,FAZZIO,B4,2026-06-07,customer0231@example.invalid,Facebook,yes,touring,Interested in touring trips,synthetic
+C0232,XMAX,B3,2024-04-16,customer0232@example.invalid,Facebook,yes,commuting,ใช้รถเดินทางไปทำงาน,synthetic
+C0233,AEROX,B2,2026-05-17,customer0233@example.invalid,email,yes,community,Enjoys community rides,synthetic
+C0234,FAZZIO,B3,2025-08-10,customer0234@example.invalid,email,yes,maintenance,สอบถามเรื่องบำรุงรักษา,synthetic
+C0235,GRAND FILANO,B5,2025-09-20,customer0235@example.invalid,Facebook,unknown,maintenance,Asked about maintenance,synthetic
+C0236,XMAX,B3,2024-01-30,customer0236@example.invalid,email,no,maintenance,สอบถามเรื่องบำรุงรักษา,synthetic
+C0237,FINN,B3,2024-01-07,customer0237@example.invalid,email,no,commuting,Uses bike for commuting,synthetic
+C0238,NMAX,B1,2024-05-25,customer0238@example.invalid,Facebook,yes,maintenance,สอบถามเรื่องบำรุงรักษา,synthetic
+C0239,XMAX,B2,2025-01-20,customer0239@example.invalid,LINE,yes,touring,Interested in touring trips,synthetic
+C0240,YZF-R15,B3,2026-01-08,customer0240@example.invalid,LINE,yes,commuting,ใช้รถเดินทางไปทำงาน,synthetic
+C0241,PG-1,B5,2024-02-20,customer0241@example.invalid,Facebook,yes,touring,Interested in touring trips,synthetic
+C0242,PG-1,B4,2025-05-12,customer0242@example.invalid,Facebook,yes,commuting,ใช้รถเดินทางไปทำงาน,synthetic
+C0243,YZF-R15,B5,2024-04-26,customer0243@example.invalid,LINE,yes,outdoor,Enjoys outdoor activities,synthetic
+C0244,GRAND FILANO,B5,2025-05-13,customer0244@example.invalid,Facebook,yes,touring,สนใจทริปเดินทาง,synthetic
+C0245,FINN,B5,2024-02-26,customer0245@example.invalid,email,yes,touring,Interested in touring trips,synthetic
+C0246,AEROX,B2,2026-02-21,customer0246@example.invalid,LINE,no,commuting,ใช้รถเดินทางไปทำงาน,synthetic
+C0247,FINN,B4,2026-02-03,customer0247@example.invalid,LINE,yes,commuting,Uses bike for commuting,synthetic
+C0248,NMAX,B2,2025-05-27,customer0248@example.invalid,Facebook,yes,community,ชอบกิจกรรมกลุ่ม,synthetic
+C0249,FAZZIO,B1,2025-03-22,customer0249@example.invalid,email,yes,touring,Interested in touring trips,synthetic
+C0250,YZF-R15,B5,2025-03-15,customer0250@example.invalid,Facebook,no,touring,สนใจทริปเดินทาง,synthetic
+C0251,GRAND FILANO,B4,2024-01-22,customer0251@example.invalid,LINE,yes,outdoor,Enjoys outdoor activities,synthetic
+C0252,NMAX,B3,2024-03-31,customer0252@example.invalid,LINE,yes,maintenance,สอบถามเรื่องบำรุงรักษา,synthetic
+C0253,PG-1,B4,2025-06-20,customer0253@example.invalid,email,yes,community,Enjoys community rides,synthetic
+C0254,GRAND FILANO,B2,2024-12-07,customer0254@example.invalid,email,yes,commuting,ใช้รถเดินทางไปทำงาน,synthetic
+C0255,PG-1,B5,2025-06-06,customer0255@example.invalid,email,yes,maintenance,Asked about maintenance,synthetic
+C0256,FAZZIO,B2,2024-08-29,customer0256@example.invalid,email,yes,commuting,ใช้รถเดินทางไปทำงาน,synthetic
+C0257,NMAX,B5,2024-06-05,customer0257@example.invalid,Facebook,yes,commuting,Uses bike for commuting,synthetic
+C0258,PG-1,B4,2025-04-20,customer0258@example.invalid,Facebook,unknown,community,ชอบกิจกรรมกลุ่ม,synthetic
+C0259,YZF-R15,B5,2024-11-26,customer0259@example.invalid,Facebook,yes,maintenance,Asked about maintenance,synthetic
+C0260,FAZZIO,B4,2025-03-28,customer0260@example.invalid,Facebook,yes,community,ชอบกิจกรรมกลุ่ม,synthetic
+C0261,FINN,B3,2025-06-03,customer0261@example.invalid,email,yes,commuting,Uses bike for commuting,synthetic
+C0262,FINN,B1,2025-01-12,customer0262@example.invalid,LINE,yes,outdoor,ชอบกิจกรรมกลางแจ้ง,synthetic
+C0263,PG-1,B5,2025-01-28,customer0263@example.invalid,LINE,yes,touring,Interested in touring trips,synthetic
+C0264,XMAX,B5,2025-10-29,customer0264@example.invalid,email,no,outdoor,ชอบกิจกรรมกลางแจ้ง,synthetic
+C0265,FAZZIO,B2,2026-09-07,customer0265@example.invalid,email,yes,maintenance,Asked about maintenance,synthetic
+C0266,YZF-R15,B3,2026-01-01,customer0266@example.invalid,email,no,touring,สนใจทริปเดินทาง,synthetic
+C0267,NMAX,B4,2025-03-25,customer0267@example.invalid,Facebook,yes,touring,Interested in touring trips,synthetic
+C0268,NMAX,B3,2025-01-31,customer0268@example.invalid,LINE,yes,commuting,ใช้รถเดินทางไปทำงาน,synthetic
+C0269,FAZZIO,B3,2024-03-08,customer0269@example.invalid,LINE,yes,maintenance,Asked about maintenance,synthetic
+C0270,PG-1,B3,2024-09-15,customer0270@example.invalid,Facebook,yes,maintenance,สอบถามเรื่องบำรุงรักษา,synthetic
+C0271,NMAX,B2,2026-07-27,customer0271@example.invalid,LINE,yes,commuting,Uses bike for commuting,synthetic
+C0272,FINN,B1,2024-11-13,customer0272@example.invalid,Facebook,yes,outdoor,ชอบกิจกรรมกลางแจ้ง,synthetic
+C0273,GRAND FILANO,B5,2024-04-05,customer0273@example.invalid,Facebook,no,commuting,Uses bike for commuting,synthetic
+C0274,GRAND FILANO,B3,2024-11-12,customer0274@example.invalid,email,yes,maintenance,สอบถามเรื่องบำรุงรักษา,synthetic
+C0275,AEROX,B4,2024-07-15,customer0275@example.invalid,email,no,commuting,Uses bike for commuting,synthetic
+C0276,NMAX,B1,2025-06-03,customer0276@example.invalid,Facebook,yes,community,ชอบกิจกรรมกลุ่ม,synthetic
+C0277,XMAX,B5,2024-05-14,customer0277@example.invalid,Facebook,no,commuting,Uses bike for commuting,synthetic
+C0278,GRAND FILANO,B5,2026-04-08,customer0278@example.invalid,email,yes,community,ชอบกิจกรรมกลุ่ม,synthetic
+C0279,YZF-R15,B2,2026-09-19,customer0279@example.invalid,LINE,yes,touring,Interested in touring trips,synthetic
+C0280,FINN,B2,2024-11-12,customer0280@example.invalid,LINE,yes,outdoor,ชอบกิจกรรมกลางแจ้ง,synthetic
+C0281,AEROX,B5,2025-03-27,customer0281@example.invalid,LINE,yes,commuting,Uses bike for commuting,synthetic
+C0282,FINN,B4,2026-09-16,customer0282@example.invalid,email,yes,outdoor,ชอบกิจกรรมกลางแจ้ง,synthetic
+C0283,AEROX,B3,2024-02-23,customer0283@example.invalid,Facebook,yes,maintenance,Asked about maintenance,synthetic
+C0284,YZF-R15,B1,2025-12-29,customer0284@example.invalid,Facebook,yes,commuting,ใช้รถเดินทางไปทำงาน,synthetic
+C0285,PG-1,B2,2024-10-06,customer0285@example.invalid,LINE,yes,commuting,Uses bike for commuting,synthetic
+C0286,NMAX,B2,2026-04-16,customer0286@example.invalid,LINE,yes,outdoor,ชอบกิจกรรมกลางแจ้ง,synthetic
+C0287,FAZZIO,B4,2025-05-29,customer0287@example.invalid,LINE,yes,touring,Interested in touring trips,synthetic
+C0288,AEROX,B3,2024-08-17,customer0288@example.invalid,email,unknown,outdoor,ชอบกิจกรรมกลางแจ้ง,synthetic
+C0289,FAZZIO,B3,2026-03-21,customer0289@example.invalid,email,no,touring,Interested in touring trips,synthetic
+C0290,NMAX,B4,2025-12-13,customer0290@example.invalid,email,yes,touring,สนใจทริปเดินทาง,synthetic
+C0291,YZF-R15,B1,2024-01-20,customer0291@example.invalid,LINE,yes,outdoor,Enjoys outdoor activities,synthetic
+C0292,AEROX,B5,2025-06-24,customer0292@example.invalid,LINE,yes,community,ชอบกิจกรรมกลุ่ม,synthetic
+C0293,PG-1,B1,2024-02-18,customer0293@example.invalid,email,yes,commuting,Uses bike for commuting,synthetic
+C0294,GRAND FILANO,B1,2026-05-06,customer0294@example.invalid,LINE,yes,maintenance,สอบถามเรื่องบำรุงรักษา,synthetic
+C0295,XMAX,B2,2024-10-25,customer0295@example.invalid,LINE,yes,maintenance,Asked about maintenance,synthetic
+C0296,XMAX,B5,2025-03-02,customer0296@example.invalid,email,yes,maintenance,สอบถามเรื่องบำรุงรักษา,synthetic
+C0297,PG-1,B1,2026-09-03,customer0297@example.invalid,Facebook,unknown,maintenance,Asked about maintenance,synthetic
+C0298,XMAX,B1,2025-10-12,customer0298@example.invalid,LINE,no,outdoor,ชอบกิจกรรมกลางแจ้ง,synthetic
+C0299,FAZZIO,B3,2026-03-18,customer0299@example.invalid,email,yes,commuting,Uses bike for commuting,synthetic
+C0300,FAZZIO,B1,2026-03-01,customer0300@example.invalid,Facebook,yes,community,ชอบกิจกรรมกลุ่ม,synthetic
+C0301,FAZZIO,B5,2024-12-12,customer0301@example.invalid,Facebook,yes,community,Enjoys community rides,synthetic
+C0302,NMAX,B4,2025-10-08,customer0302@example.invalid,email,unknown,outdoor,ชอบกิจกรรมกลางแจ้ง,synthetic
+C0303,NMAX,B4,2024-02-07,customer0303@example.invalid,LINE,yes,touring,Interested in touring trips,synthetic
+C0304,AEROX,B1,2024-11-19,customer0304@example.invalid,LINE,yes,touring,สนใจทริปเดินทาง,synthetic
+C0305,GRAND FILANO,B1,2026-02-10,customer0305@example.invalid,Facebook,yes,maintenance,Asked about maintenance,synthetic
+C0306,AEROX,B1,2026-06-05,customer0306@example.invalid,Facebook,yes,commuting,ใช้รถเดินทางไปทำงาน,synthetic
+C0307,FAZZIO,B3,2025-03-23,customer0307@example.invalid,LINE,yes,commuting,Uses bike for commuting,synthetic
+C0308,YZF-R15,B2,2025-05-23,customer0308@example.invalid,Facebook,yes,outdoor,ชอบกิจกรรมกลางแจ้ง,synthetic
+C0309,YZF-R15,B5,2024-09-30,customer0309@example.invalid,email,no,commuting,Uses bike for commuting,synthetic
+C0310,GRAND FILANO,B2,2025-07-12,customer0310@example.invalid,LINE,yes,touring,สนใจทริปเดินทาง,synthetic
+C0311,FAZZIO,B3,2024-11-09,customer0311@example.invalid,LINE,yes,touring,Interested in touring trips,synthetic
+C0312,GRAND FILANO,B3,2025-04-02,customer0312@example.invalid,email,yes,community,ชอบกิจกรรมกลุ่ม,synthetic
+C0313,FAZZIO,B3,2025-10-16,customer0313@example.invalid,email,unknown,maintenance,Asked about maintenance,synthetic
+C0314,PG-1,B2,2026-09-02,customer0314@example.invalid,email,yes,outdoor,ชอบกิจกรรมกลางแจ้ง,synthetic
+C0315,NMAX,B4,2024-02-05,customer0315@example.invalid,email,yes,maintenance,Asked about maintenance,synthetic
+C0316,PG-1,B3,2025-01-05,customer0316@example.invalid,LINE,yes,community,ชอบกิจกรรมกลุ่ม,synthetic
+C0317,XMAX,B4,2026-08-29,customer0317@example.invalid,LINE,yes,maintenance,Asked about maintenance,synthetic
+C0318,FAZZIO,B5,2024-05-20,customer0318@example.invalid,Facebook,yes,outdoor,ชอบกิจกรรมกลางแจ้ง,synthetic
+C0319,FAZZIO,B3,2024-09-12,customer0319@example.invalid,email,yes,outdoor,Enjoys outdoor activities,synthetic
+C0320,XMAX,B4,2026-07-24,customer0320@example.invalid,Facebook,yes,community,ชอบกิจกรรมกลุ่ม,synthetic
+C0321,PG-1,B4,2024-08-07,customer0321@example.invalid,Facebook,yes,commuting,Uses bike for commuting,synthetic
+C0322,FINN,B2,2026-05-23,customer0322@example.invalid,email,yes,outdoor,ชอบกิจกรรมกลางแจ้ง,synthetic
+C0323,YZF-R15,B4,2024-03-30,customer0323@example.invalid,Facebook,no,community,Enjoys community rides,synthetic
+C0324,FAZZIO,B5,2025-07-09,customer0324@example.invalid,LINE,yes,commuting,ใช้รถเดินทางไปทำงาน,synthetic
+C0325,FINN,B2,2026-03-23,customer0325@example.invalid,LINE,yes,community,Enjoys community rides,synthetic
+C0326,AEROX,B2,2024-08-30,customer0326@example.invalid,LINE,unknown,touring,สนใจทริปเดินทาง,synthetic
+C0327,XMAX,B3,2025-04-23,customer0327@example.invalid,Facebook,yes,commuting,Uses bike for commuting,synthetic
+C0328,NMAX,B1,2024-11-12,customer0328@example.invalid,LINE,no,maintenance,สอบถามเรื่องบำรุงรักษา,synthetic
+C0329,YZF-R15,B4,2026-04-23,customer0329@example.invalid,Facebook,yes,maintenance,Asked about maintenance,synthetic
+C0330,PG-1,B1,2025-04-05,customer0330@example.invalid,LINE,unknown,community,ชอบกิจกรรมกลุ่ม,synthetic
+C0331,FAZZIO,B5,2025-10-17,customer0331@example.invalid,Facebook,no,community,Enjoys community rides,synthetic
+C0332,NMAX,B1,2026-05-01,customer0332@example.invalid,email,yes,community,ชอบกิจกรรมกลุ่ม,synthetic
+C0333,NMAX,B3,2026-08-15,customer0333@example.invalid,Facebook,yes,commuting,Uses bike for commuting,synthetic
+C0334,AEROX,B5,2026-07-05,customer0334@example.invalid,LINE,no,commuting,ใช้รถเดินทางไปทำงาน,synthetic
+C0335,PG-1,B5,2024-10-08,customer0335@example.invalid,email,yes,commuting,Uses bike for commuting,synthetic
+C0336,FINN,B5,2025-10-18,customer0336@example.invalid,email,yes,maintenance,สอบถามเรื่องบำรุงรักษา,synthetic
+C0337,NMAX,B5,2024-12-11,customer0337@example.invalid,Facebook,yes,community,Enjoys community rides,synthetic
+C0338,XMAX,B5,2024-09-28,customer0338@example.invalid,Facebook,yes,touring,สนใจทริปเดินทาง,synthetic
+C0339,AEROX,B1,2025-05-24,customer0339@example.invalid,Facebook,yes,maintenance,Asked about maintenance,synthetic
+C0340,FINN,B4,2024-10-31,customer0340@example.invalid,LINE,yes,commuting,ใช้รถเดินทางไปทำงาน,synthetic
+C0341,PG-1,B4,2025-05-10,customer0341@example.invalid,LINE,yes,touring,Interested in touring trips,synthetic
+C0342,AEROX,B3,2026-06-01,customer0342@example.invalid,Facebook,yes,commuting,ใช้รถเดินทางไปทำงาน,synthetic
+C0343,FAZZIO,B2,2026-02-17,customer0343@example.invalid,LINE,unknown,commuting,Uses bike for commuting,synthetic
+C0344,PG-1,B1,2024-09-30,customer0344@example.invalid,LINE,yes,commuting,ใช้รถเดินทางไปทำงาน,synthetic
+C0345,AEROX,B3,2026-08-26,customer0345@example.invalid,LINE,yes,community,Enjoys community rides,synthetic
+C0346,GRAND FILANO,B2,2026-04-13,customer0346@example.invalid,LINE,unknown,community,ชอบกิจกรรมกลุ่ม,synthetic
+C0347,FAZZIO,B4,2025-06-11,customer0347@example.invalid,LINE,yes,community,Enjoys community rides,synthetic
+C0348,YZF-R15,B1,2026-08-25,customer0348@example.invalid,LINE,yes,commuting,ใช้รถเดินทางไปทำงาน,synthetic
+C0349,YZF-R15,B3,2024-02-19,customer0349@example.invalid,email,yes,community,Enjoys community rides,synthetic
+C0350,FINN,B4,2024-10-19,customer0350@example.invalid,Facebook,yes,outdoor,ชอบกิจกรรมกลางแจ้ง,synthetic
+C0351,XMAX,B3,2026-01-14,customer0351@example.invalid,LINE,yes,touring,Interested in touring trips,synthetic
+C0352,GRAND FILANO,B1,2025-08-06,customer0352@example.invalid,Facebook,yes,commuting,ใช้รถเดินทางไปทำงาน,synthetic
+C0353,AEROX,B1,2025-01-30,customer0353@example.invalid,Facebook,yes,commuting,Uses bike for commuting,synthetic
+C0354,YZF-R15,B5,2025-11-27,customer0354@example.invalid,Facebook,yes,maintenance,สอบถามเรื่องบำรุงรักษา,synthetic
+C0355,PG-1,B4,2025-01-17,customer0355@example.invalid,LINE,unknown,community,Enjoys community rides,synthetic
+C0356,FAZZIO,B5,2025-02-15,customer0356@example.invalid,Facebook,yes,community,ชอบกิจกรรมกลุ่ม,synthetic
+C0357,XMAX,B3,2026-04-03,customer0357@example.invalid,LINE,yes,touring,Interested in touring trips,synthetic
+C0358,YZF-R15,B5,2024-05-23,customer0358@example.invalid,LINE,yes,community,ชอบกิจกรรมกลุ่ม,synthetic
+C0359,FAZZIO,B5,2026-01-27,customer0359@example.invalid,LINE,yes,community,Enjoys community rides,synthetic
+C0360,FAZZIO,B5,2025-05-16,customer0360@example.invalid,Facebook,no,maintenance,สอบถามเรื่องบำรุงรักษา,synthetic
+C0361,FINN,B3,2024-12-05,customer0361@example.invalid,Facebook,no,outdoor,Enjoys outdoor activities,synthetic
+C0362,PG-1,B1,2025-09-03,customer0362@example.invalid,LINE,yes,outdoor,ชอบกิจกรรมกลางแจ้ง,synthetic
+C0363,FINN,B1,2025-08-20,customer0363@example.invalid,LINE,yes,maintenance,Asked about maintenance,synthetic
+C0364,NMAX,B5,2026-03-04,customer0364@example.invalid,LINE,yes,maintenance,สอบถามเรื่องบำรุงรักษา,synthetic
+C0365,NMAX,B1,2024-07-14,customer0365@example.invalid,email,yes,community,Enjoys community rides,synthetic
+C0366,YZF-R15,B4,2025-12-08,customer0366@example.invalid,email,yes,commuting,ใช้รถเดินทางไปทำงาน,synthetic
+C0367,GRAND FILANO,B4,2026-06-12,customer0367@example.invalid,Facebook,yes,maintenance,Asked about maintenance,synthetic
+C0368,XMAX,B5,2024-11-28,customer0368@example.invalid,Facebook,yes,community,ชอบกิจกรรมกลุ่ม,synthetic
+C0369,YZF-R15,B2,2025-04-15,customer0369@example.invalid,Facebook,yes,maintenance,Asked about maintenance,synthetic
+C0370,FAZZIO,B3,2025-09-16,customer0370@example.invalid,LINE,yes,maintenance,สอบถามเรื่องบำรุงรักษา,synthetic
+C0371,AEROX,B3,2024-08-18,customer0371@example.invalid,LINE,yes,community,Enjoys community rides,synthetic
+C0372,FINN,B4,2024-11-20,customer0372@example.invalid,LINE,yes,community,ชอบกิจกรรมกลุ่ม,synthetic
+C0373,FAZZIO,B3,2024-10-21,customer0373@example.invalid,email,no,maintenance,Asked about maintenance,synthetic
+C0374,GRAND FILANO,B2,2024-10-24,customer0374@example.invalid,email,no,outdoor,ชอบกิจกรรมกลางแจ้ง,synthetic
+C0375,FINN,B4,2025-11-02,customer0375@example.invalid,LINE,yes,touring,Interested in touring trips,synthetic
+C0376,YZF-R15,B5,2024-10-04,customer0376@example.invalid,Facebook,yes,community,ชอบกิจกรรมกลุ่ม,synthetic
+C0377,FINN,B5,2024-09-02,customer0377@example.invalid,email,yes,community,Enjoys community rides,synthetic
+C0378,XMAX,B2,2024-02-23,customer0378@example.invalid,email,yes,maintenance,สอบถามเรื่องบำรุงรักษา,synthetic
+C0379,GRAND FILANO,B1,2025-11-28,customer0379@example.invalid,email,yes,commuting,Uses bike for commuting,synthetic
+C0380,XMAX,B2,2025-02-20,customer0380@example.invalid,Facebook,unknown,maintenance,สอบถามเรื่องบำรุงรักษา,synthetic
+C0381,YZF-R15,B3,2024-11-24,customer0381@example.invalid,LINE,yes,outdoor,Enjoys outdoor activities,synthetic
+C0382,XMAX,B2,2025-07-01,customer0382@example.invalid,Facebook,yes,touring,สนใจทริปเดินทาง,synthetic
+C0383,XMAX,B2,2026-08-14,customer0383@example.invalid,email,yes,community,Enjoys community rides,synthetic
+C0384,GRAND FILANO,B3,2026-06-16,customer0384@example.invalid,email,yes,outdoor,ชอบกิจกรรมกลางแจ้ง,synthetic
+C0385,XMAX,B1,2026-08-08,customer0385@example.invalid,LINE,yes,commuting,Uses bike for commuting,synthetic
+C0386,FINN,B5,2025-06-20,customer0386@example.invalid,LINE,unknown,outdoor,ชอบกิจกรรมกลางแจ้ง,synthetic
+C0387,NMAX,B2,2026-04-08,customer0387@example.invalid,email,yes,maintenance,Asked about maintenance,synthetic
+C0388,FAZZIO,B3,2026-01-05,customer0388@example.invalid,email,yes,community,ชอบกิจกรรมกลุ่ม,synthetic
+C0389,XMAX,B5,2025-11-21,customer0389@example.invalid,email,yes,commuting,Uses bike for commuting,synthetic
+C0390,NMAX,B4,2026-04-26,customer0390@example.invalid,LINE,no,maintenance,สอบถามเรื่องบำรุงรักษา,synthetic
+C0391,FAZZIO,B1,2024-07-08,customer0391@example.invalid,email,yes,touring,Interested in touring trips,synthetic
+C0392,YZF-R15,B1,2024-09-24,customer0392@example.invalid,LINE,no,commuting,ใช้รถเดินทางไปทำงาน,synthetic
+C0393,AEROX,B3,2024-11-05,customer0393@example.invalid,Facebook,yes,outdoor,Enjoys outdoor activities,synthetic
+C0394,XMAX,B2,2024-03-04,customer0394@example.invalid,Facebook,yes,commuting,ใช้รถเดินทางไปทำงาน,synthetic
+C0395,PG-1,B4,2025-12-03,customer0395@example.invalid,Facebook,yes,outdoor,Enjoys outdoor activities,synthetic
+C0396,FINN,B3,2025-01-11,customer0396@example.invalid,Facebook,yes,touring,สนใจทริปเดินทาง,synthetic
+C0397,AEROX,B4,2024-06-05,customer0397@example.invalid,LINE,unknown,community,Enjoys community rides,synthetic
+C0398,FAZZIO,B4,2026-02-14,customer0398@example.invalid,Facebook,yes,outdoor,ชอบกิจกรรมกลางแจ้ง,synthetic
+C0399,AEROX,B5,2026-06-13,customer0399@example.invalid,email,yes,community,Enjoys community rides,synthetic
+C0400,YZF-R15,B1,2026-07-28,customer0400@example.invalid,Facebook,yes,maintenance,สอบถามเรื่องบำรุงรักษา,synthetic
+C0401,PG-1,B5,2024-07-26,customer0401@example.invalid,Facebook,no,touring,Interested in touring trips,synthetic
+C0402,NMAX,B5,2025-03-28,customer0402@example.invalid,email,yes,community,ชอบกิจกรรมกลุ่ม,synthetic
+C0403,AEROX,B5,2025-04-01,customer0403@example.invalid,email,yes,maintenance,Asked about maintenance,synthetic
+C0404,YZF-R15,B4,2025-07-31,customer0404@example.invalid,email,yes,community,ชอบกิจกรรมกลุ่ม,synthetic
+C0405,YZF-R15,B4,2024-09-17,customer0405@example.invalid,email,yes,commuting,Uses bike for commuting,synthetic
+C0406,AEROX,B4,2024-12-18,customer0406@example.invalid,Facebook,yes,maintenance,สอบถามเรื่องบำรุงรักษา,synthetic
+C0407,PG-1,B1,2026-08-14,customer0407@example.invalid,LINE,unknown,maintenance,Asked about maintenance,synthetic
+C0408,XMAX,B2,2026-02-23,customer0408@example.invalid,Facebook,yes,commuting,ใช้รถเดินทางไปทำงาน,synthetic
+C0409,GRAND FILANO,B4,2025-04-04,customer0409@example.invalid,LINE,unknown,commuting,Uses bike for commuting,synthetic
+C0410,GRAND FILANO,B5,2024-05-16,customer0410@example.invalid,Facebook,yes,touring,สนใจทริปเดินทาง,synthetic
+C0411,FAZZIO,B5,2025-02-06,customer0411@example.invalid,Facebook,yes,touring,Interested in touring trips,synthetic
+C0412,NMAX,B1,2024-11-01,customer0412@example.invalid,LINE,no,community,ชอบกิจกรรมกลุ่ม,synthetic
+C0413,GRAND FILANO,B2,2024-09-10,customer0413@example.invalid,LINE,yes,maintenance,Asked about maintenance,synthetic
+C0414,FAZZIO,B1,2024-02-02,customer0414@example.invalid,Facebook,yes,community,ชอบกิจกรรมกลุ่ม,synthetic
+C0415,GRAND FILANO,B1,2024-09-03,customer0415@example.invalid,email,yes,maintenance,Asked about maintenance,synthetic
+C0416,PG-1,B4,2025-09-04,customer0416@example.invalid,Facebook,yes,touring,สนใจทริปเดินทาง,synthetic
+C0417,XMAX,B4,2025-03-25,customer0417@example.invalid,email,yes,community,Enjoys community rides,synthetic
+C0418,AEROX,B3,2024-08-27,customer0418@example.invalid,Facebook,yes,touring,สนใจทริปเดินทาง,synthetic
+C0419,FAZZIO,B3,2024-08-30,customer0419@example.invalid,LINE,yes,maintenance,Asked about maintenance,synthetic
+C0420,NMAX,B3,2024-10-08,customer0420@example.invalid,email,yes,maintenance,สอบถามเรื่องบำรุงรักษา,synthetic
+C0421,NMAX,B1,2026-09-22,customer0421@example.invalid,LINE,yes,outdoor,Enjoys outdoor activities,synthetic
+C0422,GRAND FILANO,B4,2025-02-22,customer0422@example.invalid,email,yes,maintenance,สอบถามเรื่องบำรุงรักษา,synthetic
+C0423,FINN,B5,2025-04-29,customer0423@example.invalid,email,yes,outdoor,Enjoys outdoor activities,synthetic
+C0424,AEROX,B2,2026-04-05,customer0424@example.invalid,LINE,no,commuting,ใช้รถเดินทางไปทำงาน,synthetic
+C0425,XMAX,B4,2025-07-24,customer0425@example.invalid,Facebook,yes,maintenance,Asked about maintenance,synthetic
+C0426,NMAX,B2,2024-12-04,customer0426@example.invalid,Facebook,yes,outdoor,ชอบกิจกรรมกลางแจ้ง,synthetic
+C0427,PG-1,B1,2025-07-02,customer0427@example.invalid,Facebook,no,outdoor,Enjoys outdoor activities,synthetic
+C0428,AEROX,B5,2025-09-09,customer0428@example.invalid,email,yes,touring,สนใจทริปเดินทาง,synthetic
+C0429,PG-1,B5,2026-01-11,customer0429@example.invalid,Facebook,no,community,Enjoys community rides,synthetic
+C0430,AEROX,B3,2024-11-06,customer0430@example.invalid,email,yes,outdoor,ชอบกิจกรรมกลางแจ้ง,synthetic
+C0431,AEROX,B1,2026-02-03,customer0431@example.invalid,LINE,unknown,community,Enjoys community rides,synthetic
+C0432,AEROX,B4,2026-07-26,customer0432@example.invalid,email,yes,maintenance,สอบถามเรื่องบำรุงรักษา,synthetic
+C0433,FAZZIO,B5,2025-10-26,customer0433@example.invalid,LINE,yes,commuting,Uses bike for commuting,synthetic
+C0434,FINN,B4,2025-04-22,customer0434@example.invalid,email,yes,commuting,ใช้รถเดินทางไปทำงาน,synthetic
+C0435,YZF-R15,B3,2024-11-16,customer0435@example.invalid,LINE,no,commuting,Uses bike for commuting,synthetic
+C0436,XMAX,B2,2024-01-17,customer0436@example.invalid,LINE,no,maintenance,สอบถามเรื่องบำรุงรักษา,synthetic
+C0437,GRAND FILANO,B3,2024-08-23,customer0437@example.invalid,LINE,yes,commuting,Uses bike for commuting,synthetic
+C0438,AEROX,B3,2024-09-20,customer0438@example.invalid,LINE,yes,outdoor,ชอบกิจกรรมกลางแจ้ง,synthetic
+C0439,YZF-R15,B3,2024-06-22,customer0439@example.invalid,email,yes,outdoor,Enjoys outdoor activities,synthetic
+C0440,YZF-R15,B5,2025-10-19,customer0440@example.invalid,email,no,community,ชอบกิจกรรมกลุ่ม,synthetic
+C0441,XMAX,B1,2026-02-21,customer0441@example.invalid,email,no,touring,Interested in touring trips,synthetic
+C0442,GRAND FILANO,B2,2024-03-10,customer0442@example.invalid,Facebook,no,community,ชอบกิจกรรมกลุ่ม,synthetic
+C0443,NMAX,B4,2025-01-17,customer0443@example.invalid,email,yes,touring,Interested in touring trips,synthetic
+C0444,YZF-R15,B5,2025-07-18,customer0444@example.invalid,LINE,yes,outdoor,ชอบกิจกรรมกลางแจ้ง,synthetic
+C0445,XMAX,B3,2025-07-02,customer0445@example.invalid,LINE,yes,touring,Interested in touring trips,synthetic
+C0446,XMAX,B4,2026-04-05,customer0446@example.invalid,email,no,maintenance,สอบถามเรื่องบำรุงรักษา,synthetic
+C0447,PG-1,B2,2024-07-15,customer0447@example.invalid,Facebook,yes,touring,Interested in touring trips,synthetic
+C0448,FINN,B4,2024-03-21,customer0448@example.invalid,LINE,yes,commuting,ใช้รถเดินทางไปทำงาน,synthetic
+C0449,GRAND FILANO,B2,2024-11-03,customer0449@example.invalid,Facebook,yes,outdoor,Enjoys outdoor activities,synthetic
+C0450,PG-1,B4,2025-01-21,customer0450@example.invalid,Facebook,yes,touring,สนใจทริปเดินทาง,synthetic
+C0451,YZF-R15,B2,2024-03-25,customer0451@example.invalid,LINE,yes,touring,Interested in touring trips,synthetic
+C0452,GRAND FILANO,B1,2026-07-05,customer0452@example.invalid,Facebook,yes,commuting,ใช้รถเดินทางไปทำงาน,synthetic
+C0453,XMAX,B5,2025-05-01,customer0453@example.invalid,LINE,yes,community,Enjoys community rides,synthetic
+C0454,XMAX,B3,2026-07-09,customer0454@example.invalid,Facebook,yes,touring,สนใจทริปเดินทาง,synthetic
+C0455,XMAX,B3,2024-01-17,customer0455@example.invalid,email,no,community,Enjoys community rides,synthetic
+C0456,NMAX,B3,2024-06-15,customer0456@example.invalid,Facebook,no,outdoor,ชอบกิจกรรมกลางแจ้ง,synthetic
+C0457,AEROX,B4,2025-11-24,customer0457@example.invalid,Facebook,no,maintenance,Asked about maintenance,synthetic
+C0458,FAZZIO,B2,2026-03-20,customer0458@example.invalid,Facebook,yes,outdoor,ชอบกิจกรรมกลางแจ้ง,synthetic
+C0459,PG-1,B3,2024-02-24,customer0459@example.invalid,email,yes,maintenance,Asked about maintenance,synthetic
+C0460,GRAND FILANO,B3,2025-09-11,customer0460@example.invalid,Facebook,no,community,ชอบกิจกรรมกลุ่ม,synthetic
+C0461,GRAND FILANO,B3,2026-03-13,customer0461@example.invalid,LINE,yes,commuting,Uses bike for commuting,synthetic
+C0462,YZF-R15,B4,2025-03-18,customer0462@example.invalid,email,yes,community,ชอบกิจกรรมกลุ่ม,synthetic
+C0463,GRAND FILANO,B3,2026-03-28,customer0463@example.invalid,email,yes,touring,Interested in touring trips,synthetic
+C0464,PG-1,B4,2025-12-29,customer0464@example.invalid,Facebook,yes,touring,สนใจทริปเดินทาง,synthetic
+C0465,NMAX,B1,2024-04-03,customer0465@example.invalid,email,yes,outdoor,Enjoys outdoor activities,synthetic
+C0466,FINN,B3,2024-04-14,customer0466@example.invalid,email,yes,outdoor,ชอบกิจกรรมกลางแจ้ง,synthetic
+C0467,PG-1,B5,2025-07-22,customer0467@example.invalid,Facebook,yes,community,Enjoys community rides,synthetic
+C0468,GRAND FILANO,B3,2025-07-21,customer0468@example.invalid,email,yes,touring,สนใจทริปเดินทาง,synthetic
+C0469,FAZZIO,B4,2025-02-01,customer0469@example.invalid,email,yes,outdoor,Enjoys outdoor activities,synthetic
+C0470,AEROX,B4,2024-06-22,customer0470@example.invalid,email,yes,maintenance,สอบถามเรื่องบำรุงรักษา,synthetic
+C0471,FINN,B2,2024-03-05,customer0471@example.invalid,email,yes,commuting,Uses bike for commuting,synthetic
+C0472,GRAND FILANO,B4,2026-03-12,customer0472@example.invalid,email,yes,commuting,ใช้รถเดินทางไปทำงาน,synthetic
+C0473,FAZZIO,B4,2025-08-31,customer0473@example.invalid,Facebook,no,commuting,Uses bike for commuting,synthetic
+C0474,AEROX,B3,2024-01-07,customer0474@example.invalid,LINE,yes,outdoor,ชอบกิจกรรมกลางแจ้ง,synthetic
+C0475,FAZZIO,B3,2025-03-26,customer0475@example.invalid,LINE,yes,maintenance,Asked about maintenance,synthetic
+C0476,GRAND FILANO,B3,2025-09-09,customer0476@example.invalid,Facebook,yes,maintenance,สอบถามเรื่องบำรุงรักษา,synthetic
+C0477,AEROX,B4,2026-09-18,customer0477@example.invalid,LINE,yes,outdoor,Enjoys outdoor activities,synthetic
+C0478,FINN,B2,2024-11-29,customer0478@example.invalid,LINE,unknown,outdoor,ชอบกิจกรรมกลางแจ้ง,synthetic
+C0479,FINN,B5,2024-07-23,customer0479@example.invalid,Facebook,yes,outdoor,Enjoys outdoor activities,synthetic
+C0480,NMAX,B4,2026-08-23,customer0480@example.invalid,Facebook,yes,maintenance,สอบถามเรื่องบำรุงรักษา,synthetic
+C0481,AEROX,B1,2026-04-18,customer0481@example.invalid,LINE,yes,outdoor,Enjoys outdoor activities,synthetic
+C0482,YZF-R15,B2,2024-09-15,customer0482@example.invalid,Facebook,yes,community,ชอบกิจกรรมกลุ่ม,synthetic
+C0483,NMAX,B1,2025-04-04,customer0483@example.invalid,Facebook,yes,outdoor,Enjoys outdoor activities,synthetic
+C0484,YZF-R15,B5,2026-08-03,customer0484@example.invalid,Facebook,yes,maintenance,สอบถามเรื่องบำรุงรักษา,synthetic
+C0485,GRAND FILANO,B3,2025-12-19,customer0485@example.invalid,Facebook,yes,maintenance,Asked about maintenance,synthetic
+C0486,PG-1,B3,2024-06-19,customer0486@example.invalid,Facebook,yes,touring,สนใจทริปเดินทาง,synthetic
+C0487,XMAX,B4,2026-09-17,customer0487@example.invalid,LINE,unknown,maintenance,Asked about maintenance,synthetic
+C0488,GRAND FILANO,B3,2024-08-15,customer0488@example.invalid,Facebook,yes,touring,สนใจทริปเดินทาง,synthetic
+C0489,AEROX,B4,2026-03-01,customer0489@example.invalid,Facebook,yes,outdoor,Enjoys outdoor activities,synthetic
+C0490,NMAX,B4,2024-04-17,customer0490@example.invalid,LINE,unknown,commuting,ใช้รถเดินทางไปทำงาน,synthetic
+C0491,GRAND FILANO,B2,2024-12-22,customer0491@example.invalid,LINE,yes,touring,Interested in touring trips,synthetic
+C0492,FAZZIO,B5,2025-05-09,customer0492@example.invalid,LINE,yes,outdoor,ชอบกิจกรรมกลางแจ้ง,synthetic
+C0493,YZF-R15,B4,2024-11-22,customer0493@example.invalid,email,yes,touring,Interested in touring trips,synthetic
+C0494,FINN,B1,2024-01-24,customer0494@example.invalid,LINE,no,touring,สนใจทริปเดินทาง,synthetic
+C0495,PG-1,B2,2025-06-12,customer0495@example.invalid,email,no,community,Enjoys community rides,synthetic
+C0496,NMAX,B4,2024-08-25,customer0496@example.invalid,LINE,yes,commuting,ใช้รถเดินทางไปทำงาน,synthetic
+C0497,NMAX,B4,2025-02-09,customer0497@example.invalid,email,yes,community,Enjoys community rides,synthetic
+C0498,AEROX,B4,2024-01-05,customer0498@example.invalid,Facebook,yes,outdoor,ชอบกิจกรรมกลางแจ้ง,synthetic
+C0499,AEROX,B1,2025-08-14,customer0499@example.invalid,email,yes,community,Enjoys community rides,synthetic
+C0500,NMAX,B4,2024-04-26,customer0500@example.invalid,LINE,yes,commuting,ใช้รถเดินทางไปทำงาน,synthetic

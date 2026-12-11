@@ -1,0 +1,22 @@
+section,item,downside,base,upside,unit,status,note
+customer,campaigns_per_month,2,6,12,campaigns,assumption,"downside = event-only dealer (1 event + 1 follow-up); base = events + after-sales reminders; upside = active multi-branch"
+customer,manual_hours_per_campaign,2.5,2.5,2.5,hours,student estimate (not timed),"Excel + ChatGPT, 2-3 h"
+customer,hours_saved_per_campaign,0.5,1.25,1.75,hours,assumption,"20% / 50% / 70% of 2.5 h; RideMatch time not yet measured"
+customer,staff_hour_value,150,150,150,THB/hour,assumption,"capacity released, not cash saved"
+customer,capacity_value,150,1125,3150,THB/month,derived,
+customer,subscription,1490,1490,1490,THB/month,hypothesis,"excl. VAT; willingness to pay not measured"
+customer,net_monthly_value,-1340,-365,1660,THB/month,derived,
+customer,one_time_onboarding_staff_time,8,8,8,hours,assumption,"cleaning and importing owner data"
+customer,break_even_hours_saved,9.9,9.9,9.9,hours/month,derived,"1490 / 150"
+customer,break_even_campaigns_at_1.25h,8,8,8,campaigns/month,derived,
+provider,mrr_per_dealer,1490,1490,1490,THB/month,hypothesis,
+provider,ai_inference,15,40,80,THB/month,measured+assumption,"measured US$0.19 per full 500-customer Opus campaign (CMP-20261211-E30E, 4 calls); x campaigns x THB 33/USD (FX assumption)"
+provider,hosting,150,150,150,THB/month,assumption,
+provider,support,600,400,250,THB/month,assumption,
+provider,contribution,725,900,1010,THB/month,derived,"price minus inference, hosting, support"
+provider,contribution_margin,49%,60%,68%,percent,derived,
+provider,onboarding_cost_one_time,8000,6000,4000,THB,assumption,
+provider,cac,8000,6000,4000,THB,assumption,"direct demo + referral; no paid acquisition"
+provider,cac_plus_onboarding_payback,22.1,13.3,7.9,months,derived,
+provider,fixed_costs,60000,60000,60000,THB/month,assumption,"part-time engineer + tools"
+provider,break_even_dealers,83,67,59,dealers,derived,

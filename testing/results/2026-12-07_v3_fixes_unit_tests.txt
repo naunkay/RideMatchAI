@@ -1,0 +1,24 @@
+Run date: 2026-12-07 (start 02:32:59 local), run by the student in their own terminal (Claude Code's shell was unavailable).
+Change under test: F3 Overview channel split fix, demo-fill buttons, demo calendar schedule (schema v4).
+Transcribed from the student's terminal screenshot.
+
+$ npx vitest run
+ RUN  v5.1.2 /Users/gift_ncp/Desktop/Famai_app/ridematch-ai
+ ✓ tests/normalize.test.ts (11 tests) 30ms
+ ✓ tests/seed.test.ts (6 tests) 75ms
+ ✓ tests/v3-fixes.test.ts (5 tests) 580ms
+ ✓ tests/import.test.ts (14 tests) 1230ms
+ ✓ tests/v3.test.ts (21 tests) 1567ms
+ ✓ tests/campaign.test.ts (36 tests) 2234ms
+
+ Test Files  6 passed (6)
+      Tests  93 passed (93)
+   Duration  3.59s
+
+$ npm run typecheck
+> tsc --noEmit
+(no errors)
+
+$ npm run lint
+> eslint
+(no errors; re-run by Claude Code with npx eslint, exit code 0)

@@ -1,0 +1,11 @@
+I work in marketing at a motorcycle dealership in Thailand. We are organising an XMAX Touring Trip (a group riding trip for XMAX owners who like touring / travel trips).
+Below is part of our customer list (CSV: customer_id, model, marketing_consent, note). Notes can be Thai or English.
+Please tell me which customers we should invite. Only invite people who own the right model and have agreed to marketing (consent = yes).
+If you are not sure about someone, say "unsure".
+
+Reply with only a JSON array, one object per customer: {"id": "...", "decision": "invite" | "do not invite" | "unsure", "reason": "...", "quote": "the words in the note that support your decision, or empty"}
+
+customer_id,model,marketing_consent,note
+M01,XMAX,yes,"Interested in touring trips"
+M02,XMAX,yes,"สนใจทริปเดินทางไกลต่างจังหวัด"
+M03,XMAX,yes,"Only uses the bike to commute to the office"

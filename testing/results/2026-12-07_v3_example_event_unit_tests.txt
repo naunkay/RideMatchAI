@@ -1,0 +1,15 @@
+Run date: 2026-12-07T08:16:34Z by Claude Code. Change: demo date and place for the XMAX example event (E01); place added to the fact template.
+
+
+ RUN  v5.1.2 /Users/gift_ncp/Desktop/Famai_app/ridematch-ai
+
+
+ Test Files  7 passed (7)
+      Tests  99 passed (99)
+   Start at  03:16:37
+   Duration  3.32s (tests 76%, import 21%, transform 2%, worker 1%)
+
+$ npx tsc --noEmit
+(no errors)
+$ npx eslint
+(no errors)

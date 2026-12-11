@@ -1,0 +1,182 @@
+[
+  {
+    "mode": "claude-opus-5-5",
+    "run": 1,
+    "target": "XMAX/touring",
+    "ok": true,
+    "latency": 20269,
+    "inTok": 1156,
+    "outTok": 2588,
+    "cost": 0.056384
+  },
+  {
+    "mode": "claude-opus-5-5",
+    "run": 1,
+    "target": "PG-1/outdoor",
+    "ok": true,
+    "latency": 7486,
+    "inTok": 422,
+    "outTok": 817,
+    "cost": 0.018028
+  },
+  {
+    "mode": "claude-opus-5-5",
+    "run": 2,
+    "target": "XMAX/touring",
+    "ok": true,
+    "latency": 23757,
+    "inTok": 1156,
+    "outTok": 2956,
+    "cost": 0.063744
+  },
+  {
+    "mode": "claude-opus-5-5",
+    "run": 2,
+    "target": "PG-1/outdoor",
+    "ok": true,
+    "latency": 8668,
+    "inTok": 422,
+    "outTok": 968,
+    "cost": 0.021048
+  },
+  {
+    "mode": "claude-opus-5-5",
+    "run": 3,
+    "target": "XMAX/touring",
+    "ok": true,
+    "latency": 21378,
+    "inTok": 1156,
+    "outTok": 2705,
+    "cost": 0.058724
+  },
+  {
+    "mode": "claude-opus-5-5",
+    "run": 3,
+    "target": "PG-1/outdoor",
+    "ok": true,
+    "latency": 8955,
+    "inTok": 422,
+    "outTok": 1014,
+    "cost": 0.021968
+  },
+  {
+    "mode": "claude-sonnet-5-5",
+    "run": 1,
+    "target": "XMAX/touring",
+    "ok": true,
+    "latency": 18793,
+    "inTok": 1156,
+    "outTok": 2927,
+    "cost": 0.031582
+  },
+  {
+    "mode": "claude-sonnet-5-5",
+    "run": 1,
+    "target": "PG-1/outdoor",
+    "ok": true,
+    "latency": 6236,
+    "inTok": 422,
+    "outTok": 970,
+    "cost": 0.010544
+  },
+  {
+    "mode": "claude-sonnet-5-5",
+    "run": 2,
+    "target": "XMAX/touring",
+    "ok": true,
+    "latency": 18573,
+    "inTok": 1156,
+    "outTok": 2899,
+    "cost": 0.031302
+  },
+  {
+    "mode": "claude-sonnet-5-5",
+    "run": 2,
+    "target": "PG-1/outdoor",
+    "ok": true,
+    "latency": 5295,
+    "inTok": 422,
+    "outTok": 831,
+    "cost": 0.009154
+  },
+  {
+    "mode": "claude-sonnet-5-5",
+    "run": 3,
+    "target": "XMAX/touring",
+    "ok": true,
+    "latency": 20539,
+    "inTok": 1156,
+    "outTok": 3293,
+    "cost": 0.035242
+  },
+  {
+    "mode": "claude-sonnet-5-5",
+    "run": 3,
+    "target": "PG-1/outdoor",
+    "ok": true,
+    "latency": 6847,
+    "inTok": 422,
+    "outTok": 1036,
+    "cost": 0.011204
+  },
+  {
+    "mode": "claude-haiku-5-5",
+    "run": 1,
+    "target": "XMAX/touring",
+    "ok": true,
+    "latency": 13990,
+    "inTok": 1156,
+    "outTok": 3700,
+    "cost": 0.0019656
+  },
+  {
+    "mode": "claude-haiku-5-5",
+    "run": 1,
+    "target": "PG-1/outdoor",
+    "ok": true,
+    "latency": 3144,
+    "inTok": 422,
+    "outTok": 804,
+    "cost": 0.0004442
+  },
+  {
+    "mode": "claude-haiku-5-5",
+    "run": 2,
+    "target": "XMAX/touring",
+    "ok": true,
+    "latency": 14545,
+    "inTok": 1156,
+    "outTok": 3854,
+    "cost": 0.0020426
+  },
+  {
+    "mode": "claude-haiku-5-5",
+    "run": 2,
+    "target": "PG-1/outdoor",
+    "ok": true,
+    "latency": 2880,
+    "inTok": 422,
+    "outTok": 726,
+    "cost": 0.0004052
+  },
+  {
+    "mode": "claude-haiku-5-5",
+    "run": 3,
+    "target": "XMAX/touring",
+    "ok": true,
+    "latency": 15931,
+    "inTok": 1156,
+    "outTok": 4109,
+    "cost": 0.0021701
+  },
+  {
+    "mode": "claude-haiku-5-5",
+    "run": 3,
+    "target": "PG-1/outdoor",
+    "ok": true,
+    "latency": 3451,
+    "inTok": 422,
+    "outTok": 903,
+    "cost": 0.0004937
+  }
+]
